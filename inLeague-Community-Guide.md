@@ -2,11 +2,16 @@
 
 ![inleague-20th](uploads/45580694fc426e05d78e20932403a8fc/inleague-20th.png)
 
-\# Table of Contents
+# Table of Contents
 
-1\. \[Who This Guide Is For\](#who-this-guide-is-for)
+1. [Who This Guide Is For](#who-this-guide-is-for)
+2. [Beta Test and Roadmap](#beta-test-and-roadmap)
+3. [Player Administration](#player-administraiton)
+4. [Volunteer Administration](#volunteer-administration)
 
 ## Who This Guide is For
+
+**League Administrators** are the intended audience for this guide: Division coordinators, game and referee schedulers, registrars, commissioners, and board members.
 
 <table>
 <tr>
@@ -20,6 +25,9 @@
 </td>
 <td>
 
+* Your league's public web site
+* Your division coordinator
+* Your registrar
 </td>
 </tr>
 <tr>
@@ -29,6 +37,8 @@
 </td>
 <td>
 
+* Your division coordinator
+* Your coach administrator
 </td>
 </tr>
 <tr>
@@ -38,17 +48,22 @@
 </td>
 <td>
 
+* Your referee administrator
 </td>
 </tr>
 <tr>
 <td>
 
-**DIVISION COORDINATOR**
-
-**BOARD MEMBER**
+* **DIVISION COORDINATOR**
+* **REGISTRAR**
+* **REFEREE ADMINISTRATOR**
+* **BOARD MEMBER**
+* **TREASURER**
 </td>
 <td>
 
+* This Guide
+* inLeague Support: [**support@inleague.io**](mailto:support@inleague.io)
 </td>
 </tr>
 </table>
