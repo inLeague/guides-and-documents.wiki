@@ -75,15 +75,13 @@ We will be maintaining an informal roadmap for development through 2022. It is d
 
 This roadmap is not exhaustive and other features not listed below may be implemented in 2022.
 
-**LEGEND:** **(x)** Completed **(.)** Under Development **( )** Planned
-
 ### Phase 1: Launch (Mid April - Early May 2022)
-* [.] Registration Configuration
-* [.] Player Registration
-* [.] Volunteer Registration
-* [.] Family Profile
-* [.] Birth Certificate Collection
-* [.] Updated Sterling Background Checks
+* [ ] Registration Configuration
+* [ ] Player Registration
+* [ ] Volunteer Registration
+* [ ] Family Profile
+* [ ] Birth Certificate Collection
+* [ ] Updated Sterling Background Checks
 * [x] inLeague Platform Fee Accounting Visibility
 * [x] inLeague Platform Fee Transferrable Registration Credit
 
