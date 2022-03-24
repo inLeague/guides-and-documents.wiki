@@ -8,7 +8,7 @@ This page outlines major changes between the legacy inLeague platform and the 20
 
 ## General Changes
 
-The architecture of the inLeague application has been unified with inLeague Mobile such that all features may be accessed from the web or from the mobile app on iOS or Android. There may be individual cases where 
+The architecture of the inLeague application has been unified with inLeague Mobile such that all features may be accessed from the web or from the mobile app on iOS or Android. There may be individual cases where functionality differs between the web and mobile versions, but these are likely to be based on Apple policies or UI considerations.
 
 Navigation, displays, and form inputs have been optimized for mobile use.
 
@@ -64,3 +64,36 @@ By default, all players are eligible to register for all programs. This is the *
 Previously, families were re-directed to AYSO's e-signature provider (Yozons) partway through registration, and then returned to inLeague. Yozons has been retired and replaced with AYSO "Electronic Legal Agreements" (ELAs) which originate from the Affinity Association Management Platform but are implemented entirely by inLeague. This means that e-signatures now occur within the context of the regular registration flow and are not routed outside of inLeague at any time.
 
 The ELA signature data is transmitted to AYSO after the registration is paid and active (not waitlisted).
+
+## Development Roadmap
+
+We will be maintaining an informal roadmap for development through 2022. It is divided into three phases:
+
+1. Launch (Mid April - Early May 2022)
+2. Pre-Season (July/August 2022)
+3. Season/Postseason (September-December 2022)
+
+This roadmap is not exhaustive and other features not listed below may be implemented in 2022.
+
+**LEGEND:** **(x)** Completed **(.)** Under Development **( )** Planned
+
+### Phase 1: Launch (Mid April - Early May 2022)
+* [.] Registration Configuration
+* [.] Player Registration
+* [.] Volunteer Registration
+* [.] Family Profile
+* [.] Birth Certificate Collection
+* [.] Updated Sterling Background Checks
+* [x] inLeague Platform Fee Accounting Visibility
+* [x] inLeague Platform Fee Transferrable Registration Credit
+
+### Phase 2: Pre-Season (July/August 2022)
+
+* [ ] Team Assignments
+* [ ] Updated Medical Releases
+
+### Phase 3: Season/Postseason (September-December 2022)
+
+* [ ] Updated Team Rosters
+* [ ] Updated Team Medical Releases
+* [ ] Referee/Volunteer Point Assignment
