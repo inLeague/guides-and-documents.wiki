@@ -5,9 +5,11 @@
 # Table of Contents
 
 1. [Who This Guide Is For](#who-this-guide-is-for)
-2. [Beta Test and Roadmap](#beta-test-and-roadmap)
-3. [Player Administration](#player-administraiton)
-4. [Volunteer Administration](#volunteer-administration)
+2. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
+3. [Beta Test and Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes)
+4. [Legacy Documentation](https://confluence.inleague.org)
+5. [Player Administration] (Coming Soon)
+6. [Volunteer Administration](Coming Soon)
 
 ## Who This Guide is For
 
@@ -68,3 +70,6 @@
 </tr>
 </table>
 
+## Contributing and League-Specific Guides
+
+While this guide is maintained by inLeague, all inLeague liaisons and commissioners can submit edits or additions or even publish their own guides. All you need is a (free) login to our wiki & issue tracker -- contact support@inleague.io to get one!
