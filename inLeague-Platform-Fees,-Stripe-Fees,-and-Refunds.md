@@ -10,7 +10,7 @@ Every league has several mechanisms available to collect fees:
 
 On April 15, 2022, inLeague will begin collecting **Platform Fees** on most transactions processed through inLeague. These platform fees are distinct from Stripe Fees that go to the merchant services processor; while inLeague negotiates a group discount for Stripe fees, we do not have anything to do with them and do not receive any portion of them.
 
-How and when platform fees apply depends on the mechanism used (see below).
+How and when platform fees apply depends on the mechanism used (see below). **Stripe Fees and inLeague Fees** are visible from the **Transaction Ledger** report.
 
 ## Stripe Fees and Refunds
 
