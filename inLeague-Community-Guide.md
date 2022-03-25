@@ -8,8 +8,8 @@
 2. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
 3. [Beta Test and Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes)
 4. [Legacy Documentation](https://confluence.inleague.org)
-5. [Player Administration] (Coming Soon)
-6. [Volunteer Administration](Coming Soon)
+5. Player Administration (Coming Soon)
+6. Volunteer Administration (Coming Soon)
 
 ## Who This Guide is For
 
