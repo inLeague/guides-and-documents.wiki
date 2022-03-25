@@ -10,6 +10,7 @@
 4. [Legacy Documentation](https://confluence.inleague.org)
 5. Player Administration (Coming Soon)
 6. Volunteer Administration (Coming Soon)
+7. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
 
 ## Who This Guide is For
 
