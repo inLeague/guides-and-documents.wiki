@@ -4,7 +4,7 @@
 2. [Which Programs Need Registration](#which-programs-need-registration)
 3. [Who May Register](#who-may-register)
 4. [Registration Fees and Discounts](#registration-fees-and-discounts)
-5. [Division Placement and Division Caps](#division-placement-and-division-caps)
+5. [Division Placement, Age Calculation, and Division Caps](#division-placement,-age-calculation,-and-division-caps)
 5. [Registration Form - Core Questions](#registration-form---core-questions)
 6. [Registration Form - Custom Questions](#registration-form---custom-questions)
 
