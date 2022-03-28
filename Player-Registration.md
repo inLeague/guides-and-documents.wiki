@@ -123,5 +123,31 @@ Note that the caps are enforced prior to the payment phase in the registration p
 
 ## Registration Form - Core Questions
 
+The 'core' AYSO registration form consists of the following questions:
+
+* Player's school & grade
+* Player's height and weight
+* Player's medical insurance carrier
+* Does the player have any disabilities/injuries/limitations/allergies, and if so, what are they;
+* Doctor's contact information (optional)
+* Emergency contact name and number
+* General comments (optional)
+
+Additionally, some questions may be enabled from the control panel (e.g. select a day during the week when your player cannot practice).
+
 ## Registration Form - Custom Questions
+
+Leagues may add custom content or questions to their registration forms from the **Utilities** menu under **Registration Configuration**.
+
+Custom content may be:
+
+* Text / HTML only
+* A text input
+* One or more checkboxes with text
+* A multiple-choice option with radio buttons
+* A multiple-choice option as a dropdown select box
+
+![image](uploads/213522c92074ebe2809cba6a880e4949/image.png)
+
+
 
