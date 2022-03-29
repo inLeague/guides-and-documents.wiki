@@ -32,7 +32,7 @@ inLeague recommends the use of holdbacks whenever possible and as we migrate our
 
 **Example**: A parent pays $200 to register a player for Fall 2022. 
 
-Stripe deducts  (0.027 * $200) + 0.30 == **$5.70** and inLeague deducts (0.03 * $200) + 3.00 == **$9.00**.
+Stripe deducts  (**0.027 * $200**) + **0.30** == **$5.70** and inLeague deducts (0.03 * $200) + 3.00 == **$9.00**.
 
 The league nets $185.30.
 
@@ -40,7 +40,7 @@ The league nets $185.30.
 
 The following example scenarios do not include the National Player Fee, which is invoiced every month and charged for each player once per membership year. It is not charged if the player is never taken off the waitlist (as those records are not sent to AYSO and are therefore not insured).
 
-**Example 1**: The player is not waitlisted and drops a week after registering. If the league issues a full ($200) refund, the league nets **-$14.70**. 
+**Example 1**: The player is not waitlisted and drops a week after registering. If the league issues a full ($200) refund, the league nets **-$14.70** (**$200** - **$5.70** - **$9.00** - **$200**). 
 
 **Example 1a**: The player from example 1 returns a week later and re-registers for $200. inLeague 'credits' their platform fee of $9 from their original registration and does not deduct anything for their second registration. Stripe still deducts $5.70 from the second transaction. The league nets **$179.60** ($200 - $5.70 - $5.70 - $9). (Stripe makes out very nicely here, which is why we suggest refund holdbacks to cover their fees as well as AYSO's). 
 
