@@ -20,6 +20,7 @@ The following outstanding issues will be addressed during the course of the beta
 * [ ] Division Setup should show the age cutoff
 * [ ] It is not possible to assign an eligibility rule to a competition for player registration
 * [ ] The user editor is not yet implemented
+* [ ] Donations made during registration need to send a separate e-mail confirmation
 
 ## Development Roadmap
 
