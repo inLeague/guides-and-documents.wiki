@@ -2,10 +2,22 @@ This page outlines major changes between the legacy inLeague platform and the 20
 
 # Table of Contents
 
-1. [Development Roadmap](#development-roadmap)
-2. [General Changes](#general-changes)
-3. [Player Registration Changes](#player-registration-changes)
-4. [Volunteer Registration Changes](#volunteer-registration-changes)
+1. [Known Issues](#known-issues)
+2. [Development Roadmap](#development-roadmap)
+3. [General Changes](#general-changes)
+4. [Player Registration Changes](#player-registration-changes)
+5. [Volunteer Registration Changes](#volunteer-registration-changes)
+
+## Known Issues
+
+The following outstanding issues will be addressed during the course of the beta.
+
+* [ ] Registrar-level users should be able to access registration as if it were open two weeks earlier than it is
+* [ ] Custom registration content labels cannot begin with dollar signs
+* [ ] Family member / player relationship assignments are not enforcing an assignment for Parent 2
+* [ ] Division Setup should show the age cutoff
+* [ ] It is not possible to assign an eligibility rule to a competition for player registration
+* [ ] The user editor is not yet implemented
 
 ## Development Roadmap
 
