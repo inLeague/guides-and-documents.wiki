@@ -1,4 +1,5 @@
 > [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
+
 This page details how inLeague platform fees are collected, how the amounts are determined, and which platform fees are refundable.
 
 Every league has several mechanisms available to collect fees:
