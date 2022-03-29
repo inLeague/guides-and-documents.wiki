@@ -8,8 +8,8 @@
 2. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
 3. [Beta Test and Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes)
 4. [Legacy Documentation](https://confluence.inleague.org)
-5. [Player Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
-6. Volunteer Administration (Coming Soon)
+5. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
+6. Volunteer Registration and Administration (Coming Soon)
 7. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
 
 ## Who This Guide is For
