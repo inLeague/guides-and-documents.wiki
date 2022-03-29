@@ -32,7 +32,7 @@ inLeague recommends the use of holdbacks whenever possible and as we migrate our
 
 **Example**: A parent pays $200 to register a player for Fall 2022. 
 
-Stripe deducts  (**0.027 * $200**) + **0.30** == **$5.70** and inLeague deducts (0.03 * $200) + 3.00 == **$9.00**.
+Stripe deducts  (**0.027 * $200**) + **$0.30** == **$5.70** and inLeague deducts (**0.03 * $200**) + *$3.00* == **$9.00**.
 
 The league nets $185.30.
 
