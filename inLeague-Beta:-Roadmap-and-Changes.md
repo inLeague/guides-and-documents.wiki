@@ -15,13 +15,15 @@ This page outlines major changes between the legacy inLeague platform and the 20
 The following outstanding issues will be addressed during the course of the beta.
 
 * [ ] Registrar-level users should be able to access registration as if it were open two weeks earlier than it is
+* [ ] Volunteer registration role selection does not pre-populate divisions based on your players' division(s)
 * [ ] Custom registration content labels cannot begin with dollar signs
 * [ ] Family member / player relationship assignments are not enforcing an assignment for Parent 2
 * [ ] Division Setup should show the age cutoff
 * [ ] It is not possible to assign an eligibility rule to a competition for player registration
 * [ ] The user editor is not yet implemented
 * [ ] E-signature name validation doesn't update if you enter an incorrect name, delete it, and then enter a correct name
-* [ ] Donations made during registration need to send a separate e-mail confirmation
+* [ ] Volunteer requirements and family-based eligibility rules for registration (e.g. priority registration) are not being enforced
+* [x] Donations made during registration need to send a separate e-mail confirmation
 
 ## Development Roadmap
 
