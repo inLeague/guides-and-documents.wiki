@@ -69,3 +69,7 @@ Volunteers are not notified by inLeague if they are approved or rejected in the 
 #### Users Exempt from the Regional Queue
 
 The approval queue is designed to handle **seasonal** volunteer roles like coach and referee. Volunteers with higher system access roles like Division Coordinators or player or volunteer administrators will 'skip the queue' and behave as though they were automatically approved for a background check on the basis that any user granted such access to inLeague has sufficient administrative responsibility that they do not require an extra layer of approval to go through the background check (even though they do still require a background check).
+
+#### Background Check Results
+
+[Background Check Status Color Key](https://aysovolunteers.org/background-check-status-color-key/)
