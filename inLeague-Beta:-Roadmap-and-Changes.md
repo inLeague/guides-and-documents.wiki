@@ -59,7 +59,7 @@ This roadmap is not exhaustive and other features not listed below may be implem
 
 The architecture of the inLeague application has been unified with inLeague Mobile such that all features may be accessed from the web or from the mobile app on iOS or Android. There may be individual cases where functionality differs between the web and mobile versions, but these are likely to be based on Apple policies or UI considerations.
 
-Navigation, displays, and form inputs have been optimized for mobile use.
+Navigation, displays, and form inputs have been optimized for mobile use. In practice, this means a (slightly) larger number of pages with smaller display areas; public-facing items like registration should feel cleaner and 'simpler' (but may need additional instructional text or polish!)
 
 All functions available in the 20th Anniversary Edition app are accessible via the inLeague API, which is documented according to the OpenAPI specification. 
 
