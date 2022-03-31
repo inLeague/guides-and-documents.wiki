@@ -6,6 +6,7 @@
 2. [Affinity and AYSO Volunteer Management](#affinity-and-AYSO-volunteer-management)
 3. [Background Checks](#background-checks)
 4. [inLeague System Access and Eligibility Rules](#inleague-system-access-and-eligibliity-rules)
+5. [Youth Volunteers](#youth-volunteers)
 
 ## Introduction to Volunteer Membership
 
@@ -14,6 +15,10 @@
 ![Volunteer_Registration.drawio](uploads/d713c4cd0f2868992282b0a33f2483a2/Volunteer_Registration.drawio.png)
 
 Volunteer membership is 'baked in' to the player registration process: inLeague directs family members to review their user accounts and complete their volunteer registration form prior to registering any players. 
+
+### 'Volunteer Pool' vs. 'Assigned Staff'
+
+inLeague distinguishes between the **Volunteer Pool** (users who indicated that they are willing to volunteer) and **Staff** (users assigned actual roles as coaches or administrators). League administrators can assign any user in any role, regardless of whether they volunteered for it (or volunteered at all). The Volunteer Pool is used to facilitate reporting and recruiting but role selection during volunteer registration does not confer any access with the exception of referees for leagues that permit open access to their referee self-scheduler.
 
 ## Affinity and AYSO Volunteer Management
 
@@ -52,6 +57,10 @@ After a user completes the seasonal volunteer preference form, inLeague makes a 
 
 Users or volunteers who do not meet any of the above criteria will be counted as "current" for the season for which they submitted a preference form but they will skip the remainder of the volunteer registration process.
 
+### Background Checks: Renewal
+
+Background  checks are good for **455** days (about 15 months). They are eligible for renewal **90 days** prior to expiration. **There is no longer any connection between AYSO Membership Year and background checks** -- if a volunteer receives a background check in May of 2022, it is good until around August 2023 and may be renewed in May 2023. 
+
 ### Background Checks: Regional Approval Queue
 
 Because the league covers the cost of each background check, inLeague provides a "holding tank"  for league administrators to review volunteer applications before inLeague generates the background check request. 
@@ -72,4 +81,21 @@ The approval queue is designed to handle **seasonal** volunteer roles like coach
 
 #### Background Check Results
 
-[Background Check Status Color Key](https://aysovolunteers.org/background-check-status-color-key/)
+When Sterling completes the background check (usually within 24-48 hours), the results are sent to the AYSO National CVPA team for adjudication into one or more [color codes](https://aysovolunteers.org/background-check-status-color-key/) that govern what roles the volunteer is permitted to have. The adjudication process is usually automatic, but in some cases requires manual review or intervention. When this process is completed, the results are sent instantly to Affinity, inLeague, and SportsConnect. **Note:** This means that volunteers may be in possession of a notice or screenshot from Sterling indicating that that their background check is complete (since Sterling "completed" it) when the results are being reviewed by AYSO.  **Background checks are not complete until they are reflected in Affinity and inLeague**.
+
+* There is no lag between when background check results are processed by AYSO and when they are reflected in inLeague.
+* **Background Checks from Other Regions (or SportsConnect)**: Background checks are "good" for AYSO volunteers regardless of which region they signed up in or whether it was a SportsConnect or an inLeague region. 
+* If a volunteer from another region signs up in your region, inLeague should receive their results and expiration date when they submit their volunteer preference form. inLeague will not permit a volunteer with active, non-expired or non-expiring results to initiate a new background check.
+
+### System Access and Background Checks
+
+You may assign coach, divisional, program-wide, or administrator access to any user in your region, but 
+inLeague users who do not have current background checks or who do not pass their background checks will have their access suspended. **inLeague Staff are unable to waive this requirement**. 
+
+Volunteers who receive results other than **Green** will may retain some access depending on the result.
+
+## Youth Volunteers
+
+Volunteers under the age of 18 may sign up as referees. They are exempt from the background check requirement and automatically receive a risk status of **Blue** which allows refereeing but no other system role. 
+
+Youth referees who turn 18 during the season will need to return to inLeague and undergo a background check as soon as possible.
