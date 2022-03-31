@@ -28,7 +28,7 @@ The following outstanding issues will be addressed during the course of the beta
 
 We will be maintaining an informal roadmap for development at least through 2022. The roadmap currently has three phases:
 
-1. Launch (Mid April - Early May 2022)
+1. Launch (Late April - Early May 2022)
 2. Pre-Season (July/August 2022)
 3. Season/Postseason (September-December 2022)
 
