@@ -15,7 +15,7 @@ This page outlines major changes between the legacy inLeague platform and the 20
 The following outstanding issues will be addressed during the course of the beta.
 
 * [ ] Volunteer registration role selection does not pre-populate divisions based on your players' division(s)
-* [ ] Family Profile not yet implemented
+* [ ] Family Profile is showing all seasons instead of active seasons; no registration links; volunteer tab not available yet
 * [ ] Custom registration content labels cannot begin with dollar signs
 * [ ] Family member / player relationship assignments are not enforcing an assignment for Parent 2
 * [ ] Division Setup should show the age cutoff
