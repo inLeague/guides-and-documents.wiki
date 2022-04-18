@@ -64,9 +64,15 @@ The user interface for the event manager promotes signing up multiple players or
 
 ## Invoice Templates
 
-Platform fees for invoice templates are also **$3 + 3%**. Stripe fees are the same regardless of transaction type. 
+Platform fees for invoice templates are also **$3 + 3%**. Stripe fees are the same regardless of transaction types.
 
 **Refunds**: inLeague platform fees are non-refundable for all invoice templates. 
+
+### Recurring billing
+
+Invoice templates with recurring billing plans are only subject to the $3 fee for the initial payment. Subsequent payments' platform fees will be 3% of each payment.
+
+Note that Stripe may charge higher rates on recurring billing payment plans.
 
 ## Donations
 
@@ -75,3 +81,6 @@ inLeague does not charge platform fees on donations, whether they are made durin
 ## Sponsorships
 
 inLeague does not charge platform fees on sponsorships. 
+
+## Team Transactions
+
