@@ -34,7 +34,7 @@ This roadmap is not exhaustive and other features not listed below may be implem
 * [x] Registration Configuration (bugfixes/polish)
 * [x] Player Registration (bugfixes/polish)
 * [x] Volunteer Registration (bugfixes/polish)
-* [ ] Family Profile 
+* [x] Family Profile 
 * [x] Birth Certificate Collection (bugfixes/polish)
 * [x] Updated Sterling Background Checks (bugfixes/polish)
 * [x] inLeague Platform Fee Accounting Visibility
