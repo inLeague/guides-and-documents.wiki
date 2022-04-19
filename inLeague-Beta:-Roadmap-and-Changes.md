@@ -6,9 +6,8 @@ This page outlines major changes between the legacy inLeague platform and the 20
 
 1. [Known Issues](#known-issues)
 2. [Development Roadmap](#development-roadmap)
-3. [General Changes](#general-changes)
-4. [Player Registration Changes](#player-registration-changes)
-5. [Volunteer Registration Changes](#volunteer-registration-changes)
+3. [Player Registration Changes](#player-registration-changes)
+4. [Volunteer Registration Changes](#volunteer-registration-changes)
 
 ## Known Issues
 
@@ -50,14 +49,6 @@ This roadmap is not exhaustive and other features not listed below may be implem
 * [ ] Updated Team Rosters
 * [ ] Updated Team Medical Releases
 * [ ] Referee/Volunteer Point Assignment
-
-## General Changes
-
-The architecture of the inLeague application has been unified with inLeague Mobile such that all features may be accessed from the web or from the mobile app on iOS or Android. There may be individual cases where functionality differs between the web and mobile versions, but these are likely to be based on Apple policies or UI considerations.
-
-Navigation, displays, and form inputs have been optimized for mobile use. In practice, this means a (slightly) larger number of pages with smaller display areas; public-facing items like registration should feel cleaner and 'simpler' (but may need additional instructional text or polish!)
-
-All functions available in the 20th Anniversary Edition app are accessible via the inLeague API, which is documented according to the OpenAPI specification. 
 
 ## Player Registration Changes
 
