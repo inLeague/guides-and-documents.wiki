@@ -4,13 +4,26 @@
 
 # Table of Contents
 
-1. [Who This Guide Is For](#who-this-guide-is-for)
-2. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
-3. [Beta Test and Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes)
-4. [Legacy Documentation](https://confluence.inleague.org)
-5. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
-6. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
-7. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
+1. [Introduction and General Changes](#introduction-and-general-changes)
+2. [Who This Guide Is For](#who-this-guide-is-for)
+3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
+4. [Beta Test and Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes)
+5. [Legacy Documentation](https://confluence.inleague.org)
+6. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
+7. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
+8. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
+
+## Introduction and General Changes
+
+The "20th Anniversary Edition app" refers to a new "section" of your inLeague instance (available at the base URL followed by `/app`). Users can toggle back and forth between "inLeague Classic" and the 20th Anniversary Edition; logging into one will grant access to both. 
+
+The first release of the 20th Anniversary Edition app focuses on the functions used by the largest number of users: player registration, volunteer registration, account creation and dashboards, and the family profile, as well as referee scheduling. Over time, we will be migrating functions used by the next two largest groups of users (coaches and referees) as well as division coordinators. Check out our [Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes) for more information.
+
+One of the biggest changes is that inLeague's interface is now unified inLeague Mobile such that all features may be accessed from the web or from the mobile app on iOS or Android. There may be individual cases where functionality differs between the web and mobile versions, but these are likely to be based on Apple policies or UI considerations.
+
+Navigation, displays, and form inputs have been optimized for mobile use. In practice, this means a (slightly) larger number of pages with smaller display areas; public-facing items like registration should feel cleaner and 'simpler' (but may need additional instructional text or polish!)
+
+For leagues with tech-savvy users and developers, all functions available in the 20th Anniversary Edition app are accessible via the inLeague API, which is documented according to the OpenAPI specification. 
 
 ## Who This Guide is For
 
