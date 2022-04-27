@@ -160,9 +160,11 @@ Custom content is typically **gated** (restricted) so that it only appears based
 
 Multiple-choice options like radio buttons and drop down menus may have restrictions placed the question and on individual responses. Question options may have a different set of restrictions than the parent question, or no restrictions at all, but they will only appear if the parent question appears.
 
-### Deleting Custom Registration Questions
+### Disabling and Deleting Custom Registration Questions
 
-When registration custom items are deleted from the registration configuration utility, they are preserved in an archive so that any associated data is not deleted. Deleted questions can be viewed from the registration configuration tool.
+When registration custom items are disabled from the registration configuration utility, they are preserved in an archive so that any associated data is not deleted. Disabled questions can be viewed from the registration configuration tool.
+
+Questions that have no response data (e.g. a question you just added) may be deleted outright. Once a custom question has even one response, it cannot be deleted.
 
 
 
