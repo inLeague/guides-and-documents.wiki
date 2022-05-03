@@ -4,18 +4,9 @@ This page outlines major changes between the legacy inLeague platform and the 20
 
 # Table of Contents
 
-1. [Known Issues](#known-issues)
-2. [Development Roadmap](#development-roadmap)
-3. [Player Registration Changes](#player-registration-changes)
-4. [Volunteer Registration Changes](#volunteer-registration-changes)
-
-## Known Issues
-
-The following outstanding issues will be addressed during the course of the beta.
-
-* [ ] Division Setup should show the age cutoff
-* [ ] It is not possible to assign an eligibility rule to a competition for player registration
-* [ ] The user editor is not yet implemented (red 'edit profile' button on volunteer details)
+1. [Development Roadmap](#development-roadmap)
+2. [Player Registration Changes](#player-registration-changes)
+3. [Volunteer Registration Changes](#volunteer-registration-changes)
 
 ## Development Roadmap
 
