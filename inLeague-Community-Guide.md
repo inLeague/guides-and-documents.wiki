@@ -7,7 +7,7 @@
 1. [Introduction and General Changes](#introduction-and-general-changes)
 2. [Who This Guide Is For](#who-this-guide-is-for)
 3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
-4. [Beta Test and Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes)
+4. [Development Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/nLeague-Development-Roadmap)
 5. [Legacy Documentation](https://confluence.inleague.org)
 6. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
 7. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
