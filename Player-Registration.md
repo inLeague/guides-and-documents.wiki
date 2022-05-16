@@ -30,6 +30,10 @@ If our Tournament Program is a season-long (or longer) program with a player poo
 
 The "correct" solution is the one that collects the information you need with the fewest barriers to registration. [inLeague support](mailto:support@inleague.io) is happy to assist with registration setup!
 
+### Describe Your Program
+
+When families go to register players, they will see a 'menu' of each program for which they might have an eligible player. **It is imperative that you describe each program in the Program Administration section** as otherwise the menu will have the program name and no other information. For example, if you have a Core Program and an AYSO VIP Program for special needs players, it's a good idea to briefly cover the distinction in the program description under **Program Administration** so families know where to go.
+
 ## Who May Register
 
 Eligibility for Program Registration is governed by a combination of registration dates, invitation lists, and/or eligibility rules.
