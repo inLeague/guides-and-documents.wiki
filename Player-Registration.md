@@ -58,6 +58,10 @@ Programs that do not have **default eligibility** have three mechanisms to desig
 
 Every competition has an option to ignore registration dates for players who are eligible via one of the three above mechanisms. This option can allow player-based (rather than family-based) "priority registration", or to permit individual players to register outside of the usual registration window without having to re-open registration for everyone.
 
+#### Restricted Registration: Bulk Invitations
+
+The options available under Program Administration are geared towards inviting individual players. To invite several players at once, the report builder has an option available on the result set of any 'All Children' report on 'show bulk operations' that will forward the selected results to an eligibility utility and quickly approve all invitations.
+
 ## Registration Fees and Discounts
 
 Registration fees are maintained by inLeague but may be updated with two business days' notice. Fees can be modified based on a number of factors:
