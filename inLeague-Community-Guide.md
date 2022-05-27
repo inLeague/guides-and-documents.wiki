@@ -15,7 +15,7 @@
 
 ## Introduction and General Changes
 
-The "20th Anniversary Edition app" refers to a new "section" of your inLeague instance (available at the base URL followed by `/app`). Users can toggle back and forth between "inLeague Classic" and the 20th Anniversary Edition; logging into one will grant access to both. 
+The "20th Anniversary Edition app" refers to a new "section" of your inLeague instance (available at the base URL followed by `/app`). Users can toggle back and forth between "inLeague Classic" and the 20th Anniversary Edition; logging into one will grant access to both.
 
 The first release of the 20th Anniversary Edition app focuses on the functions used by the largest number of users: player registration, volunteer registration, account creation and dashboards, and the family profile, as well as referee scheduling. Over time, we will be migrating functions used by the next two largest groups of users (coaches and referees) as well as division coordinators. Check out our [Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes) for more information.
 
@@ -23,7 +23,7 @@ One of the biggest changes is that inLeague's interface is now unified inLeague 
 
 Navigation, displays, and form inputs have been optimized for mobile use. In practice, this means a (slightly) larger number of pages with smaller display areas; public-facing items like registration should feel cleaner and 'simpler' (but may need additional instructional text or polish!)
 
-For leagues with tech-savvy users and developers, all functions available in the 20th Anniversary Edition app are accessible via the inLeague API, which is documented according to the OpenAPI specification. 
+For leagues with tech-savvy users and developers, all functions available in the 20th Anniversary Edition app are accessible via the inLeague API, which is documented according to the OpenAPI specification.
 
 ## Who This Guide is For
 
@@ -84,6 +84,25 @@ For leagues with tech-savvy users and developers, all functions available in the
 </tr>
 </table>
 
+## Registrar & Regional Contact Information by League
+| Region | League | Contact Information |
+|--------|--------|---------------------|
+| 13 | Pasadena AYSO | <https://ayso13.org/contact-us/> |
+| 20 | Santa Monica AYSO | <https://www.ayso20.org/contact-us-2/> |
+| 70 | West Los Angeles AYSO | <https://www.ayso70.org/regional-board/> |
+| 76 | Beverly Hills AYSO | <https://www.ayso76.net/inleague/rosters/admin-roster.cfm> |
+| 78 | Hollywood Wilshire AYSO | <https://www.ayso78.info/Default.aspx?tabid=943548> |
+| 210 | Hinsdale AYSO | <http://aysohinsdale.org/Home/BoardMembers> |
+| 223 | Mt Diablo Soccer | <https://www.mdsoccer.org/board-and-staff/> |
+| 300 | Western Springs, IL AYSO | <http://www.ayso300.org/ayso-board/> |
+| 362 | Glenview, IL AYSO | <https://www.glenviewayso.org/Default.aspx?tabid=610860> |
+| 425 | Winnetka, IL AYSO | <https://www.ayso425.org/Default.aspx?tabid=917784> |
+| 473 | Brooklyn, NY AYSO | <https://www.brooklynayso.org/contacts.php> |
+| 611 | West Side Soccer League | <https://www.wssl.org/about/contact/> |
+| 644 | Weston, Florida AYSO | <http://ayso644.org/contact-2/> |
+| 1505 | San Elijo AYSO (CA) | <https://www.sanelijoayso.org/Default.aspx?tabid=451597> |
+
+
 ## Contributing and League-Specific Guides
 
-While this guide is maintained by inLeague, all inLeague liaisons and commissioners can submit edits or additions or even publish their own guides. All you need is a (free) login to our wiki & issue tracker -- contact support@inleague.io to get one!
+While this guide is maintained by inLeague, all inLeague liaisons and commissioners can submit edits or additions or even publish their own guides. All you need is a (free) login to our wiki & issue tracker -- contact [support@inleague.io](mailto:support@inleague.io) to get one!
