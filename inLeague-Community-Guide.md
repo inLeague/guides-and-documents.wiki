@@ -1,4 +1,4 @@
-# inLeague 20th Anniversary Edition Community Guide (Beta)
+# inLeague 20th Anniversary Edition Community Guide
 
 ![inleague-20th](uploads/45580694fc426e05d78e20932403a8fc/inleague-20th.png)
 
