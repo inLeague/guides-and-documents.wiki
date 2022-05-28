@@ -3,7 +3,7 @@
 # Table of Contents
 
 1. [Introduction to Volunteer Membership](#introduction-to-volunteer-membership)
-2. [Affinity and AYSO Volunteer Management](#affinity-and-AYSO-volunteer-management)
+2. [Affinity and AYSO Volunteer Management](#affinity-and-ayso-volunteer-management)
 3. [Background Checks](#background-checks)
 4. [inLeague System Access and Eligibility Rules](#inleague-system-access-and-eligibliity-rules)
 5. [Youth Volunteers](#youth-volunteers)
