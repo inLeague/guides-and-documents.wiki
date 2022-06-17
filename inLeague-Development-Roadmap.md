@@ -66,7 +66,6 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 * (**Referee Scheduler**) Numerous UI tweaks & improvements (suggestions from Richard Safran @ WSSL)
 * (**AYSOU**) Improved formatting on eTrainU/AYSOU transition page for some devices
 * (**General**) Begin naming transition from "competition" to "program" (these are synonymous)  
-* (**General**) All players no longer appear as female
 * (**General**) Bugfixes related to Stripe / card transactions and resulting email confirmations referring to the wrong league
 * (**Volunteers**) Only collect DOB when a user volunteers in a role triggering AYSO Membership; allow users to edit their names and DOBs prior to registering with AYSO for the first time.
 * (**Registration**) Show the summary of the registration fee (i.e. why that particular fee is due).
