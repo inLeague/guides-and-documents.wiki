@@ -26,7 +26,7 @@ This roadmap is not exhaustive and other features not listed below may be implem
 * [x] Updated Sterling Background Checks (bugfixes/polish)
 * [x] inLeague Platform Fee Accounting Visibility
 * [x] inLeague Platform Fee Transferrable Registration Credit
-* [ ] Expanded navigation links between legacy and 20th Anniversary Edition app
+* [x] Expanded navigation links between legacy and 20th Anniversary Edition app
 
 ### Phase 2: Pre-Season (July/August 2022)
 
