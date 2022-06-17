@@ -8,10 +8,11 @@
 2. [Who This Guide Is For](#who-this-guide-is-for)
 3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
 4. [Development Roadmap and System Updates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/nLeague-Development-Roadmap)
-5. [Legacy Documentation](https://confluence.inleague.org)
-6. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
-7. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
-8. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
+5. [Changes from the inLeague Legacy Platform](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Changes-from-the-inLeague-Legacy-Platform)
+6. [Legacy Documentation](https://confluence.inleague.org)
+7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
+8. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
+9. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
 
 ## Introduction and General Changes
 
