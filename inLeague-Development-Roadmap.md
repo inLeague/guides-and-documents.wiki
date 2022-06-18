@@ -64,6 +64,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 * (**Admin**) User & Volunteer lookup search results are preserved if the user navigates 'back' to the page
 * (**Teams**) Legacy team assignment tools now respect program-specific registration for MY2022+ registrations
 * (**Referee Scheduler**) Numerous UI tweaks & improvements (suggestions from Richard Safran @ WSSL)
+* (**Report Builder**) Added additional filters for Program-specific registration
 * (**AYSOU**) Improved formatting on eTrainU/AYSOU transition page for some devices
 * (**General**) Begin naming transition from "competition" to "program" (these are synonymous)  
 * (**General**) Bugfixes related to Stripe / card transactions and resulting email confirmations referring to the wrong league
