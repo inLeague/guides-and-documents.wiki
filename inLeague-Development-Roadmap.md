@@ -65,6 +65,8 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 * (**Teams**) Legacy team assignment tools now respect program-specific registration for MY2022+ registrations
 * (**Referee Scheduler**) Numerous UI tweaks & improvements (suggestions from Richard Safran @ WSSL)
 * (**Report Builder**) Added additional filters for Program-specific registration
+* (**Registration**) Added 'bulk invitation' tool for transferring result sets from the report builder to program registration eligibility
+* (**Registration**) Expanded Side-by-Side functionality to render players eligible or ineligible for program A based on eligibility or registration status in Program B
 * (**AYSOU**) Improved formatting on eTrainU/AYSOU transition page for some devices
 * (**General**) Begin naming transition from "competition" to "program" (these are synonymous)  
 * (**General**) Bugfixes related to Stripe / card transactions and resulting email confirmations referring to the wrong league
