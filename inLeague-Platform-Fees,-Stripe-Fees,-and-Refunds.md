@@ -18,7 +18,7 @@ How and when platform fees apply depends on the mechanism used (see below). **St
 
 Stripe ordinarily charges 2.9% + 30 cents of all transactions; inLeague has negotiated this down to 2.7% + 30 cents for all of our customers. 
 
-While it was once the case that Stripe fees were not charged on transactions refunded prior to 'settling' (within the first 12-24 hours after the original charge), this is no longer the case. **Stripe fees are non-refundable.**
+Long ago, credit card fees were not charged on transactions refunded prior to 'settling' (within the first 12-24 hours after the original charge). This is no longer the case. **Stripe fees are non-refundable.**
 
 Stripe (and inLeague) will still allow a full refund, but the league is responsible for the Stripe Fee 'portion' of the transaction.
 
