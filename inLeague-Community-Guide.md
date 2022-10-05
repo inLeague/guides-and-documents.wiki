@@ -7,7 +7,7 @@
 1. [Introduction and General Changes](#introduction-and-general-changes)
 2. [Who This Guide Is For](#who-this-guide-is-for)
 3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
-4. [Development Roadmap and System Updates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/nLeague-Development-Roadmap)
+4. [Development Roadmap and System Updates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Development-Roadmap)
 5. [Changes from the inLeague Legacy Platform](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Changes-from-the-inLeague-Legacy-Platform)
 6. [Legacy Documentation](https://confluence.inleague.org)
 7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
