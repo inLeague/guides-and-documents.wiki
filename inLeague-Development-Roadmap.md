@@ -17,7 +17,7 @@ We will be maintaining an informal roadmap for development at least through 2022
 
 This roadmap is not exhaustive and other features not listed below may be implemented in 2022.
 
-### Phase 1: Launch (Mid April - Early May 2022)
+### Launch (Mid April - Early May 2022)
 * [x] Registration Configuration (bugfixes/polish)
 * [x] Player Registration (bugfixes/polish)
 * [x] Volunteer Registration (bugfixes/polish)
@@ -28,16 +28,10 @@ This roadmap is not exhaustive and other features not listed below may be implem
 * [x] inLeague Platform Fee Transferrable Registration Credit
 * [x] Expanded navigation links between legacy and 20th Anniversary Edition app
 
-### Phase 2: Pre-Season (July/August 2022)
-
-* [ ] Team Assignments
-* [ ] Updated Medical Releases
-
-### Phase 3: Season/Postseason (September-December 2022)
+### Season/Postseason (September-December 2022)
 
 * [ ] Updated Team Rosters
-* [ ] Updated Team Medical Releases
-* [ ] Referee/Volunteer Point Assignment
+* [x] Updated Team Medical Releases
 
 ## System Updates and Patch Notes
 
