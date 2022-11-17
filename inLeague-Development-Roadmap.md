@@ -5,7 +5,7 @@ This page contains the official inLeague 'changelog' and outlines major changes 
 # Table of Contents
 
 1. [Development Roadmap](#development-roadmap)
-2. [System Updates & Patch Notes](system-updates-and-patch-notes)
+2. [System Updates & Release Notes](release-notes)
 
 ## Development Roadmap
 
