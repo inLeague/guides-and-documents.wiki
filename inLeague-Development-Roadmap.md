@@ -1,6 +1,6 @@
 > [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
 
-This page outlines major changes between the legacy inLeague platform and the 20th Anniversary Edition launched in the Spring of 2022 for Fall 2022 registration.
+This page contains the official inLeague 'changelog' and outlines major changes between the legacy inLeague platform and the 20th Anniversary Edition launched in the Spring of 2022 for Fall 2022 registration.
 
 # Table of Contents
 
@@ -9,34 +9,10 @@ This page outlines major changes between the legacy inLeague platform and the 20
 
 ## Development Roadmap
 
-We will be maintaining an informal roadmap for development at least through 2022. The roadmap currently has three phases:
+This roadmap is not exhaustive. inLeague is required to maintain integration with third parties (Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. Launch (Late April - Early May 2022)
-2. Pre-Season (July/August 2022)
-3. Season/Postseason (September-December 2022)
-
-This roadmap is not exhaustive and other features not listed below may be implemented in 2022.
-
-### Launch (Mid April - Early May 2022)
-* [x] Registration Configuration (bugfixes/polish)
-* [x] Player Registration (bugfixes/polish)
-* [x] Volunteer Registration (bugfixes/polish)
-* [x] Family Profile 
-* [x] Birth Certificate Collection (bugfixes/polish)
-* [x] Updated Sterling Background Checks (bugfixes/polish)
-* [x] inLeague Platform Fee Accounting Visibility
-* [x] inLeague Platform Fee Transferrable Registration Credit
-* [x] Expanded navigation links between legacy and 20th Anniversary Edition app
-
-### Season/Postseason (September-December 2022)
-
-* [ ] Updated Team Rosters
-* [x] Updated Team Medical Releases
-
-## System Updates and Patch Notes
-
-1. [Version History](#version-history)
-2. [Release Patch Notes](#release-patch-notes)
+1. **Spring 2023**: The major projects underway in advance of the Fall 2023 season are the **Event Manager re-write**, **Registration waitlist/delayed payment management**, and **registration coupons**.
+2. Additional projects pending requirements gathering and review include the **game scheduler re-write** and **Affinity Team Roster integration**.
 
 ### Version History
 
@@ -50,7 +26,27 @@ This roadmap is not exhaustive and other features not listed below may be implem
 
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020; updates prior to that point may be found on our [legacy documentation site](https://confluence.inleague.org/display/IUG/System+Updates). 
 
-### Release Patch Notes
+### Release Notes
+
+### Version 4.2.0 (Winter 2022-23; inLeague Mobile v3.19)
+* (**Rosters**) Added the new 'Affinity-style' AYSO Official Team Roster. 
+* (**Rosters**) Added an additional line-up card option for 8ths.
+* (**Games**) Score input enhancements to streamline UI navigation.
+* (**Games**) Added comments to the game schedule.
+* (**Reporting**) Added program-specific output fields to the report builder for program fee and program registration date.
+* (**Mobile**) Added 'remember password' feature.
+* (**Mobile**) Improved mobile app performance and added support for Android 13
+* (**Meta**) Implemented Google Analytics / Google Tag Manager on 20th Anniversary Edition (via GTM ID specified in the control panel)
+* (**Admin**) Added manual program reassignment and waitlist status modification from the player editor.
+* (**Admin**) Added a player merge tool to combine duplicate player records.
+* (**Admin**) Added 'reset volunteer' function to the user editor to disconnect volunteer AYSO ID and Affinity/Stack ID.
+* (**Admin**) Updated registration clone tool to work with new-style program-specific registrations.
+* (**AYSO**) When sending player and volunteer records to AYSO/Affinity, strip out unicode characters and replace them with non-unicode characters (via Junidecode)
+* (**Referees**) Added field filter to the referee scheduler.
+* (**Referees**) Replaced numerous references to 'eAYSO Current' with Risk Status & Risk Status Expiration.
+* (**Referees**) When manually assigning a referee to a slot, the lookup will now retrieve any referee with a valid risk status instead of any referee who had logged in within the last year.
+* (**Rosters**) Updated medical release tool to retire legacy Yozons HTML form and replaced it with the Affinity ELA hydrated from inLeague e-signature data. Implemented individual medical release link on user dashboard and bulk medical release link from the team rosters function.
+* (**System**) Engine/Framework updates: Coldbox 6.6 --> 6.8; Lucee 5.3.8 --> 5.3.9
 
 #### Version 4.1.0 (Summer 2022)
 
