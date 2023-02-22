@@ -11,6 +11,7 @@
 5. [Changes from the inLeague Legacy Platform](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Changes-from-the-inLeague-Legacy-Platform)
 6. [Legacy Documentation](https://confluence.inleague.org)
 7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
+8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
 8. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
 9. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
 
