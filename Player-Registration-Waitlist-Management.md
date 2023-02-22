@@ -24,7 +24,7 @@ Players may register for multiple programs in one season and it is possible for 
 
 Waitlist modes are configured in the **Seasonal Settings** tab of **Program Administration**:
 
-![image](uploads/b9ca2f52daa150796c63ab46333696ec/image.png)
+![image](uploads/54883295b1f66adedda6edbbd7c42ff5/image.png)
 
 ### Classic Waitlist (Full Payment at Registration - Default)
 
