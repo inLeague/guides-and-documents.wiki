@@ -48,7 +48,13 @@ Please note that inLeague never saves credit card numbers and that payment metho
 
 **Cons**: Requires willingness to automatically charge a previously submitted credit card, or else waiting for registrants to submit payment after being invited from the waitlist manager. 
 
-inLeague recommends customizing the content of the 'invitation to complete payment' email (under **seasonal settings**) for leagues that do not intend to automatically charge the submitted card:
+inLeague recommends customizing the content of the 'invitation to complete payment' email (under **seasonal settings**) for leagues that do not intend to automatically charge the submitted card. Each invitation email consists of two customizable sections:
+
+1. A league-wide **content chunk** that applies to all invitations for all programs in all seasons, editable from the **content search** utility:
+
+![image](uploads/03ef4ab83910ed962aae5dfbc9152e1b/image.png)
+
+2. A program- and season-specific message that can be edited from **Seasonal Settings** under **Program Administration**.
 
 ![image](uploads/50cd9a3eed42ce37c7b798f8e6a91fa9/image.png)
 
