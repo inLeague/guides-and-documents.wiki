@@ -5,6 +5,8 @@ inLeague offers two mechanisms to reduce fees for individual users or players: *
 | Coupons      |      Yes     |  Yes   |      No*      |    No*            |    No
 | Scholarships |      Yes     |  Yes   |     Yes       |    No             |    No
 
+(*) Future support planned
+
 ## How Discounts Work
 
 * Both coupons and scholarships can apply a **percentage** discount or else a **fixed** dollar amount.
