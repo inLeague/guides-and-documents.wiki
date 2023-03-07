@@ -12,6 +12,7 @@ inLeague offers two mechanisms to reduce fees for individual users or players: *
 * Both coupons and scholarships can apply a **percentage** discount or else a **fixed** dollar amount.
 * Both coupons and scholarships can reduce a payment to $0.
 * Both coupons and scholarships can have expiration dates.
+* Coupons and scholarships do not stack with one another (only the 'best' will apply)
 * Neither coupons nor scholarships will apply to donations.
 
 ## Coupons
