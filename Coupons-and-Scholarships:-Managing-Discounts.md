@@ -30,6 +30,8 @@ In order to be valid, a coupon must apply to either:
 
 When creating a coupon, you will be prompted to select one of the above, or else designate a **wildcard** coupon that can apply to all programs in all seasons, and all events. 
 
+Coupons applied to registration for a program are not automatically renewed for following seasons: for example, if you create a coupon for the Fall 2023 season of your Core Program, it will not automatically apply to your Fall 2024 season unless you explicitly attach it to Fall 2024 as well.
+
 ### Coupon Redemption: Number of Uses, Expiration Date, and How To Use
 
 Coupon codes are entered on the payment page for any invoice in the 20th Anniversary Edition app. If an expiration date is set, coupons can be used up until the expiration date (e.g a coupon that expires on January 1, 2023 can be used at any point up to or on January 1st, until midnight on January 2nd in your league's local time). Coupons without an expiration date will never expire.
