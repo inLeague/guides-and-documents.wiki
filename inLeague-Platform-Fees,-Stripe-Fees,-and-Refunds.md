@@ -1,6 +1,6 @@
 > [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
 
-This page details how inLeague platform fees are collected, how the amounts are determined, and which platform fees are refundable.
+This page details how inLeague platform fees are collected, additional terms of service related to fee collection, how the amounts are determined, and which platform fees are refundable.
 
 Every league has several mechanisms available to collect fees:
 
@@ -13,6 +13,10 @@ Every league has several mechanisms available to collect fees:
 inLeague collects **Platform Fees** on most transactions processed through inLeague. These platform fees are distinct from Stripe Fees that go to the merchant services processor; while inLeague negotiates a group discount for Stripe fees, we do not have anything to do with them and do not receive any portion of them.
 
 How and when platform fees apply depends on the mechanism used (see below). **Stripe Fees and inLeague Fees** are visible from the **Transaction Ledger** report.
+
+## Terms of Service
+
+Any program, activity, or event for which inLeague is used in any capacity to manage or register players or volunteers that also collects fees must use inLeague to collect those fees. Exceptions are made depending on the particular requirements of the program (e.g. participation in an external provider of youth sports by a team originating in inLeague) where it is not possible to use inLeague. Absent such an exception, no event or program may be hosted on inLeague that collects a fee if that fee is collected offline or elsewhere.
 
 ## Stripe Fees and Refunds
 
