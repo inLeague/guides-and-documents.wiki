@@ -25,6 +25,8 @@ Leagues have the option of requiring 2FA for all users with system access greate
 * System Administrators
 * Birth Certificate Administrator
 
+To enable **mandatory 2FA for administrators**, navigate to the control panel and look for the league option **Require 2FA for Admin**.
+
 When this option is enabled, **no users with the above access will be able to login without using two factor authentication**. Please note that the legacy inLeague application does not support 2FA: when your league requires 2FA for administrative users, they must login via the 20th Anniversary Edition interface, after which they can navigate to inLeague Classic if necessary.
 
 ### Removing or Changing 2FA
