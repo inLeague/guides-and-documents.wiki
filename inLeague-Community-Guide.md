@@ -12,9 +12,9 @@
 6. [Legacy Documentation](https://confluence.inleague.org)
 7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
 8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
-8. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
-9. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
-
+9. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
+10. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
+11. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
 ## Introduction and General Changes
 
 The "20th Anniversary Edition app" refers to a new "section" of your inLeague instance (available at the base URL followed by `/app`). Users can toggle back and forth between "inLeague Classic" and the 20th Anniversary Edition; logging into one will grant access to both.
