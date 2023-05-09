@@ -1,5 +1,7 @@
 > [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
 
+inLeague Stripe Account Contact: Nikhil Kamath <nikhilk@stripe.com> and Stripe Support (https://support.stripe.com/)
+
 This page details how inLeague platform fees are collected, additional terms of service related to fee collection, how the amounts are determined, and which platform fees are refundable.
 
 Every league has several mechanisms available to collect fees:
