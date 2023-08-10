@@ -4,17 +4,19 @@
 
 # Table of Contents
 
-1. [Introduction and General Changes](#introduction-and-general-changes)
-2. [Who This Guide Is For](#who-this-guide-is-for)
-3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
-4. [Development Roadmap and System Updates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Development-Roadmap)
-5. [Changes from the inLeague Legacy Platform](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Changes-from-the-inLeague-Legacy-Platform)
-6. [Legacy Documentation](https://confluence.inleague.org)
-7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
-8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
-9. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
+ 1. [Introduction and General Changes](#introduction-and-general-changes)
+ 2. [Who This Guide Is For](#who-this-guide-is-for)
+ 3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
+ 4. [Development Roadmap and System Updates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Development-Roadmap)
+ 5. [Changes from the inLeague Legacy Platform](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Changes-from-the-inLeague-Legacy-Platform)
+ 6. [Legacy Documentation](https://confluence.inleague.org)
+ 7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
+ 8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
+ 9. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
 10. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
 11. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
+12. [Player and Coach ID Cards](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-and-Coach-ID-Cards)
+
 ## Introduction and General Changes
 
 The "20th Anniversary Edition app" refers to a new "section" of your inLeague instance (available at the base URL followed by `/app`). Users can toggle back and forth between "inLeague Classic" and the 20th Anniversary Edition; logging into one will grant access to both.
@@ -81,30 +83,30 @@ For leagues with tech-savvy users and developers, all functions available in the
 <td>
 
 * This Guide
-* inLeague Support: [**support@inleague.io**](mailto:support@inleague.io)
+* inLeague Support: **support@inleague.io**
 </td>
 </tr>
 </table>
 
 ## Registrar & Regional Contact Information by League
+
 | Region | League | Contact Information |
 |--------|--------|---------------------|
-| 13 | Pasadena AYSO | <https://ayso13.org/contact-us/> |
-| 20 | Santa Monica AYSO | <https://www.ayso20.org/contact-us-2/> |
-| 70 | West Los Angeles AYSO | <https://www.ayso70.org/regional-board/> |
-| 76 | Beverly Hills AYSO | <https://www.ayso76.net/inleague/rosters/admin-roster.cfm> |
-| 78 | Hollywood Wilshire AYSO | <https://www.ayso78.info/Default.aspx?tabid=943548> |
-| 210 | Hinsdale AYSO | <http://aysohinsdale.org/Home/BoardMembers> |
-| 223 | Mt Diablo Soccer | <https://www.mdsoccer.org/board-and-staff/> |
-| 300 | Western Springs, IL AYSO | <http://www.ayso300.org/ayso-board/> |
-| 362 | Glenview, IL AYSO | <https://www.glenviewayso.org/Default.aspx?tabid=610860> |
-| 425 | Winnetka, IL AYSO | <https://www.ayso425.org/Default.aspx?tabid=917784> |
-| 473 | Brooklyn, NY AYSO | <https://www.brooklynayso.org/contacts.php> |
-| 611 | West Side Soccer League | <https://www.wssl.org/about/contact/> |
-| 644 | Weston, Florida AYSO | <http://ayso644.org/contact-2/> |
-| 1505 | San Elijo AYSO (CA) | <https://www.sanelijoayso.org/Default.aspx?tabid=451597> |
-
+| 13 | Pasadena AYSO | https://ayso13.org/contact-us/ |
+| 20 | Santa Monica AYSO | https://www.ayso20.org/contact-us-2/ |
+| 70 | West Los Angeles AYSO | https://www.ayso70.org/regional-board/ |
+| 76 | Beverly Hills AYSO | https://www.ayso76.net/inleague/rosters/admin-roster.cfm |
+| 78 | Hollywood Wilshire AYSO | https://www.ayso78.info/Default.aspx?tabid=943548 |
+| 210 | Hinsdale AYSO | http://aysohinsdale.org/Home/BoardMembers |
+| 223 | Mt Diablo Soccer | https://www.mdsoccer.org/board-and-staff/ |
+| 300 | Western Springs, IL AYSO | http://www.ayso300.org/ayso-board/ |
+| 362 | Glenview, IL AYSO | https://www.glenviewayso.org/Default.aspx?tabid=610860 |
+| 425 | Winnetka, IL AYSO | https://www.ayso425.org/Default.aspx?tabid=917784 |
+| 473 | Brooklyn, NY AYSO | https://www.brooklynayso.org/contacts.php |
+| 611 | West Side Soccer League | https://www.wssl.org/about/contact/ |
+| 644 | Weston, Florida AYSO | http://ayso644.org/contact-2/ |
+| 1505 | San Elijo AYSO (CA) | https://www.sanelijoayso.org/Default.aspx?tabid=451597 |
 
 ## Contributing and League-Specific Guides
 
-While this guide is maintained by inLeague, all inLeague liaisons and commissioners can submit edits or additions or even publish their own guides. All you need is a (free) login to our wiki & issue tracker -- contact [support@inleague.io](mailto:support@inleague.io) to get one!
+While this guide is maintained by inLeague, all inLeague liaisons and commissioners can submit edits or additions or even publish their own guides. All you need is a (free) login to our wiki & issue tracker -- contact support@inleague.io to get one!
