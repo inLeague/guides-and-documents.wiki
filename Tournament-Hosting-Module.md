@@ -13,9 +13,21 @@ To conduct a tournament using inLeague:
 * The hosting league must have an inLeague instance with a valid, active Stripe account configured through inLeague.
 * A program may have only one tournament per season. A league may have more than one tournament per season, but they must be for separate programs.
 
+## Tournament Workflow
+
+1. The hosting league configures the divisions, fees, and registration dates for the tournament.
+2. The hosting league configures the registration form for the tournament.
+3. Once registration opens, a tournament team administrator, tournament team coach, or regional commissioner from another league submits registration forms and coach contact information for one or more teams as well as payment for each team. 
+4. (Optional) Each team submits a slate of referees, if required. This requirement can be prior to team submission (referees must be submitted with the registration form) or after submission.
+5. Each team submits their roster of players by entering each player's AYSO ID, uniform number, and last name. Player data is pulled from Affinity to populate rosters.
+6. The hosting league approves or drops each registered team.
+7. The hosting league schedules games using the approved teams.
+8. The hosting league assigns referees to games, or (if preferred) open up the referee scheduler for self-scheduling.
+9. (Optional) After the tournament, referee deposits are processed for teams that did not supply referees.
+
 ## Tournament Fees and Referee Deposits
 
-Tournament fees are levied **per-team** and may be configured by the hosting league on a per-division basis. 
+Tournament fees are levied **per-team** and may be configured by the hosting league on a per-division basis.
 
 Tournament fees may be paid on-line via credit card, or, optionally, via check sent offline to the hosting league. inLeague does not currently support electronic checks but is evaluating this option depending on the popularity of the tournament hosting module.
 
@@ -38,10 +50,28 @@ inLeague fees are collected automatically from credit card transactions. inLeagu
 
 ## Setting Up a Tournament
 
-Select **Tournament Hosting** under the **Programs** menu and select the program and season in which the tournament will occur. The season you select is significant for the players and coaches from the **local** league; only the membership year matters for players and coaches coming from other leagues (i.e. it doesn't matter if you're hosting a Spring 2024 tournament and another league wants to sign up a Fall 2023 player or coach; however, your league can only supply players and coaches from the season you select!)
+### Before You Begin
+
+The program for the tournament must be configured under **Program Administration** and **Seasonal Settings** and **Division Settings** before the tournament module will function:
+
+* Under **Program Administration**: Unless your league's players register explicitly to participate in your tournament, it's likely that **Has Registration** should be **disabled** and that your tournament program will form local teams from players registered from other programs (e.g. Core). Select the source of registered players for your tournament program at the bottom of **Program Administration**.
+* **Seasonal Settings** are only relevant to your tournament if you register local players explicitly for your tournament instead of pulling them from another program. If you need regular, local player registration for your tournament, configure it here. (Players from other leagues will not register this way)
+* **Division Settings** are the most important: make sure that only divisions relevant to your tournament are marked as active. Division caps are generally not used for tournaments as they do not apply to teams from other regions.
+
+### Enable the Tournament
+
+Select **Tournament Configuration** under the **Tournaments** menu and select the program and season in which the tournament will occur. The season you select is significant for the players and coaches from the **local** league; only the membership year matters for players and coaches coming from other leagues (i.e. it doesn't matter if you're hosting a Spring 2024 tournament and another league wants to sign up a Fall 2023 player or coach; however, your league can only supply players and coaches from the season you select!)
 
 You will be greeted with the default 'no tournament yet' page:
 
 ![image.png](uploads/99afae4901380f8471f05738a37f77de/image.png)
 
-Select **Enable Tournament**.
+Select **Enable Tournament** to display the **Registration Dates** and **Active Divisions.**
+
+### Registration Dates and Referee Requirement
+
+Designate the date and time (in your league's local time zone) when teams from other regions can sign up for the tournament. 
+
+Optionally, you may require that teams submit a slate of referees along with their team registration. If this option is enabled, referees must be submitted with the team at the time of registration. If this option is not enabled, referees may be submitted after the initial registration. The default for this option is **disabled** (referees can be submitted after registration)
+
+### Active Divisions
