@@ -2,6 +2,8 @@ inLeague manages **Programs** (sometimes called **Competitions**) that occur in 
 
 A **tournament** is an add-on to a program for a season in which teams outside the league hosting the inLeague instance may sign up to participate, submit coaches, players, and referees, and pay tournament fees or referee deposits.
 
+[[_TOC_]]
+
 ## Tournament Hosting Requirements
 
 Tournament hosting is available to all AYSO regions, whether or not they use inLeague for any other functions. **AYSO Regions who are not current customers must contact inLeague Support** (support@inleague.io) **to configure an instance of inLeague at least 3 weeks prior to the start of tournament registration.**
@@ -17,7 +19,7 @@ To conduct a tournament using inLeague:
 
 1. The hosting league configures the divisions, fees, and registration dates for the tournament.
 2. The hosting league configures the registration form for the tournament.
-3. Once registration opens, a tournament team administrator, tournament team coach, or regional commissioner from another league submits registration forms and coach contact information for one or more teams as well as payment for each team. 
+3. Once registration opens, a tournament team administrator, tournament team coach, or regional commissioner from another league submits registration forms and coach contact information for one or more teams as well as payment for each team.
 4. (Optional) Each team submits a slate of referees, if required. This requirement can be prior to team submission (referees must be submitted with the registration form) or after submission.
 5. Each team submits their roster of players by entering each player's AYSO ID, uniform number, and last name. Player data is pulled from Affinity to populate rosters.
 6. The hosting league approves or drops each registered team.
@@ -48,7 +50,7 @@ All credit card transactions made through inLeague for any purpose are subject t
 
 inLeague fees are collected automatically from credit card transactions. inLeague will send an invoice for teams paying via check upon the completion of the tournament.
 
-## Setting Up a Tournament
+## Tournament Setup: Initial Configuration
 
 ### Before You Begin
 
@@ -70,8 +72,14 @@ Select **Enable Tournament** to display the **Registration Dates** and **Active 
 
 ### Registration Dates and Referee Requirement
 
-Designate the date and time (in your league's local time zone) when teams from other regions can sign up for the tournament. 
+Designate the date and time (in your league's local time zone) when teams from other regions can sign up for the tournament.
 
 Optionally, you may require that teams submit a slate of referees along with their team registration. If this option is enabled, referees must be submitted with the team at the time of registration. If this option is not enabled, referees may be submitted after the initial registration. The default for this option is **disabled** (referees can be submitted after registration)
 
-### Active Divisions
+### Opening Divisions For Registration
+
+The first step of tournament registration is selecting the division for the team being registered, so the hosting league must specify which division(s) are open for registration, the number of teams permitted to register, the registration fee and optional referee deposit amount, and the number of referees that each team must submit.
+
+When a tournament is first configured, no divisions are active and each one must be added. The list of possible divisions is drawn from the list of active divisions under **Program Administraiton --\> Division Setup.**
+
+## Tournament Setup: Configuring the Registration Form
