@@ -43,12 +43,12 @@ All credit card transactions made through inLeague for any purpose are subject t
 
 #### inLeague Fees
 
-**inLeague fees for tournament registrations are being evaluated and are subject to change**.
+**inLeague platform fees for tournament registrations are being evaluated and are subject to change**.
 
 * **Local** teams belonging to the hosting league pay the standard inLeague fee of **$3 + 3%** of the associated tournament and/or referee deposit fee.
 * **Visiting** teams from other leagues pay **$6 + 6%** of the associated tournament and/or referee deposit fee.
 
-inLeague fees are collected automatically from credit card transactions. inLeague will send an invoice for teams paying via check upon the completion of the tournament.
+inLeague platform fees are collected automatically from credit card transactions. inLeague will send an invoice for teams paying via check upon the completion of the tournament. Platform fees are due on the tournament fee for the team's division whether or not the team actually pays the fee. 
 
 ## Tournament Setup: Initial Configuration
 
@@ -68,13 +68,29 @@ You will be greeted with the default 'no tournament yet' page:
 
 ![image.png](uploads/99afae4901380f8471f05738a37f77de/image.png)
 
-Select **Enable Tournament** to display the **Registration Dates** and **Active Divisions.**
+Select **Enable Tournament** to display the initial configuration options, **Registration Dates** and **Active Divisions.**
 
 ### Registration Dates and Referee Requirement
 
 Designate the date and time (in your league's local time zone) when teams from other regions can sign up for the tournament.
 
 Optionally, you may require that teams submit a slate of referees along with their team registration. If this option is enabled, referees must be submitted with the team at the time of registration. If this option is not enabled, referees may be submitted after the initial registration. The default for this option is **disabled** (referees can be submitted after registration)
+
+### Local Team Payment Configuration
+
+The default behavior for tournament registration is that teams from the local (hosting) league do not have to pay the registration fee. They are still required to complete the registration form.
+
+To requirement payments or referee deposits from local teams, enable one or both of the **Local teams subject to** fee/deposit checkboxes. These settings will apply to any teams registered after the setting is changed; it is not retroactive.
+
+### Configure Registration Instructions and Completion Text
+
+Expand the selection marked **Registration Instructions / Completion Text** to edit optional text that can appear either at the beginning or end of the tournament registration process.
+
+![image.png](uploads/ce47d77d54fd823835abf15b7be4bed5/image.png)
+
+Every tournament has a landing page after a user enters their AYSO ID and name (or logs in, for returning users). The first step of tournament registration is to select the division for the team being registered. Instructions for the landing page will be displayed prior to division selection.
+
+After payment is submitted, any text or HTML in the second box for **Text Displayed upon Completing Registration** will be shown.
 
 ### Opening Divisions For Registration
 
