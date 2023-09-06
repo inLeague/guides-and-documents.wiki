@@ -45,10 +45,14 @@ All credit card transactions made through inLeague for any purpose are subject t
 
 **inLeague platform fees for tournament registrations are being evaluated and are subject to change**.
 
+inLeague platform fees are deducted from tournament team registrations paid via credit card automatically as follows:
+
 * **Local** teams belonging to the hosting league pay the standard inLeague fee of **$3 + 3%** of the associated tournament and/or referee deposit fee.
 * **Visiting** teams from other leagues pay **$6 + 6%** of the associated tournament and/or referee deposit fee.
 
-inLeague platform fees are collected automatically from credit card transactions. inLeague will send an invoice for teams paying via check upon the completion of the tournament. Platform fees are due on the tournament fee for the team's division whether or not the team actually pays the fee.
+**inLeague supports paying tournament fees via paper check mailed to the hosting region; the hosting region is responsible for the platform fees, which are $15 + 6%.** These fees cover the cost of manual reconciliation and invoicing and are meant to encourage payment via credit card. 
+
+inLeague will send an invoice for teams paying via check upon the completion of the tournament. Platform fees are due on the tournament fee for the team's division whether or not the team actually pays the fee.
 
 ## Tournament Setup: Initial Configuration
 
@@ -69,6 +73,10 @@ You will be greeted with the default 'no tournament yet' page:
 ![image.png](uploads/99afae4901380f8471f05738a37f77de/image.png)
 
 Select **Enable Tournament** to display the initial configuration options, **Registration Dates** and **Active Divisions.**
+
+### League Contact Email
+
+Tournaments must have a contact email that will serve as the reply-to for registration receipts and which will receive a copy of all tournament registrations.
 
 ### Registration Dates and Referee Requirement
 
@@ -96,7 +104,7 @@ After payment is submitted, any text or HTML in the second box for **Text Displa
 
 The first step of tournament registration is selecting the division for the team being registered, so the hosting league must specify which division(s) are open for registration, the number of teams permitted to register, the registration fee and optional referee deposit amount, and the number of referees that each team must submit.
 
-When a tournament is first configured, no divisions are active and each one must be added. The list of possible divisions is drawn from the list of active divisions under **Program Administraiton --\> Division Setup.** Select **Add a New Division** to specify the fees, maximum number of teams (including local teams), and the number of required referees (if different from the tournament default) 
+When a tournament is first configured, no divisions are active and each one must be added. The list of possible divisions is drawn from the list of active divisions under **Program Administraiton --\> Division Setup.** Select **Add a New Division** to specify the fees, maximum number of teams (including local teams), and the number of required referees (if different from the tournament default)
 
 ![image.png](uploads/cdb3dace72e50ed4265a5b1ee8f1dc83/image.png)
 
@@ -118,3 +126,23 @@ To collect additional team registration data, select **Edit Registration Form** 
 * Arbitrary HTML (display only)
 
 ### Registration Question Point Values
+
+inLeague provides a simple mechanism to assign point values to any multi-select form field (select/drop-downs, radio buttons, or checkboxes). These sum of these point values are assigned to the registering team to capture a simple measurement of the character or quality of the team being registered. 
+
+## Inviting Teams to Register
+
+inLeague refers to a user who registers a tournament team as a 'tournament team administrator' (whether or not they may also be the head coach or the RC from their region). Local users may also become tournament team administrators. Tournament team administrators are responsible for:
+
+* Submitting the registration form for one or more teams
+* Paying the tournament fee (and optional referee deposit) via credit card or paper check
+* Submitting the team roster (which requires the AYSO ID and last name of each player)
+* Submitting the AYSO ID and last name of each referee
+* Submitting the AYSO ID and last name of all coaches
+
+The URL for your league's tournament registration portal is the 'Tournament Registration' link on your inLeague instance, which is `https://yourInleagueInstance.org/app/tournaments/teams/create` and it does not require that the user have an inLeague account. If they do have one, they can log in first, but visiting users trying to register tournament teams should not go through the regular 'new user' process.
+
+### Retrieving User Data from Affinity
+
+All active AYSO volunteers have records on the Association platform (Affinity). Instead of asking these volunteers to re-enter data they've already provided to AYSO when they register for a tournament, inLeague will look them up using their AYSO ID and their last name. It will create accounts for tournament team administrators (the person doing the registering) by sending a link to the email address on file with Affinity. When the volunteer clicks the link, it will auto-create an inLeague account using data from Affinity. 
+
+All users associated with a tournament team registration (team admin, coaches, or referees) must exist in Affinity.
