@@ -1,7 +1,3 @@
-### August 2023: Photo Integration is currently on hold pending approval by Stack Sports. 
-
-While the photo integration project was completed, technical issues with the Affinity API are currently interfering with consistent performance. **inLeague does not recommend enabling photo collection until this is resolved**. 
-
 ### Introduction
 
 inLeague supports uploading images for players and coaches for ID cards when a program for which a player is registered or to which a coach is assigned is flagged as requiring them. By default, all programs do not accept photos.
@@ -12,7 +8,7 @@ Registrar and player or volunteer administrators may supply photos in the user o
 
 When inLeague collects a photo for a player or a coach, the photo is immediately sent to the Association platform (Affinity), which processed it into the dimensions desired for an ID card and stores the file. inLeague then deletes the original upload.
 
-**Only one photo per player or coach may be on file at a time and ID Photos may not be replaced from inLeague.** Affinity 'locks' the photo field after a photo is submitted and inLeague is not able to overwrite a photo once it has been locked. Only a regional commissioner can unlock or delete a photo, and this must be done from Affinity.  
+**Only one photo per player or coach may be on file at a time and ID Photos may not be replaced from inLeague.** Affinity 'locks' the photo field after a photo is submitted and inLeague is not able to overwrite a photo once it has been locked. Only a regional commissioner can unlock or delete a photo, and this must be done from Affinity.
 
 AYSO is considering a "bulk delete" of all photos on file once a year, but for the time being, there is no other way to replace or update a photo.
 
@@ -34,13 +30,13 @@ Photos must be no more than 5 MB in size and must be one of the following file t
 * BMP
 * TIF (or TIFF)
 
-Please note that PDFs are not accepted. 
+Please note that PDFs are not accepted.
 
-Since the image will be downscaled to 120px (width) by 100px (height), a picture with roughly that dimension ratio (6x5) will look best; inLeague does not make any determination on whether the content or layout of the photo is appropriate for an ID card. 
+Since the image will be downscaled to 120px (width) by 100px (height), a picture with roughly that dimension ratio (6x5) will look best; inLeague does not make any determination on whether the content or layout of the photo is appropriate for an ID card.
 
 ### Retrieving ID Cards
 
-For players, select **Player ID Cards** under the **Team Rosters** function. 
+For players, select **Player ID Cards** under the **Team Rosters** function.
 
 For coaches, select **Coach ID Cards** under the **Team Rosters** function.
 
