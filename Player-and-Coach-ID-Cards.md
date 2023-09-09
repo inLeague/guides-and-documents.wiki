@@ -16,7 +16,7 @@ AYSO is considering a "bulk delete" of all photos on file once a year, but for t
 
 Under **Program Administration**, select the program for which you want to collect either player or coach photos, and look for these toggles:
 
-![image.png](uploads/6d153800ad7615be246586d323af66eb/image.png)**Admin** is the term used by the Association platform (Affinity) for coaches in AYSO. It applies only to coaches and no other volunteer role (though any volunteer may have their photo collected from the user editor, as above).
+![image.png](uploads/6d153800ad7615be246586d323af66eb/image.png)**Admin** is the term used by the Association platform (Affinity) for coaches in AYSO. For the purposes of photos, it applies only to coaches and no other volunteer role (though any volunteer may have their photo collected from the user editor, as above).
 
 When enabled, a button to supply a photo will appear in the **Family Profile** for players or for coaches.
 
