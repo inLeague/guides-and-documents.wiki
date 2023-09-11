@@ -2,6 +2,12 @@ inLeague manages **Programs** (sometimes called **Competitions**) that occur in 
 
 A **tournament** is an add-on to a program for a season in which teams outside the league hosting the inLeague instance may sign up to participate, submit coaches, players, and referees, and pay tournament fees or referee deposits.
 
+**Under Development:** The tournament module is under active development. In particular:
+
+* Tournament rosters are not yet active (players and coaches can be submitted but the roster link is not yet available)
+* Referees submitted with the tournament registration do not yet have accounts created for them
+* Text & UI elements are not final
+
 [[_TOC_]]
 
 ## Tournament Hosting Requirements
@@ -161,4 +167,26 @@ When a tournament team is registered, inLeague will assign it a number based on 
 
 Tournament team administrators must submit at least one head coach during the registration process, and (optionally) the required number of referees.
 
-After completing the registration form and submitting payment, a tournament team administrator can return to submit additional coaches, referees, or players and otherwise manage their submission or submit additional teams. Users who have submitted tournament teams will see a **My Tournament Teams** link when they log in (or you can link directly to it from `www.myILeagueInstance.com/tournaments/teams/listing` . 
+After completing the registration form and submitting payment, a tournament team administrator can return to submit additional coaches, referees, or players and otherwise manage their submission or submit additional teams. Users who have submitted tournament teams will see a **My Tournament Teams** link when they log in (or you can link directly to it from `www.myILeagueInstance.com/tournaments/teams/listing`.
+
+## Managing Tournament Submissions
+
+Tournament team submissions may be viewed, edited, approved, and dropped from the **Tournament Team Admin** function, which is available to:
+
+* Registrars and System Administrators (all tournaments)
+* Competition Managers with the Super Admin role (only tournaments in the programs managed)
+
+![image.png](uploads/4241e44f4a3d55f80ed583493831191e/image.png)The **management portal** for each tournament will show all teams registered for the tournament with buttons to:
+
+* Approve or drop team submissions
+* Collect the referee deposit
+* View or update answers on the team's registration form
+* Run a report of all submitted teams
+
+## Scheduling Tournaments
+
+Tournaments are scheduled like any other program, except that the active teams are automatically generated from tournament registrations instead of being managed with the 'add and edit teams' function.
+
+Coaches submitted with the team registration do not receive logins but will appear on team rosters.
+
+Referees submitted with a team registration will receive logins, but they only need to use them if the tournament allows self-scheduling. If the referee schedule is manually assigned, any referee submitted for the tournament will have a corresponding user that can be assigned to any position on the referee scheduler.
