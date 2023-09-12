@@ -11,7 +11,7 @@ This page contains the official inLeague 'changelog' and outlines major changes 
 
 This roadmap is not exhaustive. inLeague is required to maintain integration with third parties (Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. **Fall 2023.** The major project underway at the moment is our tournament hosting module, which will allow any region of AYSO (whether or not they use inLeague) to register teams, submit referees, and pay for locally-hosted tournaments.
+1. **Fall 2023 and Spring 2023.** inLeague is continuing work on our [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module) and starting in on moving coach functions from inLeague Classic to the 20th Anniversary App.
 2. Additional projects pending requirements gathering and review include the **game scheduler re-write** and **Affinity Team Roster integration**.
 
 ### Version History
@@ -28,15 +28,22 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
-### Version 4.4.0 (August 2023; inLeague Mobile 3.30)
+### Version 4.5.0 (September 2023; inLeague Mobile 3.1)
+
+* **(New Feature: Tournament Hosting)** Added a [tournament hosting module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module) to allow teams, players, coaches, and referees from other regions to participate in local tournaments.
+* **(Bugfixes: Game Schedules & Assignment Email Blasts)** Numerous functions throughout inLeague Classic will now correctly use the appropriate season start date for each program, rather than the deprecated, global season start date from the legacy season manager.
+* **(Enhancement: Team Assignment Email Blast)** Added an option to CC head and co-coaches on the team assignment email blast function.
+* **(New Feature: Administrator Program Dashboard)** Added a dashboard summary display of program registration, including registration totals and the fees that would be collected if a player were registered today, tomorrow, or next week.
+
+### Version 4.4.0 (August 2023; inLeague Mobile 3.09)
 
 * **(New Feature: Player & Coach Photos)** Added integration with Affinity for player and coach photo submission and program-level options to solicit photos. Retrieved photos already on file with Affinity for existing players and coaches.
 * **(New Feature: Volunteer Management)** Added volunteer dashboard to show certifications and training pertinent to their selected volunteer roles.
-* **(Enhancement: Invoice Payment)** Added a link to outstanding 20th anniversary app invoices in the navbar. 
+* **(Enhancement: Invoice Payment)** Added a link to outstanding 20th anniversary app invoices in the navbar.
 * **(New Feature: Player Registration)** Added customizable header and footer text to registration receipts for each program, configurable from Program Administration.
-* **(New Feature: Private Profiles)** Added a 'private profile' option to each user account that limits automatic information sharing between two user accounts belonging to the same family. 
+* **(New Feature: Private Profiles)** Added a 'private profile' option to each user account that limits automatic information sharing between two user accounts belonging to the same family.
 
-### Version 4.3.5 (Spring 2023; inLeague Mobile 3.25)
+### Version 4.3.5 (Spring 2023; inLeague Mobile 3.07)
 
 * **(New Feature: Logins)** Two Factor Authentication support; option to require 2FA for administrative users.
 * **(New Feature: 2FA)** Added SMS support and Google Authenticator app support.
@@ -52,7 +59,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 * **(Enhancement: Player medical releases)** Added support for player loans to "team-wide" medical release document.
 * **(Retired)** Removed support for pre-2022 Yozons / eAYSO electronic signatures.
 
-### Version 4.3.0 (Spring 2023; inLeague Mobile 3.24)
+### Version 4.3.0 (Spring 2023; inLeague Mobile 3.04)
 
 * (**New Feature: Registration**): Waitlist Manager and 'payment method now, pay later' style registrations.
 * (**New Feature: Registration**): Coupon manager: create and apply $ or % coupons to registrations or events with options to limit coupons to specific families or players
@@ -66,7 +73,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 * (**Bugfix: Background Checks**) Allow a new background check to be generated for a volunteer who has an open, but incomplete background check from a previous but recent season
 * (**Infrastructure**) Lucee 5.3.9 --\> 5.3.10.
 
-### Version 4.2.0 (Winter 2022-23; inLeague Mobile v3.19)
+### Version 4.2.0 (Winter 2022-23; inLeague Mobile v3.0)
 
 * (**New Feature: Rosters**) Added the new 'Affinity-style' AYSO Official Team Roster.
 * (**Enhancement: Rosters**) Added an additional line-up card option for 8ths.
