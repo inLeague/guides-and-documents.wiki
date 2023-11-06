@@ -2,12 +2,6 @@ inLeague manages **Programs** (sometimes called **Competitions**) that occur in 
 
 A **tournament** is an add-on to a program for a season in which teams outside the league hosting the inLeague instance may sign up to participate, submit coaches, players, and referees, and pay tournament fees or referee deposits.
 
-**Under Development:** The tournament module is under active development. In particular:
-
-* Tournament rosters are not yet active (players and coaches can be submitted but the roster link is not yet available)
-* Referees submitted with the tournament registration do not yet have accounts created for them
-* Text & UI elements are not final
-
 [[_TOC_]]
 
 ## Tournament Hosting Requirements
@@ -16,7 +10,7 @@ Tournament hosting is available to all AYSO regions, whether or not they use inL
 
 To conduct a tournament using inLeague:
 
-* All players, coaches, and referees who participate in the tournament must be registered with AYSO through an authorized registration provider (either inLeague or SportsConnect) and have a valid AYSO ID.
+* All players, coaches, and referees who participate in the tournament must be registered with AYSO through an authorized registration provider (either inLeague or SportsConnect) and have a valid AYSO ID. The tournament module cannot register brand new players for the first time.
 * All volunteers participating as coaches or referees must have an up-to-date risk status.
 * The hosting league must have an inLeague instance with a valid, active Stripe account configured through inLeague.
 * A program may have only one tournament per season. A league may have more than one tournament per season, but they must be for separate programs.
@@ -41,7 +35,9 @@ Tournament fees may be paid on-line via credit card, or, optionally, via check s
 
 #### Referee Deposits
 
-Referee deposits are an optional tournament feature that collect a credit card from registering teams with a 'payment intent' in the amount of the specified referee deposit for that team's division. If the registering team supplies the required number of referees, the payment is canceled. At the league's discretion, the referee deposit may be collected at any time, but in the interest of reducing fees, inLeague recommends that the card is not actually charged until the referee deposit deadline as there are no fees associated with a payment intent that is canceled while both Stripe and inLeague fees are collected on a fee that is paid and then refunded.
+Referee deposits are an optional tournament feature that collect a credit card from registering teams with a 'payment intent' in the amount of the specified referee deposit for that team's division. If the registering team supplies the required number of referees, the payment is never collected. If the team does not supply the required number of referees or for any other reason at the league's discretion, the referee deposit may be collected (in part or in full) at any time. In the interest of reducing fees, inLeague recommends that the card is not actually charged until the referee deposit deadline as there are no fees associated with a payment intent that is canceled while both Stripe and inLeague fees are collected on a fee that is paid and then refunded.
+
+If your league prefers to collect the entire amount up front and then refund it (this being -- after all -- the traditional meaning of a 'deposit'!) then inLeague recommends adding the amount for the ref deposit to the tournament fee and setting the referee deposit to zero: this way, 100% of the fees are collected by the league and then may be returned to the registered teams on an individual basis. The drawback to this method is that both inLeague and Stripe fees will be collected on the full amount collected from each team, even if part of that amount is later refunded.
 
 #### Stripe / Merchant Fees
 
@@ -58,7 +54,7 @@ inLeague platform fees are deducted from tournament team registrations paid via 
 
 **inLeague supports paying tournament fees via paper check mailed to the hosting region; the hosting region is responsible for the platform fees, which are $15 + 6%.** These fees cover the cost of manual reconciliation and invoicing and are meant to encourage payment via credit card.
 
-inLeague will send an invoice for teams paying via check upon the completion of the tournament. Platform fees are due on the tournament fee for the team's division whether or not the team actually pays the fee.
+inLeague will send an invoice for teams paying via check upon the completion of the tournament. Platform fees are due on the tournament fee for the team's division whether or not the team actually pays the fee
 
 ## Tournament Setup: Initial Configuration
 
@@ -105,6 +101,8 @@ Expand the selection marked **Registration Instructions / Completion Text** to e
 Every tournament has a landing page after a user enters their AYSO ID and name (or logs in, for returning users). The first step of tournament registration is to select the division for the team being registered. Instructions for the landing page will be displayed prior to division selection.
 
 After payment is submitted, any text or HTML in the second box for **Text Displayed upon Completing Registration** will be shown.
+
+There is additional, configurable text in this section which can be added to the tournament registration confirmation emails.
 
 ### Opening Divisions For Registration
 
@@ -181,7 +179,11 @@ Tournament team submissions may be viewed, edited, approved, and dropped from th
 * Approve or drop team submissions
 * Collect the referee deposit
 * View or update answers on the team's registration form
-* Run a report of all submitted teams
+* Run a report of all submitted teams (**Tournament Overview** below)
+
+### Tournament Reporting -- Overview
+
+The **Tournament Overview** function is an administrative, summary view of all teams that can be exported or printed. By default, it will show every team submitted on one line; it can also include each coach or referee on their own lines, as well as detailed answers from each team to the registration form. The tournament overview report is available to registrar and system administrator users as well as Competition Managers with the "super" admin role.
 
 ## Scheduling Tournaments
 
