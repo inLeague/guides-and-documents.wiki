@@ -1,3 +1,5 @@
+![image.png](uploads/3e60bbae81aa05cf92a4ac0f8aae972d/image.png)
+
 inLeague manages **Programs** (sometimes called **Competitions**) that occur in one more **Seasons**.
 
 A **tournament** is an add-on to a program for a season in which teams outside the league hosting the inLeague instance may sign up to participate, submit coaches, players, and referees, and pay tournament fees or referee deposits.
@@ -33,11 +35,13 @@ Tournament fees are levied **per-team** and may be configured by the hosting lea
 
 Tournament fees may be paid on-line via credit card, or, optionally, via check sent offline to the hosting league. inLeague does not currently support electronic checks but is evaluating this option depending on the popularity of the tournament hosting module.
 
+Coupons may be issued to discount registration for one or more teams.
+
 #### Referee Deposits
 
-Referee deposits are an optional tournament feature that collect a credit card from registering teams with a 'payment intent' in the amount of the specified referee deposit for that team's division. If the registering team supplies the required number of referees, the payment is never collected. If the team does not supply the required number of referees or for any other reason at the league's discretion, the referee deposit may be collected (in part or in full) at any time. In the interest of reducing fees, inLeague recommends that the card is not actually charged until the referee deposit deadline as there are no fees associated with a payment intent that is canceled while both Stripe and inLeague fees are collected on a fee that is paid and then refunded.
+Referee deposits are an optional tournament feature that preserve the credit card used for paying the tournament fee with a 'payment intent' in the amount of the specified referee deposit for that team's division. If the registering team satisfies the referee requirement, the payment is never collected. If the team does not supply the required number of referees or for any other reason at the league's discretion, the referee deposit may be collected (in part or in full) at any time. In the interest of reducing fees, inLeague recommends that the card is not actually charged until the referee deposit deadline as there are no fees associated with a payment intent that is canceled while both Stripe and inLeague fees are collected on a fee that is paid and then refunded.
 
-If your league prefers to collect the entire amount up front and then refund it (this being -- after all -- the traditional meaning of a 'deposit'!) then inLeague recommends adding the amount for the ref deposit to the tournament fee and setting the referee deposit to zero: this way, 100% of the fees are collected by the league and then may be returned to the registered teams on an individual basis. The drawback to this method is that both inLeague and Stripe fees will be collected on the full amount collected from each team, even if part of that amount is later refunded.
+If your league prefers to collect the entire amount up front and then refund it (this being -- after all -- the traditional meaning of a 'deposit'!) then inLeague recommends adding the amount for the ref deposit to the tournament fee and setting the referee deposit to zero: this way, 100% of the fees are collected by the league and then may be returned to the registered teams on an individual basis. The drawback to this method is that both inLeague and Stripe fees will be collected on the full amount collected from each team, even the league later issues a partial refund.
 
 #### Stripe / Merchant Fees
 
@@ -62,7 +66,7 @@ inLeague will send an invoice for teams paying via check upon the completion of 
 
 The program for the tournament must be configured under **Program Administration** and **Seasonal Settings** and **Division Settings** before the tournament module will function:
 
-* Under **Program Administration**: Unless your league's players register explicitly to participate in your tournament, it's likely that **Has Registration** should be **disabled** and that your tournament program will form local teams from players registered from other programs (e.g. Core). Select the source of registered players for your tournament program at the bottom of **Program Administration**.
+* Under **Program Administration**: Unless your league's local players register explicitly to participate in your tournament, it's likely that **Has Registration** should be **disabled** and that your tournament program will form local teams from players registered from other programs (e.g. Core or a Tournament teams program). Select the source of registered players for your tournament program at the bottom of **Program Administration**.
 * **Seasonal Settings** are only relevant to your tournament if you register local players explicitly for your tournament instead of pulling them from another program. If you need regular, local player registration for your tournament, configure it here. (Players from other leagues will not register this way)
 * **Division Settings** are the most important: make sure that only divisions relevant to your tournament are marked as active. Division caps are generally not used for tournaments as they do not apply to teams from other regions.
 
@@ -76,9 +80,15 @@ You will be greeted with the default 'no tournament yet' page:
 
 Select **Enable Tournament** to display the initial configuration options, **Registration Dates** and **Active Divisions.**
 
+![image.png](uploads/a4ef1d4f27a83d9373835b2e53a9de3c/image.png)
+
 ### League Contact Email
 
 Tournaments must have a contact email that will serve as the reply-to for registration receipts and which will receive a copy of all tournament registrations.
+
+### Player Roster Submissions
+
+Teams from other regions can submit player rosters by entering the AYSO ID and last name of any player in the AYSO National Association database; inLeague will retrieve their records and use them to populate rosters. If you do not need this functionality, it can be disabled so that registering teams will not be prompted to submit rosters electronically.
 
 ### Registration Dates and Referee Requirement
 
@@ -139,7 +149,7 @@ inLeague refers to a user who registers a tournament team as a 'tournament team 
 
 * Submitting the registration form for one or more teams
 * Paying the tournament fee (and optional referee deposit) via credit card or paper check
-* Submitting the team roster (which requires the AYSO ID and last name of each player)
+* If tournament player rosters are enabled, submitting the team roster (which requires the AYSO ID and last name of each player)
 * Submitting the AYSO ID and last name of each referee
 * Submitting the AYSO ID and last name of all coaches
 
@@ -164,6 +174,18 @@ When a tournament team is registered, inLeague will assign it a number based on 
 ### Submitting Coaches, Referees, and Rosters for a Tournament Team
 
 Tournament team administrators must submit at least one head coach during the registration process, and (optionally) the required number of referees.
+
+### Referee Confirmation
+
+Referees submitted as part of a tournament team registration receive an email from inLeague indicating that they were submitted to the tournament. **The referee must confirm their submission by clicking on the confirmation link in that email**. This step is required because referees receive inLeague user accounts that are populated with their personal data from the AYSO Association system; this is not the case for coaches, for whom no confirmation step is necessary.
+
+### Submitting Volunteers on behalf of Multiple Teams
+
+Referees may be submitted along with a team registration or independently, but the same referee can only be submitted once per tournament; two teams may not both submit the same referee. 
+
+### Submitting Unaffiliated Referees
+
+Referees may sign themselves up for a tournament independently of a team registration by using the **Tournament Referees** link. Tournament administrators may also do this on behalf of a referee. Unaffiliated referees are still required to confirm their inLeague user accounts through the email sent to their address on file with AYSO.
 
 After completing the registration form and submitting payment, a tournament team administrator can return to submit additional coaches, referees, or players and otherwise manage their submission or submit additional teams. Users who have submitted tournament teams will see a **My Tournament Teams** link when they log in (or you can link directly to it from `www.myILeagueInstance.com/tournaments/teams/listing`.
 
