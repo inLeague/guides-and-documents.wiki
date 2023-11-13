@@ -104,7 +104,7 @@ For leagues with tech-savvy users and developers, all functions available in the
 | 300 | Western Springs, IL AYSO | http://www.ayso300.org/ayso-board/ |
 | 362 | Glenview, IL AYSO | https://www.glenviewayso.org/Default.aspx?tabid=610860 |
 | 425 | Winnetka, IL AYSO | https://www.ayso425.org/Default.aspx?tabid=917784 |
-| 473 | Brooklyn, NY AYSO | https://www.brooklynayso.org/contacts.php |
+| 473 | Brooklyn, NY AYSO | [https://www.brooklynayso.org/Contact](https://www.brooklynayso.org/contacts) |
 | 611 | West Side Soccer League | https://www.wssl.org/about/contact/ |
 | 644 | Weston, Florida AYSO | http://ayso644.org/contact-2/ |
 | 1505 | San Elijo AYSO (CA) | https://www.sanelijoayso.org/Default.aspx?tabid=451597 |
