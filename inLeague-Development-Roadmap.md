@@ -9,10 +9,11 @@ This page contains the official inLeague 'changelog' and outlines major changes 
 
 ## Development Roadmap
 
-This roadmap is not exhaustive. inLeague is required to maintain integration with third parties (Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
+inLeague is required to maintain integration with third parties (AYSO, Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. **Fall 2023 and Spring 2023.** inLeague is continuing work on our [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module) and starting in on moving coach functions from inLeague Classic to the 20th Anniversary App.
-2. Additional projects pending requirements gathering and review include the **game scheduler re-write** and **Affinity Team Roster integration**.
+1. **Early 2024:** Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.
+2. **Spring 2024:** Game scheduler re-write and update to the 20th anniversary app (along with additional scheduling modes and schedule uploads) and the foundation for a new report builder.
+3. **Fall 2024:** Report builder and email manager re-writes.
 
 ### Version History
 
@@ -22,11 +23,16 @@ This roadmap is not exhaustive. inLeague is required to maintain integration wit
 * **v3.xx** (2019 - 2022) - The underlying 'engine' that drives the inLeague tech stack was changed from Adobe Coldfusion to the open-source Lucee JVM Application engine.
 * **v4.xx** (2022+) - 20th Anniversary Edition: a Lucee-driven API with a VueJS front end.
 
-20th Anniversary Edition of inLeague is referred to below as **v4.xx**.
-
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020; updates prior to that point may be found on our [legacy documentation site](https://confluence.inleague.org/display/IUG/System+Updates).
 
 ### Release Notes
+
+### Version 4.6.0 (January 2024; inLeague Mobile 3.2)
+
+* **(Enhancements: Tournament Hosting)** Tournament hosting module updated with referee certification detail in ref submissions, better reporting, and bugfixes. Added tournament-related recipient groups to email manager.
+* **(New Feature: Volunteer Certification Re-Sync)** Certifications tab updated to 20th anniversary app and added a button to force a re-sync of certifications with Affinity to handle edge cases where duplicates are merged on the Affinity side and new certifications are not sent to inLeague.
+* **(New Feature: Theme variant based on Area-level Users)** Users not matching the local inLeague instance's region may be shown alternate visual branding (e.g. Area or Section) if desired.
+* **(Enhancement: Regional User Search)** The user search will now exclude users belonging to other regions with local accounts unless a box is checked to include these users.
 
 ### Version 4.5.0 (September 2023; inLeague Mobile 3.1)
 
