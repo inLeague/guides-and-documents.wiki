@@ -27,6 +27,11 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 4.7.0 (Spring 2024; in Progress)
+
+* **(New Feature: Team Rosters & Reports)** All of the legacy team roster and report functions have been migrated to the 20th anniversary app: Affinity-style rosters, classic eAYSO rosters, line-up cards, picture day rosters, contact info, ID cards, medical releases). **Performance optimizations are ongoing**.
+* **(New Feature: Uniforms & Team Colors)** Legacy uniform & team colors functionality migrated to 20th anniversary app.
+
 ### Version 4.6.0 (January 2024; inLeague Mobile 3.2)
 
 * **(Enhancements: Tournament Hosting)** Tournament hosting module updated with referee certification detail in ref submissions, better reporting, and bugfixes. Added tournament-related recipient groups to email manager.
