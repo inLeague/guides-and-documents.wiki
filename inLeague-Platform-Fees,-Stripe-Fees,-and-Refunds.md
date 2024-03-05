@@ -1,6 +1,6 @@
 > [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
 
-inLeague Stripe Account Contact: Ilana Nathans (ilana@stripe.com) and Stripe Support (https://support.stripe.com/)
+inLeague Stripe Account Contact: Mohammad Paracha (mohammad@stripe.com) and Stripe Support (https://support.stripe.com/)
 
 This page details how inLeague platform fees are collected, additional terms of service related to fee collection, how the amounts are determined, and which platform fees are refundable.
 
@@ -47,7 +47,7 @@ The league nets $185.30.
 inLeague has two types of waitlists:
 
 * **Waitlist Manager** Programs collect registration information and credit card information but do not charge the card until the registration is activated by the league. inLeague recommends use of the waitlist manager because a registration that is never activated does not incur either Stripe fees or inLeague platform fees, since no money ever changes hands.
-* **Classic Waitlist** programs are paid at the time of registration. The advantage of this kind of registration is that the submitter has skin in the game: they may be regarded as a more reliable bet than a registration that is created without any fee collected. The drawback is that the Stripe fees are nonrefundable. 
+* **Classic Waitlist** programs are paid at the time of registration. The advantage of this kind of registration is that the submitter has skin in the game: they may be regarded as a more reliable bet than a registration that is created without any fee collected. The drawback is that the Stripe fees are nonrefundable.
 
 **inLeague Platform Fees on Classic Waitlist Refunds:** When a player is waitlisted and dropped without ever being removed from the waitlist, the associated platform fee is refunded to the parent. **If the player is dropped but the platform fee is not refunded** (i.e. the player was not waitlisted), the player will receive a platform fee **credit** against a future registration within the same season.
 
