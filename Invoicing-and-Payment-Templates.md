@@ -73,6 +73,10 @@ The structure of payment plans is governed by Stripe:
 * When a user goes to pay an invoice that has one or more payment plans available, they will have the option to pay the entire amount up front or to select one of the payment plans. Once a payment plan has been selected, it must be either completed or canceled; it is not possible, for instance, to select a payment plan, and then decide partway through to pay the full balance.
 * Invoice templates with recurring payment plans may still have discounts applied to one or more recipients, but only percentage discounts are supported. Any percentage discount entered will be applied to all payments (both initial and regular).
 
+### Payment Plans for Player Registration
+
+Invoice templates with payment plans can be used for player registration. Please contact [inLeague Support](mailto:support@inleague.io) to implement an invoice template with a payment plan as your primary registration payment.
+
 ### Payment Plan Suspensions
 
 When a credit card is declined on for a recurring payment, the payment plan goes into a "suspended" state. The payer (and, optionally, the contact for the invoice template) receive an email notification and a link to update the payment method on the invoice. If the payment method is updating, the "missed" payment will be processed the next day, and the intervals will then resume from the date of the successful payment. If the payment method is not updated prior to to the _next_ payment date, the payment plan will be cancelled: for example, if the payment interval is 10 days and a payment fails on October 1, the payor has until around midnight on October 11th to update the payment method, after which the plan will be canceled.  The invoice will retain the balance of any successful payments, and the payer may return to pay the full balance if so desired.
