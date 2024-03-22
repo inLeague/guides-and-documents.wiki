@@ -1,4 +1,4 @@
-**![](https://confluence.inleague.org/plugins/servlet/confluence/placeholder/macro?definition=e3RvY30&locale=en_US&version=2)**
+[[_TOC_]]
 
 **Invoicing** is an umbrella label covering any payments created by a league for one or more players outside of registration. This is a standalone mechanism for creating payments owed, assigning them to players, and collecting payments.
 
@@ -58,7 +58,7 @@ Once an invoice has been assigned to a player, it cannot be un-assigned, but it 
 
 ### Recurring Payment Plans
 
-After invoice templates are created, recurring payment plans (termed "subscriptions" by Stripe) may be added.  **Please note that Stripe charges an additional 0.5% on all payments that belong to a payment plan** as part of their [**Stripe Billing**](https://stripe.com/billing) package. This feature is enabled on all Stripe accounts, but the fee only applies when recurring payments are used. 
+After invoice templates are created, recurring payment plans (termed "subscriptions" by Stripe) may be added. **Please note that Stripe charges an additional 0.5% on all payments that belong to a payment plan** as part of their [**Stripe Billing**](https://stripe.com/billing) package. This feature is enabled on all Stripe accounts, but the fee only applies when recurring payments are used.
 
 **inLeague Platform Fees:** inLeague collects the same platform fee for invoices using payment plans as it does for regular payments: A $3 flat fee (applied only against the first payment) and 3% of each payment.
 
