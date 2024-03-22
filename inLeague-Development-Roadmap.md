@@ -1,6 +1,6 @@
 > [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
 
-This page contains the official inLeague 'changelog' and outlines major changes between the legacy inLeague platform and the 20th Anniversary Edition launched in the Spring of 2022 for Fall 2022 registration.
+This page contains the official inLeague release notes and outlines major changes between the legacy inLeague platform and the 20th Anniversary Edition launched in the Spring of 2022 for Fall 2022 registration.
 
 # Table of Contents
 
@@ -12,7 +12,7 @@ This page contains the official inLeague 'changelog' and outlines major changes 
 inLeague is required to maintain integration with third parties (AYSO, Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
 1. **Early 2024:** Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.
-2. **Spring 2024:** Game scheduler re-write and update to the 20th anniversary app (along with additional scheduling modes and schedule uploads) and the foundation for a new report builder.
+2. **Spring 2024:** Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.
 3. **Fall 2024:** Report builder and email manager re-writes.
 
 ### Version History
@@ -27,8 +27,15 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
-### Version 4.7.0 (Spring 2024; in Progress)
+### Version 4.7.0 (Spring 2024)
 
+* **(Enhancements: Registration Payments)** Player registration now supports [payment plans](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates). Contact inLeague Support to implement a payment plan for one or more programs.
+* **(Enhancements: Simultaneous Program Registration)** Player Registration Side-by-Side controls now include a new option to 'register for B simultaneously when registering for A.' Each program will be assigned to the same registration invoice and the payments will be processed in one transaction, which reduces both Stripe and inLeague platform fees.
+* **(Enhancements: Player Editor)** Added Parent contact info to the root of the player info section (removing the need to expand Parent 1 and Parent 2 to get names or phone numbers). Added a display of player photos when one is on file.
+* **(Enhancements: Player Birth Certificates)** Added the ability to upload a player photo directly in the player editor, and (for birth certificate admin or registrars) the ability to validate it.
+* **(Enhancements: Season Manager)** The legacy utility for creating and editing seasons has been migrated from inLeague Classic to the 20th anniversary app.
+* **(Enhancements: Add and Edit Teams)** The legacy utility for creating, editing, and activating or deactivating teams has been migrated from inLeague Classic to the 20th anniversary app.
+* (**New Feature: Team ID Cards)** 'Affinity-style' team ID cards have been added to Team Rosters and Reports and are available to coaches, division directors, and player administrators.
 * **(New Feature: Team Rosters & Reports)** All of the legacy team roster and report functions have been migrated to the 20th anniversary app: Affinity-style rosters, classic eAYSO rosters, line-up cards, picture day rosters, contact info, ID cards, medical releases). **Performance optimizations are ongoing**.
 * **(New Feature: Uniforms & Team Colors)** Legacy uniform & team colors functionality migrated to 20th anniversary app.
 
