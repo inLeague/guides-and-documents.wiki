@@ -34,7 +34,7 @@ inLeague recommends the use of holdbacks whenever possible and as we migrate our
 
 ## Player Registration
 
-* **Platform Fees: $3 + 3%** of each registration transaction. It is not currently possible to register multiple players in a single transaction, or to register a player for multiple programs in a single transaction, but these are possibilities for future development.
+* **Platform Fees: $3 + 3%** of each registration transaction. It is not currently possible to register multiple players in a single transaction, although it is possible to register a player for multiple programs in a single transaction. 
 
 **Example**: A parent pays $200 to register a player for Fall 2022.
 
