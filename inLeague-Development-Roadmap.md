@@ -27,6 +27,14 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 4.8.0 (Summer 2024)
+
+* **(New Feature: Team Assignments, Player Loans & Team Builder)** The legacy team assignments for players tools have been migrated to the 20th anniversary app. A new, all-in-one interface supports customizing the display of registration-related player data; a first-pass, automated team builder based on player ratings and other, optional axes; preview modes for manual and automated assignments; an auto-updating display-by-team of average rating as players are moved; and the ability to loan players from any program in any division to any team in any program in any division.
+* **(New Feature: Roster Exclusions)** Migrated temporary roster exclusions from inLeague Classic to 20th anniversary app.
+* **(Enhancement: Age Cutoffs for Division Placement)** inLeague Registration now supports per-program age cutoffs for division placement; previously this was a season-wide settings.
+* **(Enhancements: Mobile UI)** Improved mobile navigation to access outstanding invoices.
+* **(Enhancements: Report Builder)** Improved program/competition manager access to report builder groups for players who are registered in their managed programs but not yet assigned to teams.
+
 ### Version 4.7.0 (Spring 2024)
 
 * **(Enhancements: Registration Payments)** Player registration now supports [payment plans](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates). Contact inLeague Support to implement a payment plan for one or more programs.
