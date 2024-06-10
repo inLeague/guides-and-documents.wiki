@@ -31,6 +31,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 * **(New Feature: Team Assignments, Player Loans & Team Builder)** The legacy team assignments for players tools have been migrated to the 20th anniversary app. A new, all-in-one interface supports customizing the display of registration-related player data; a first-pass, automated team builder based on player ratings and other, optional axes; preview modes for manual and automated assignments; an auto-updating display-by-team of average rating as players are moved; and the ability to loan players from any program in any division to any team in any program in any division.
 * **(New Feature: Roster Exclusions)** Migrated temporary roster exclusions from inLeague Classic to 20th anniversary app.
+* **(New Feature: Team Pools)** Management of team pools for the purposes of game scheduling and matchmaking has been migrated to the 20th anniversary app.
 * **(Enhancement: Age Cutoffs for Division Placement)** inLeague Registration now supports per-program age cutoffs for division placement; previously this was a season-wide settings.
 * **(Enhancements: Mobile UI)** Improved mobile navigation to access outstanding invoices.
 * **(Enhancements: Report Builder)** Improved program/competition manager access to report builder groups for players who are registered in their managed programs but not yet assigned to teams.
