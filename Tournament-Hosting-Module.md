@@ -58,7 +58,7 @@ inLeague platform fees are deducted from tournament team registrations paid via 
 
 **inLeague supports paying tournament fees via paper check mailed to the hosting region; the hosting region is responsible for the platform fees, which are $15 + 6%.** These fees cover the cost of manual reconciliation and invoicing and are meant to encourage payment via credit card.
 
-inLeague will send an invoice for teams paying via check upon the completion of the tournament. Platform fees are due on the tournament fee for the team's division whether or not the team actually pays the fee
+inLeague will send an invoice for teams paying via check upon the completion of the tournament. Platform fees are due on the tournament fee for the team's division whether or not the team actually pays the fee.
 
 ## Tournament Setup: Initial Configuration
 
@@ -181,7 +181,7 @@ Referees submitted as part of a tournament team registration receive an email fr
 
 ### Submitting Volunteers on behalf of Multiple Teams
 
-Referees may be submitted along with a team registration or independently, but the same referee can only be submitted once per tournament; two teams may not both submit the same referee. 
+Referees may be submitted along with a team registration or independently, but the same referee can only be submitted once per tournament; two teams may not both submit the same referee.
 
 ### Submitting Unaffiliated Referees
 
