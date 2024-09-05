@@ -27,6 +27,14 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 4.9.0 (Fall 2024)
+
+* **(New Feature: Game Scheduler, Matchmaker)** The legacy game scheduler,  matchmaker, and pool management tools have been migrated to the 20th anniversary app with an updated interface. The underlying functionality is the same.
+* **(New Feature: Team Assignments Snapshots)** The team assignments module can now take a snapshot of an entire division's team assignments, download it to the administrator's local device, and restore the snapshot later, replacing the existing state of all team rosters with the state from the snapshot. This feature is intended to allow division administrators with mostly-formed teams to juggle re-assignments without losing all of their previous decisions.
+* **(New Feature: Mojo Export**) The three Excel files required by Mojo Sports to populate their app can now be automatically generated on-demand by administrators with Game Scheduler access. This function is located in the 20th anniversary app until Utilities --\> Mojo Exports.
+* **(Enhancements: Tournament Module):** Numerous enhancements to the tournament module, including: User-supplied Max AR and CR badge levels for instances where AYSO has none on file; option to display administrative reports on-screen instead of downloading; customizable headers and footers of referee submission emails; show referee assignments for a team's referee slate on the tournament team splash page.
+*  **(Enhancements: Game Schedule)** Added the ability for Division administrators to include unpublished games.
+
 ### Version 4.8.0 (Summer 2024)
 
 * **(New Feature: Team Assignments, Player Loans & Team Builder)** The legacy team assignments for players tools have been migrated to the 20th anniversary app. A new, all-in-one interface supports customizing the display of registration-related player data; a first-pass, automated team builder based on player ratings and other, optional axes; preview modes for manual and automated assignments; an auto-updating display-by-team of average rating as players are moved; and the ability to loan players from any program in any division to any team in any program in any division.
