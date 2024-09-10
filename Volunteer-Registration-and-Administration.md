@@ -102,7 +102,7 @@ Youth referees who turn 18 during the season will need to return to inLeague and
 
 ## Merging Duplicate Volunteers
 
-inLeague presents a number of obstacles to the creation of duplicate users (and duplicate players) but ultimately does not forbid the existence of two people with the same name and date of birth. Duplicate accounts were more of an issue in the past during large data migrations from historical AYSO providers; these days, they are rare, but they do occur in two flavors with different resolution mechanisms.
+inLeague presents a number of obstacles to the creation of duplicate users (and duplicate players) and typically forbids the existence of two people with the same name and date of birth due to how AYSO tracks unique volunteers. Duplicate accounts were more of an issue in the past during large data migrations from historical AYSO providers; these days, they are rare, but they do occur in two flavors with different resolution mechanisms.
 
 1. **inLeague Duplicates** in which both accounts have the same AYSO ID (or no AYSO ID) and need to be merged on the inLeague side
 2. **AYSO Duplicates** in which two distinct volunteer records with different AYSO IDs exist; or, the discovery of a user with a name like **Franklin_Dup-merged**
