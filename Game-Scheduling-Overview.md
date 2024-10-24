@@ -1,11 +1,12 @@
 This document outlines the tools and terminology used to schedule games with inLeague.
 
-The Game Scheduler employs the following terms:
+inLeague Game Scheduling employs the following terms:
 
-* **Game Slots**: A game's date, time, location (field), and division.
-* **Game Scheduler (Tool)**:  A visual, calendar-based display in which game slots may be created, edited, and moved (via drag-and-drop). This is the recommended tool for all game scheduling functions.
-* **Game Scheduler** (Access Level): A high-level league official (usually someone with access to field permits) who generates game slots and allocates them to a division. Webmaster users may grant Game Scheduler access via the user editor.
-* **Public Schedule**: The public-facing view of the game scheduler that does not require the user to be logged in to inLeague.
+* **Game Slot**: A game occurring at a specific date, time, location (field), and division, whether or not there are team match-ups assigned.
+* **Game Scheduler (Tool)**:  A visual, calendar-based display in which game slots may be created, edited, and moved (via drag-and-drop). 
+* **Game Scheduler** (Access Level): A high-level league official (usually someone with access to field permits) who generates game slots and allocates them to a division. System Administrator users may grant Game Scheduler access via the user editor.
+* **Competition Manager Game Scheduler** (Access Level): A narrower access level confined to a particular program in which the user with game scheduling program administration permissions may schedule games for any division, but only within the specified program.
+* **Public Schedule**: The public-facing view of the game scheduler that shows published games and does not require any special permissions to view.
 * **Round**: The period of time in which every team plays once. If every team plays once per weekend, then the default round length of seven days is correct. If every team plays once on Saturday and once on Sunday, then the round length is one day. If teams play multiple times per day, then the round length is zero days. Rounds are always division- and competition-specific, and you may even sub-divide rounds by division pool (e.g. U10 Pool 1 plays in the morning, U10 Pool 2 plays in the afternoon). See below for an additional description of how rounds are created. 
 * **Match-up**: The two teams playing within a game slot (e.g. B10A v. B10B)
 * **Matchmaker**: An automated tool that will attempt to schedule every team in a division (for one competition) to play every other team once in the specified time frame. It uses a 'round-robin' algorithm originally developed for AYSO Region 76 by Michael Karlin in which it will attempt to give every team a different time slot each week.
@@ -29,12 +30,14 @@ The Game Scheduler is accessible to users with Game Scheduler privileges, and (o
 
 The first step to game scheduling is to allocate field space on the dates and times games will take place.
 
-### Select the starting date and competition
+### Select the starting date, program, and division
 
-![](https://confluence.inleague.org/download/attachments/3014684/scheduler-help-2.jpg?version=1&modificationDate=1565018437940&api=v2 "inLeague User Guide > Game Scheduling Overview > scheduler-help-2.jpg"){height="250"}The default view is:
+![image.png](uploads/b37b38c77ec6daa8a74725da885bcd98/image.png){width=280 height=373}
 
-* Today's date to one week from today's date.
-* The first competition (typically the 'regular season') - you may view additional competitions from the 'competitions' tab on the right (active by default).
+The default view is:
+
+* The next upcoming weekend, beginning on the first day of games as defined in Program Administration (typically Saturday)
+* All programs, with the slot creation selector defaulting to the first program (typically the core program); if you do not have access to all programs, games scheduled for those programs will still appear on selected fields but without match-up details
 * All divisions to which you have access.
 * All playing fields (fields may filtered out by clicking on the 'fields' tab)
 
@@ -44,7 +47,9 @@ All of these options are set from the navigation pane at the top right of the Ga
 
 When you first open the Game Scheduler, the **create slots** task tab is open by default:
 
-![](https://confluence.inleague.org/download/attachments/3014684/scheduler-help-3.jpg?version=1&modificationDate=1565018463427&api=v2 "inLeague User Guide > Game Scheduling Overview > scheduler-help-3.jpg"){height="250"}This pane can be used to schedule  a single game, several games on one day, or several games per day for several weeks in a row. You may specify the following options:
+![image.png](uploads/367fe7cc157e180d473ccce7680832c8/image.png){width=750 height=327}
+
+This pane can be used to schedule  a single game, several games on one day, or several games per day for several weeks in a row. You may specify the following options:
 
 * **Date:** The first day on which you want to create slots.
 * **Time:** The starting time for the first slot you want to create.
@@ -52,18 +57,20 @@ When you first open the Game Scheduler, the **create slots** task tab is open 
 * **Number of (length)**: The number of slots you want to create on the date specified, and the length in minutes of the game slot. The default values are set by inLeague for each division.
 * **Repeat this schedule for (This Week Only / # of Weekends)**: The number of successive weeks to schedule the 'number of' slots requested on the same field, starting at the same time. For each additional weekend requested, the scheduler will add seven days and start again, i.e. '7 slots of 60 minutes for three weekends' will create 7 1-hour slots on the date requested, then cycle ahead to the same day one week later (e.g. Saturday to Saturday) and create another 7 1-hour slots, and then do so again for the following Saturday for a total of three weekends.
 * **Field:** The playing field to be used. Playing fields will only appear on this list if they have been marked as active in the selected competition from the Playing Fields tool under the Administration inLeague menu tab.
+* **Pool:** If pools have been defined for the selected division and the game slot(s) being created are intended only for one pool, that pool may be selected here; otherwise 'ALL' will be displayed (indicating that any team in the division may be assigned)
 * **Comment:** An optional comment that will appear on the public game schedule **for all slots created.** 
 * **Gender-Agnostic**: While all game slots must belong to one division, a **gender-agnostic** slot allows you to schedule teams from another division of the same age group (e.g. a BU12 team into a GU12 slot).
 * **Playoff**: A cosmetic indicator that will mark the game as a playoff game on the public schedule. It has no other effect on the system.
 * **Points** Count: Games whose points count will be tabulated in the Scores and Standings module for each division (if Scores and Standings are enabled in the Control Panel).
+* **Hide from matchmaker** will prevent the matchmaker from populating the slot(s) -- this is useful for scheduling overflow availability or empty slots to help resolve coach conflicts later on.
 
 ### Edit Existing Slots -- Quick Edit Pane
 
 Click once on the 'handle' of an individual game (the topmost portion that shows the division and the team assignments, e.g. B6: TBD v. TBD or B6A v. B6B) to open the quick edit pane for that game.
 
-![](https://confluence.inleague.org/download/attachments/3014684/scheduler-help-4.jpg?version=1&modificationDate=1565018483947&api=v2 "inLeague User Guide > Game Scheduling Overview > scheduler-help-4.jpg"){height="250"}
+![image.png](uploads/a90c7a894155fc5f5c884b9f05a91b5b/image.png){width=558 height=510}
 
-All of a game's properties may be edited from the quick edit pane. Division Directors with access to the game schedule may be restricted to changing only the match-ups, or they may be permitted to change the field, date, or time.  If a match-up has been assigned, the coaches for each team may be viewed by clicking on 'coaches,' and any assigned referees will also be displayed in the quick edit pane.
+All of a game's properties may be edited from the quick edit pane. Division Directors with access to the game schedule may be restricted to changing only the match-ups, or they may be permitted to change the field, date, or time.  If a match-up has been assigned, the coaches for each team will be displayed.
 
 ### Edit Existing Slots -- Drag and Drop
 
@@ -71,27 +78,30 @@ A game's date, time, and location may be changed by clicking and holding the mou
 
 Note that you can only drag-and-drop a game to a field or a date that is currently displayed on the scheduler. If you are moving several games to a field that currently does not have any games scheduled on it, you will have to use the quick-edit pane to move the first game, which will then cause the new field to appear as a column in the scheduling pane, after which the remaining games can be dragged over to it.
 
-![](https://confluence.inleague.org/download/attachments/3014684/scheduler-help-5.jpg?version=1&modificationDate=1565018493667&api=v2 "inLeague User Guide > Game Scheduling Overview > scheduler-help-5.jpg"){height="202"}
+![image.png](uploads/65ff0deb4f340c2137c1fbf348a90d9e/image.png){width=532 height=283}
 
 ### Deleting Slots
 
 Each game has a small white box with an 'X' in the top right-hand corner of the individual game display. Clicking on the X will change the white X to a red X. Clicking on the **Delete Selected** button in the top navigation pane will delete all slots marked with a red X.
 
-### Bulk Deleting Slots
+### Bulk Deleting or Updating Slots
 
-If you need to quickly delete several games on the schedule, select the **Bulk Delete** tab and click **Select Games**. You can then quickly select as many games as you would like to delete, and they will appear highlighted on the scheduler. Click **Delete Games** and they will be deleted.
+If you need to quickly delete several games on the schedule or move several games to a new field, select the **Bulk Select** tab and click **Select Games**. You can then quickly select as many games as you would like to update, and they will appear highlighted on the scheduler. Click **Delete Games** and they will be deleted, or select a new field and **Update** to move all selected games to the new field.
 
 ### Voiding Team Match-ups
 
-You may clear all team match-ups within a specified date range by clicking on the Clear Assignments tab. You may then specify a date range and a competition, and all games in the currently selected competition and divisions will be set to TBD v. TBD.
+You may clear all team match-ups within a specified date range by clicking on the **Clear Assignments** tab. You may then specify a date range and a competition, and all games in the currently selected competition and divisions will be set to TBD v. TBD.
 
 ## Game Rounds
 
-For most leagues, the concept of a **round** of games is very simple: every team plays once per week or weekend for some number of weeks, so a round of games occurs once every seven days from the start of the season. The matchmaker uses the concept of rounds to determine how often teams should be scheduled to play. If you schedule your match-ups maually (without the matchmaker), then you may skip this section; round designation is not used outside of the matchmaker.
+For most leagues, the concept of a **round** of games is very simple: every team plays once per week or weekend for some number of weeks: a 'round' of games occurs once every seven days from the start of the season. If your league has games every Saturday and Sunday, then the 'round' is 7 days (from Saturday through the following Friday) even if, as a practical matter, all of the actual games occur only on Saturday or Sunday; we indicate the round length as 7 days so inLeague understands that the _next_ round won't begin until 7 calendar days after the previous round starts. The matchmaker uses the concept of rounds to determine how often teams should be scheduled to play. If you schedule your match-ups manually (without the matchmaker), then you may skip this section; round designation is not used outside of the matchmaker.
 
 If your schedule is consistent every week, then the only thing you need to know about rounds is that they will be automatically generated for you if and when you utilize **The Matchmaker** (below).
 
-On occasion, you will want to specify rounds prior to running the matchmaker -- for instance, if your third weekend is cut short and you need the last two games to be added to the fourth weekend, then it is no longer true that "every team plays once per week" - four teams will not play in week 3 and will play twice in week 4. When this happens, you should manually specify **all** the rounds for the season in the Game Scheduler by selecting the **Create Rounds** tab.
+On occasion, you will want to specify rounds prior to running the matchmaker -- for instance, if your third weekend is cut short and you need the last two games to be added to the fourth weekend, then it is no longer true that "every team plays once per week" - four teams will not play in week 3 and will play twice in week 4. There are two approaches to this scenario, depending on how many games are exceptions to the normal rule:
+
+* If only a couple teams skip a week and play twice the following week, it may be easiest to schedule the entire division as normal and simply move the games involving those teams afterwards
+* Alternatively, you may manually specify **all** the rounds for the season in the Game Scheduler by selecting the **Create Rounds** tab. This lets you designate the round to which each and every game slot belongs prior to running the matchmaker.
 
 Begin by selecting the competition, division, and pool for the rounds you wish to specify. A division that contains pools may have rounds specified for each pool, or for the entire division.  On the calendar tool, select the date range for the round or rounds you want to create, and then click **Create New Round**. Click on each game that you want to assign to the round and the game number will be added to the Rounds window. Finally, click **Save Round** and the games you selected will automatically be assigned to that round when you run the matchmaker.
 
@@ -105,11 +115,13 @@ Immediately after you create any slots, an 'undo' link will appear at the top of
 
 ### Accessing the Matchmaker
 
-The Matchmaker is accessible from the Generate Match-ups link on the top of the game scheduler, or from the Matchmaker link in the Administrators inLeague menu tab.
+The Matchmaker is accessible from the Generate Match-ups link on the top of the game scheduler, or from the Matchmaker link on the Games menu.
 
 ### How the Matchmaker Works - Round-Robin 101
 
-The Matchmaker is an optional tool designed to automate the 'first pass' of assigning teams to slots. It looks at empty slots in a date range that you specify and attempts to schedule each team once each 'round' until every team has played every other team one time. The matchmaker may be run any number of times (even on the same date range), and will keep trying to make every team play every other team in that range so long as there are empty slots available.
+![image.png](uploads/42ec803a6ff6364b538c56a1bc0c7c03/image.png){width=379 height=575}
+
+The Matchmaker is an optional tool designed to automate the 'first pass' of assigning teams to slots. It looks at empty slots in a date range that you specify and attempts to schedule each team once each round until every team has played every other team one time, which it calls a complete "round-robin cycle." In cases (like the above example) where there are more weeks in the season than there are teams in the division (e.g. a division with 10 teams needs 9 weeks for a full round-robin cycle; if the season is 11 weeks, it can begin an additional round-robin cycle and will keep trying to make every team play every other team in that range so long as there are empty slots available.)
 
 The Matchmaker works as follows:
 
