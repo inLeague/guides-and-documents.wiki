@@ -9,24 +9,21 @@ The Game Scheduler employs the following terms:
 * **Round**: The period of time in which every team plays once. If every team plays once per weekend, then the default round length of seven days is correct. If every team plays once on Saturday and once on Sunday, then the round length is one day. If teams play multiple times per day, then the round length is zero days. Rounds are always division- and competition-specific, and you may even sub-divide rounds by division pool (e.g. U10 Pool 1 plays in the morning, U10 Pool 2 plays in the afternoon). See below for an additional description of how rounds are created. 
 * **Match-up**: The two teams playing within a game slot (e.g. B10A v. B10B)
 * **Matchmaker**: An automated tool that will attempt to schedule every team in a division (for one competition) to play every other team once in the specified time frame. It uses a 'round-robin' algorithm originally developed for AYSO Region 76 by Michael Karlin in which it will attempt to give every team a different time slot each week.
-* **Home & Away or Home & Visito**r: Largely cosmetic terms that describe the first or second team in a match-up. Whether a team is 'home' or 'away' has no practical effect on any inLeague system.
+* **Bracket Scheduler**: An optional tool that will either create new game slots or designate existing game slots as belonging to bracket play, in which the scheduler designates the number of rounds (typically consisting of quarter-finals, semi-finals, and finals, and optionally additional play-in rounds) and match-ups past the seed round are automatically determined based on the score input of the previous games.
+* **Home & Away or Home & Visito**r: Largely cosmetic terms that describe the first or second team in a match-up. Whether a team is 'home' or 'away' has little practical effect on any inLeague system (aside from the bracket scheduler, which will assign higher-seeded teams as 'home')
 * **Publication Date**: The date through which all games in the specified division (or entire competition) will be displayed on the public schedule and the referee scheduler.
 
 The Game Scheduler is accessible to users with Game Scheduler privileges, and (optionally) Division Director privileges, if the 'Division Directors can access Game Scheduler' option is enabled in the Control Panel.
 
-## Three Options For Scheduling: Scheduler Tool, Bulk Upload, API
+## Four Options For Scheduling: Scheduler Tool, Bulk Upload, Bracket Scheduling, or API
 
-**Game Scheduler (inLeague Classic):** Traditionally, game schedulers use the Game Scheduler Tool (currently accessible from inLeague Classic --\> Games menu). This tool, documented below, will create, edit, or delete individual games or groups of games. The Game Scheduler is the recommended tool for managing your schedule.
+**Game Scheduler:** Traditionally, game schedulers use the Game Scheduler Tool on the Games menu. This tool, documented below, will create, edit, or delete individual games or groups of games. The Game Scheduler is the recommended tool for managing your schedule.
 
-The game scheduler is being updated and migrated to the 20th Anniversary Edition app. The classic scheduler will continue to function during the migration.
+**Bulk Upload:** The bulk upload tools are located on the Games menu under '**Create Games - Upload**, which will create game slots and optionally assign match-ups, and **Upload Match-Ups**, which will assign match-ups to existing game slots. These tools provide downloadable Excel templates which can be populated and then uploaded to inLeague.
 
-**Bulk Upload:** New in 2024, the bulk upload tools are accessible from the 20th Anniversary App under the Games menu. These tools provide downloadable Excel templates which can be populated and then uploaded to inLeague, either to create game slots or to assign match-ups to existing game slots. 
+**Bracket Scheduler**: The inLeague Bracket Scheduler is designed for scenarios in which teams are assigned seeds and compete in elimination rounds in which inLeague will automatically assign the match-ups to future rounds based on the score entry of the seed rounds.
 
 **API:** Users comfortable with REST APIs or who have their own software to manage their schedule can access all aspects of game scheduling from the inLeague API. Consult the API documentation under the Utilities menu in inLeague classic for details.
-
-### **Accessing the Game Scheduler**
-
-The Game Scheduler is listed Games menu, and also in the quick links navigation bar on the home page for inLeague Classic.
 
 ## Creating Game Slots
 
