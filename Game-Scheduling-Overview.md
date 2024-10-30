@@ -2,10 +2,12 @@
 
 This document outlines the tools and terminology used to schedule games with inLeague.
 
-inLeague Game Scheduling employs the following terms:
+[[_TOC_]]
+
+## Terms and Definitions
 
 * **Game Slot**: A game occurring at a specific date, time, location (field), and division, whether or not there are team match-ups assigned.
-* **Game Scheduler (Tool)**:  A visual, calendar-based display in which game slots may be created, edited, and moved (via drag-and-drop). 
+* **Game Scheduler (Tool)**:  A visual, calendar-based display in which game slots may be created, edited, and moved (via drag-and-drop).
 * **Game Scheduler** (Access Level): A high-level league official (usually someone with access to field permits) who generates game slots and allocates them to a division. System Administrator users may grant Game Scheduler access via the user editor.
 * **Competition Manager Game Scheduler** (Access Level): A narrower access level confined to a particular program in which the user with game scheduling program administration permissions may schedule games for any division, but only within the specified program.
 * **Public Schedule**: The public-facing view of the game scheduler that shows published games and does not require any special permissions to view.
@@ -34,7 +36,7 @@ The first step to game scheduling is to allocate field space on the dates and ti
 
 ### Select the starting date, program, and division
 
-![image.png](uploads/b37b38c77ec6daa8a74725da885bcd98/image.png){width=280 height=373}
+![image.png](uploads/b37b38c77ec6daa8a74725da885bcd98/image.png){width="280" height="373"}
 
 The default view is:
 
@@ -49,7 +51,7 @@ All of these options are set from the navigation pane at the top right of the Ga
 
 When you first open the Game Scheduler, the **create slots** task tab is open by default:
 
-![image.png](uploads/367fe7cc157e180d473ccce7680832c8/image.png){width=750 height=327}
+![image.png](uploads/367fe7cc157e180d473ccce7680832c8/image.png){width="750" height="327"}
 
 This pane can be used to schedule  a single game, several games on one day, or several games per day for several weeks in a row. You may specify the following options:
 
@@ -70,7 +72,7 @@ This pane can be used to schedule  a single game, several games on one day, or 
 
 Click once on the 'handle' of an individual game (the topmost portion that shows the division and the team assignments, e.g. B6: TBD v. TBD or B6A v. B6B) to open the quick edit pane for that game.
 
-![image.png](uploads/a90c7a894155fc5f5c884b9f05a91b5b/image.png){width=558 height=510}
+![image.png](uploads/a90c7a894155fc5f5c884b9f05a91b5b/image.png){width="558" height="510"}
 
 All of a game's properties may be edited from the quick edit pane. Division Directors with access to the game schedule may be restricted to changing only the match-ups, or they may be permitted to change the field, date, or time.  If a match-up has been assigned, the coaches for each team will be displayed.
 
@@ -80,7 +82,7 @@ A game's date, time, and location may be changed by clicking and holding the mou
 
 Note that you can only drag-and-drop a game to a field or a date that is currently displayed on the scheduler. If you are moving several games to a field that currently does not have any games scheduled on it, you will have to use the quick-edit pane to move the first game, which will then cause the new field to appear as a column in the scheduling pane, after which the remaining games can be dragged over to it.
 
-![image.png](uploads/65ff0deb4f340c2137c1fbf348a90d9e/image.png){width=532 height=283}
+![image.png](uploads/65ff0deb4f340c2137c1fbf348a90d9e/image.png){width="532" height="283"}
 
 ### Deleting Slots
 
@@ -121,7 +123,7 @@ The Matchmaker is accessible from the Generate Match-ups link on the top of the 
 
 ### How the Matchmaker Works - Round-Robin 101
 
-![image.png](uploads/42ec803a6ff6364b538c56a1bc0c7c03/image.png){width=379 height=575}
+![image.png](uploads/42ec803a6ff6364b538c56a1bc0c7c03/image.png){width="379" height="575"}
 
 The Matchmaker is an optional tool designed to automate the 'first pass' of assigning teams to slots. It looks at empty slots in a date range that you specify and attempts to schedule each team once each round until every team has played every other team one time, which it calls a complete "round-robin cycle." In cases (like the above example) where there are more weeks in the season than there are teams in the division (e.g. a division with 10 teams needs 9 weeks for a full round-robin cycle; if the season is 11 weeks, it can begin an additional round-robin cycle and will keep trying to make every team play every other team in that range so long as there are empty slots available.)
 
@@ -144,11 +146,11 @@ The Matchmaker works as follows:
 
 ### FAQ:
 
-**Q: I don't want each team to play at a different time each week! Is there an option to turn that part off?**
+#### **Q: I don't want each team to play at a different time each week! Is there an option to turn that part off?**
 
 No, but team match-ups can always be edited after the matchmaker has run. The fastest way to achieve this would be to use the game swapper function in the quick edit pane.
 
-**Q: Our teams each play once every Saturday. Isn't our round length one day?**
+#### **Q: Our teams each play once every Saturday. Isn't our round length one day?**
 
 Even though all of your games occur on one day, the round length should be the complete time frame in which every team plays once - that is, each team will play one time and they will not play again until the end of the round. The only time the round length should be lowered from the default is if your teams play more than once per week.
 
@@ -165,3 +167,41 @@ Games will not appear on the public game schedule or the referee self-scheduler 
 It is easier to think of divisions or even whole competitions as being published rather than individual games. The idea is that every competition (and, optionally, every division within a competition) has a date through which all games are published. All you do is indicate that you want all games within a competition to be published up through (for example) the end of December, or else only games in BU10 and BU12, and all other divisions through the end of November.
 
 The schedule will always check first for a publication date in the game's division. If it doesn't find one, it will look for a competition-wide publication date. If it doesn't find that, no games will be published.
+
+## Tournament Bracket Scheduling
+
+A **bracket** is a series of games in which the first round is seeded from a pool of teams within the division and subsequent round match-ups are assigned automatically based on the winner of the previous round(s).
+
+The inLeague Bracket Scheduler is an optional tool that facilitates an elimination bracket:
+
+* Within a division, create team pools and assign each team a seed number
+* From the Bracket Scheduler, create a bracket by designating the division, the pool, the start date, and the field(s) where games will take place
+* inLeague will determine the number of rounds required based on the number of teams in the pool and assign them default names. For an 8-team pool, a three-round bracket with quarterfinals, semifinals, and finals will be generated. 
+* The bracket scheduler will **either** locate and then designate game slots previously scheduled **or** generate new game slots on the dates and fields specified as belonging to the bracket.
+
+Games belonging to bracket schedules function like any other game: they respect publication dates and appear on the game scheduler UI. They are distinct only in that their team match-ups are assigned either from an initial seed value or from the result of the previous game.
+
+### Assigning Teams to Pools
+
+Pools may be created and assigned by **Division Directors** (for their divisions), **Game Schedulers**, **Registrars, System Administrators,** and **Program Administrators** with the **Game Scheduler** sub-role. These users will have a **Team Pools** option on the **Teams** menu.
+
+The default display for a division with no pools:
+
+![image.png](uploads/52eeae1d4ebd7955307b3235e2b16efa/image.png){width=514 height=600}
+
+To create a pool, assign it a name (which will be visible to the public) and select **Create new pool**. Once created, teams may be assigned to the pool under **available teams**. A team may only belong to one pool for each season, so it must be removed from an existing pool before it can be moved to another pool.
+
+### Seed Numbers
+
+Seed numbers are used to populate the first round of a tournament bracket. Higher-seeded teams will be matched against lower-seeded teams: if a pool has 8 teams, the following match-ups will be assigned:
+
+* Seed 1 v. Seed 8
+* Seed 2 v. Seed 7
+* Seed 3 v. Seed 6
+* Seed 4 v. Seed 5
+
+The lower number (better seed) will be assigned as the **home** team.
+
+A completed pool with 8 teams in U10-B:
+
+![image.png](uploads/626ebdcb86bdaf2526d1d17ad7f487f8/image.png){width=579 height=681}
