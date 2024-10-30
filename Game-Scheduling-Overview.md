@@ -1,3 +1,5 @@
+![inLeague_Dark_Green_Game_Scheduling](uploads/de2e85945ba314902f20b1c9b3170134/inLeague_Dark_Green_Game_Scheduling.png)
+
 This document outlines the tools and terminology used to schedule games with inLeague.
 
 inLeague Game Scheduling employs the following terms:
