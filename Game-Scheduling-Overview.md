@@ -11,6 +11,8 @@ This document outlines the tools and terminology used to schedule games with inL
 * **Game Scheduler** (Access Level): A high-level league official (usually someone with access to field permits) who generates game slots and allocates them to a division. System Administrator users may grant Game Scheduler access via the user editor.
 * **Competition Manager Game Scheduler** (Access Level): A narrower access level confined to a particular program in which the user with game scheduling program administration permissions may schedule games for any division, but only within the specified program.
 * **Public Schedule**: The public-facing view of the game scheduler that shows published games and does not require any special permissions to view.
+* **Pool:** A sub-set of teams within a division for a particular season for the purposes of segregating scores and standings or bracket scheduling. One or more pools may be created each season in any division. Teams may only belong to one pool at a time.
+* **Seed Number:** When creating a pool, each team assigned a seed number that governs automated bracket scheduling within that pool. Aside from bracket scheduling, seed numbers have no significance. A lower number is considered a 'higher' (better) seed.
 * **Round**: The period of time in which every team plays once. If every team plays once per weekend, then the default round length of seven days is correct. If every team plays once on Saturday and once on Sunday, then the round length is one day. If teams play multiple times per day, then the round length is zero days. Rounds are always division- and competition-specific, and you may even sub-divide rounds by division pool (e.g. U10 Pool 1 plays in the morning, U10 Pool 2 plays in the afternoon). See below for an additional description of how rounds are created. 
 * **Match-up**: The two teams playing within a game slot (e.g. B10A v. B10B)
 * **Matchmaker**: An automated tool that will attempt to schedule every team in a division (for one competition) to play every other team once in the specified time frame. It uses a 'round-robin' algorithm originally developed for AYSO Region 76 by Michael Karlin in which it will attempt to give every team a different time slot each week.
@@ -176,7 +178,7 @@ The inLeague Bracket Scheduler is an optional tool that facilitates an eliminati
 
 * Within a division, create team pools and assign each team a seed number
 * From the Bracket Scheduler, create a bracket by designating the division, the pool, the start date, and the field(s) where games will take place
-* inLeague will determine the number of rounds required based on the number of teams in the pool and assign them default names. For an 8-team pool, a three-round bracket with quarterfinals, semifinals, and finals will be generated. 
+* inLeague will determine the number of rounds required based on the number of teams in the pool and assign them default names. For an 8-team pool, a three-round bracket with quarterfinals, semifinals, and finals will be generated.
 * The bracket scheduler will **either** locate and then designate game slots previously scheduled **or** generate new game slots on the dates and fields specified as belonging to the bracket.
 
 Games belonging to bracket schedules function like any other game: they respect publication dates and appear on the game scheduler UI. They are distinct only in that their team match-ups are assigned either from an initial seed value or from the result of the previous game.
@@ -187,7 +189,7 @@ Pools may be created and assigned by **Division Directors** (for their divisions
 
 The default display for a division with no pools:
 
-![image.png](uploads/52eeae1d4ebd7955307b3235e2b16efa/image.png){width=514 height=600}
+![image.png](uploads/52eeae1d4ebd7955307b3235e2b16efa/image.png){width="514" height="600"}
 
 To create a pool, assign it a name (which will be visible to the public) and select **Create new pool**. Once created, teams may be assigned to the pool under **available teams**. A team may only belong to one pool for each season, so it must be removed from an existing pool before it can be moved to another pool.
 
@@ -202,6 +204,18 @@ Seed numbers are used to populate the first round of a tournament bracket. Highe
 
 The lower number (better seed) will be assigned as the **home** team.
 
-A completed pool with 8 teams in U10-B:
+**A completed pool with 8 teams in U10-B:**
 
-![image.png](uploads/626ebdcb86bdaf2526d1d17ad7f487f8/image.png){width=579 height=681}
+![image.png](uploads/626ebdcb86bdaf2526d1d17ad7f487f8/image.png){width="579" height="681"}
+
+### Creating a Bracket
+
+The bracket scheduler is accessible to **Game Schedulers**, **System Administrators,** and **Program Administrators** with the game scheduler sub-role. It accessible from the **Brackets** menu item under the **Games** menu.
+
+Creating a bracket requires the following inputs:
+
+* **Season, Program, and Division:** Brackets belong to individual divisions for a single season.
+* **Pool** (optional): If any pools exist in the division, one must be selected for the bracket. Only teams from the selected pool may be assigned to the game slots for the bracket.
+* **Start Date of Games for this Bracket:** The first day of games for this bracket: the scheduler will either look for existing games or offer to create games on this date.
+* **Start Time of Games for this Bracket:** The time of day for the first game slot to use (or create) on each day of games, beginning with the start date. 
+* **Playing Fields for this Bracket:** The fields allocated to this bracket. The scheduler will look for existing games or offer to create games on these fields.
