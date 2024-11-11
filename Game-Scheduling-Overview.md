@@ -172,6 +172,8 @@ The schedule will always check first for a publication date in the game's divisi
 
 ## Tournament Bracket Scheduling
 
+#### Video Tutorial Series: [Bracket Scheduling](https://youtu.be/3-80pQAikRg)
+
 A **bracket** is a series of games in which the first round is seeded from a pool of teams within the division and subsequent round match-ups are assigned automatically based on the winner of the previous round(s).
 
 The inLeague Bracket Scheduler is an optional tool that facilitates an elimination bracket:
@@ -185,7 +187,7 @@ Games belonging to bracket schedules function like any other game: they respect 
 
 ### Bracket Rounds & Pool Sizes (Powers of Two)
 
-Brackets work best with pool containing a number of teams that is a power of two (4, 8, 16, 32, 64): for example, an 8-team pool will have a complete bracket of quarterfinals (all 8 teams play), semifinals (4 teams), and finals (2 teams). An 11-team pool will have a partial, "play-in" round  of 3 games with the 6 -seeded teams so that the quarterfinals will contain the 5 highest-seeded teams and the 3 winners of the play-in round.
+Brackets work best with pool containing a number of teams that is a power of two (4, 8, 16, 32, 64): for example, an 8-team pool will have a complete bracket of quarterfinals (all 8 teams play), semifinals (4 teams), and finals (2 teams). An 11-team pool will have a partial, "play-in" round of 3 games with the 6 -seeded teams so that the quarterfinals will contain the 5 highest-seeded teams and the 3 winners of the play-in round.
 
 ### Assigning Teams to Pools
 
@@ -220,13 +222,13 @@ Creating a bracket requires the following inputs:
 
 * **Season, Program, and Division:** Brackets belong to individual divisions for a single season.
 * **Pool** (optional): If any pools exist in the division, one must be selected for the bracket. Only teams from the selected pool may be assigned to the game slots for the bracket.
-* **Start Date and time of Games for this Bracket:** The first day of games and the start time on each day for this bracket: the scheduler will either look for existing games or offer to create games on this date. 
+* **Start Date and time of Games for this Bracket:** The first day of games and the start time on each day for this bracket: the scheduler will either look for existing games or offer to create games on this date.
 * **Game Length:** inLeague will default to the standard game length for the division selected, but any value may be entered. All games within a bracket will be the same length, but individual games can be edited after the fact.
 * **Playing Fields for this Bracket:** The fields allocated to this bracket. The scheduler will look for existing games or offer to create games on these fields.
 
 The following selections will create (but not yet save) a U10B bracket with games beginning on Saturday, November 9th, 2024 at 8:00 AM, using fields CSF and F1.
 
-![image.png](uploads/53626720750c35614f7193a38da1a5e7/image.png){width=475 height=783}
+![image.png](uploads/53626720750c35614f7193a38da1a5e7/image.png){width="475" height="783"}
 
 ### Creating Games vs. Allocating Existing Games
 
@@ -234,10 +236,10 @@ The bracket scheduler can either create brand new game slots and populate the in
 
 The automated game creation mechanism is a **first pass** and inLeague expects that schedulers will use the game scheduler calendar UI to adjust individual games as needed. For example, in a 3-round tournament, if the finals are played the weekend following the semifinals such that there is a gap of 1 day between the quarterfinals and semifinals but 6 days between the semifinals and finals, the bracket scheduler expects that the scheduler will move those two games. The 3-round U10B bracket above will be generated as follows:
 
-![image.png](uploads/cebdf74fffd900e8a87129f900ba9427/image.png){width=663 height=801}
+![image.png](uploads/cebdf74fffd900e8a87129f900ba9427/image.png){width="663" height="801"}
 
 Alternatively, all of the games can be created in advance via the regular scheduler or the Excel upload tool, in which case the bracket scheduler will locate candidates for each game in the bracket, as we can see with the below 4-round, U12B bracket whose games were created ahead of time. Here we can see the partial play-in round; the automatic matching in the play-in round and quarterfinals to existing slots; and the option to assign semifinals and finals to other slots. inLeague did not automatically match the semifinal and finals to game slots on 11/9 or 11/10 because it wants one day in between rounds, but this gap can be overridden.
 
-![image.png](uploads/3afd7777c0bb27aca3907c9b3e64749b/image.png){width=919 height=882}
+![image.png](uploads/3afd7777c0bb27aca3907c9b3e64749b/image.png){width="919" height="882"}
 
 Once all of the bracket options have been set, select **Save** and any games marked **Create** will be created and the schedule will be persisted to the database. Bracket games respect game publication dates just as regular games do, so whether or not the schedule is visible to the public depends on the publication dates for the program and division for the bracket.
