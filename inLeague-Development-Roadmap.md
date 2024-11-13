@@ -11,16 +11,17 @@ This page contains the official inLeague release notes and outlines major change
 
 inLeague is required to maintain integration with third parties (AYSO, Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. **Early 2024:** Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.
-2. **Spring 2024:** Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.
-3. **Fall 2024:** Report builder and email manager re-writes.
+1. **~~Early 2024:~~**~~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.~~
+2. **~~Spring 2024:~~**~~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.~~
+3. **~~Fall 2024:~~**~~ Bracket Scheduling and tournament hosting improvements.~~
+4. **Early 2025:** Support for Stripe ACH / electronic check payments.
 
 ### Version History
 
 * **v0.xx** (2002 - 2008) - inLeague's predecessor was known as **AYSO-Online**, which was completely re-written and adapted to the first release of the inLeague Sports Management Suite in 2008.
 * **v1.xx** (2008 - 2015) - The first commercial availability of inLeague to AYSO regions.
 * **v2.xx** (2015 - 2019) - inLeague 'NEXT' was a major UI and software overhaul that incorporated most of the software into the Coldbox HVMC Devleopment Framework (by Ortus Solutions).
-* **v3.xx** (2019 - 2022) - The underlying 'engine' that drives the inLeague tech stack was changed from Adobe Coldfusion to the open-source Lucee JVM Application engine.
+* **v3.xx** (2019 - 2022) - The underlying application engine that drives the inLeague tech stack was changed from Adobe Coldfusion to the open-source Lucee JVM Application engine.
 * **v4.xx** (2022+) - 20th Anniversary Edition: a Lucee-driven API with a VueJS front end.
 
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020; updates prior to that point may be found on our [legacy documentation site](https://confluence.inleague.org/display/IUG/System+Updates).
@@ -29,11 +30,19 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 4.9.0 (Fall 2024)
 
-* **(New Feature: Game Scheduler, Matchmaker)** The legacy game scheduler,  matchmaker, and pool management tools have been migrated to the 20th anniversary app with an updated interface. The underlying functionality is the same.
+* **(Enhancements: Player Registration)** Regions can now supply inLeague with a spreadsheet of schools, which will replace the free text input for player school on the registration form with an auto-complete drop-down for consistency of school naming. ('Other' and free text input are still allowed)
+* **(New Feature: Line-up Cards Back Side)** Added reverse side to all line-up cards and a transition pop-up window when line-up cards are selected to allow the user the option of printing the back or not.
+* **(New Feature: Bracket Scheduler)** A new tool to seed elimination brackets and generate a bracket schedule for team pools in which subsequent round match-ups are automatically determined by the winner of previous games. Corresponding updates to score input to trigger these updates. Public bracket views linked from the game schedule and referee scheduler.
+* **(New Feature: Team Pool Seed Assignments)** The team pools function now allows the assignment of seed numbers to each team.
+* (**Enhancements: Tournament Module)** Regional coaches can now submit tournament team registrations for local tournaments (instead of requiring division coordinators to submit them)
+* **(Bugfix: Rosters)** Made roster embargo date apply consistently across all roster functions for coaches while allowing administrative users to disregard it (but notify them that it's being disregarded)
+* **(Bugfix: Picture Day Scheduler)** Updated legacy picture day scheduler to use new-style, seasonal team names.
+* (**Enhancements: Report Builder)** Added 'Program Division' as a filter to the report builder to filter by a player's division in a specific program rather than overall 'league division'. Updated standard divisional registration and waitlist reports to use this filter.
+* **(New Feature: Game Scheduler, Matchmaker)** The legacy game scheduler, matchmaker, and pool management tools have been migrated to the 20th anniversary app with an updated interface. The underlying functionality is the same.
 * **(New Feature: Team Assignments Snapshots)** The team assignments module can now take a snapshot of an entire division's team assignments, download it to the administrator's local device, and restore the snapshot later, replacing the existing state of all team rosters with the state from the snapshot. This feature is intended to allow division administrators with mostly-formed teams to juggle re-assignments without losing all of their previous decisions.
 * **(New Feature: Mojo Export**) The three Excel files required by Mojo Sports to populate their app can now be automatically generated on-demand by administrators with Game Scheduler access. This function is located in the 20th anniversary app until Utilities --\> Mojo Exports.
 * **(Enhancements: Tournament Module):** Numerous enhancements to the tournament module, including: User-supplied Max AR and CR badge levels for instances where AYSO has none on file; option to display administrative reports on-screen instead of downloading; customizable headers and footers of referee submission emails; show referee assignments for a team's referee slate on the tournament team splash page.
-*  **(Enhancements: Game Schedule)** Added the ability for Division administrators to include unpublished games.
+* **(Enhancements: Game Schedule)** Added the ability for Division administrators to include unpublished games.
 
 ### Version 4.8.0 (Summer 2024)
 
