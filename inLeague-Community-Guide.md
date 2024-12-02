@@ -99,10 +99,12 @@ For leagues with tech-savvy users and developers, all functions available in the
 | 70 | West Los Angeles AYSO | https://www.ayso70.org/regional-board/ |
 | 76 | Beverly Hills AYSO | https://www.ayso76.net/inleague/rosters/admin-roster.cfm |
 | 78 | Hollywood Wilshire AYSO | https://www.ayso78.info/Default.aspx?tabid=943548 |
+| 122 | Santa Barbara AYSO | https://ayso-santabarbara.org/contact/ |
 | 210 | Hinsdale AYSO | http://aysohinsdale.org/Home/BoardMembers |
 | 223 | Mt Diablo Soccer | https://www.mdsoccer.org/board-and-staff/ |
 | 300 | Western Springs, IL AYSO | http://www.ayso300.org/ayso-board/ |
 | 362 | Glenview, IL AYSO | https://www.glenviewayso.org/Default.aspx?tabid=610860 |
+| 418 | Chicago, IL AYSO | https://www.ayso418.org/Default.aspx?tabid=865077
 | 425 | Winnetka, IL AYSO | https://www.ayso425.org/Default.aspx?tabid=917784 |
 | 473 | Brooklyn, NY AYSO | [https://www.brooklynayso.org/Contact](https://www.brooklynayso.org/contacts) |
 | 611 | West Side Soccer League | https://www.wssl.org/about/contact/ |
