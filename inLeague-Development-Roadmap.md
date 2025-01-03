@@ -11,9 +11,9 @@ This page contains the official inLeague release notes and outlines major change
 
 inLeague is required to maintain integration with third parties (AYSO, Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. **~~Early 2024:~~**~~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.~~
-2. **~~Spring 2024:~~**~~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.~~
-3. **~~Fall 2024:~~**~~ Bracket Scheduling and tournament hosting improvements.~~
+1. **~~Early 2024:~~**\~\~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.\~\~
+2. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
+3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
 4. **Early 2025:** Support for Stripe ACH / electronic check payments.
 
 ### Version History
@@ -27,6 +27,11 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020; updates prior to that point may be found on our [legacy documentation site](https://confluence.inleague.org/display/IUG/System+Updates).
 
 ### Release Notes
+
+### Version 4.9.1 (Winter 2024-25)
+
+* **(Enhancements: Bracket Scheduler)** The two options for seed strategy are now selectable whenever the bracket scheduler is run. The previous selection will be remembered as the default for future bracket scheduling.
+* **(Enhancements: EPIC Registration)** To reduce instances of incorrect program registration, parents selecting the EPIC (formerly VIP) program for player registration will receive an additional prompt with configurable text asking them to confirm that they understand that EPIC is a special needs program.
 
 ### Version 4.9.0 (Fall 2024)
 
