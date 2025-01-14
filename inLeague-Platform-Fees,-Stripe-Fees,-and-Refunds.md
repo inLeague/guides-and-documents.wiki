@@ -4,6 +4,8 @@ inLeague Stripe Account Contact: Kira Killeen (kirakilleen@stripe.com) and Strip
 
 This page details how inLeague platform fees are collected, additional terms of service related to fee collection, how the amounts are determined, and which platform fees are refundable.
 
+[[_TOC_]]
+
 Every league has several mechanisms available to collect fees, either via credit card (all mechanisms) or ACH Direct Debit (registration payments, event payments, and hosted tournament payments)
 
 1. Player registration payments
