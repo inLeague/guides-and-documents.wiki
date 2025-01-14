@@ -14,7 +14,8 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 1. **~~Early 2024:~~**\~\~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.\~\~
 2. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
 3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
-4. **Early 2025:** Support for Stripe ACH / electronic check payments.
+4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
+5. **Spring 2025**: Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Referee Preferences form.
 
 ### Version History
 
@@ -30,6 +31,8 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 4.9.1 (Winter 2024-25)
 
+* **(New Feature: ACH Direct Debit)** Payments for registration, events, and tournament fees may now be made via ACH Direct Debit. Support for invoice templates and donations is forthcoming.
+* **(Enhancements: Game Scheduler)** Added Game Swapper functionality to 20th anniversary game scheduler. Also added game comments to the visual display.
 * **(Enhancements: Bracket Scheduler)** The two options for seed strategy are now selectable whenever the bracket scheduler is run. The previous selection will be remembered as the default for future bracket scheduling.
 * **(Enhancements: EPIC Registration)** To reduce instances of incorrect program registration, parents selecting the EPIC (formerly VIP) program for player registration will receive an additional prompt with configurable text asking them to confirm that they understand that EPIC is a special needs program.
 
