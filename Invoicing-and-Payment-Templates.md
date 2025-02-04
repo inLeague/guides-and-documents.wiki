@@ -1,12 +1,10 @@
 [[_TOC_]]
 
-**Invoicing** is an umbrella label covering any payments created by a league for one or more players outside of registration. This is a standalone mechanism for creating payments owed, assigning them to players, and collecting payments.
+**Invoicing** is an umbrella label covering any payments created by a league for one or more players outside of registration or an event signup. **Invoice Templates** are a standalone system for creating and managing payments owed by one or more families, assigning them to players, and collecting the payment, either all at once or through installments.
 
 ## Invoice Management
 
-You may create and manage invoices from the **Competitions** menu. under the selection **Invoice Template Management**.  The previous (but still active) team payment system remains accessible under the **Legacy Team Accounting** option.
-
-![](https://confluence.inleague.org/download/attachments/44269577/snip_20190924085327.png?version=1&modificationDate=1569332221907&api=v2&effects=drop-shadow "inLeague User Guide > Invoicing and Payment Templates > snip_20190924085327.png"){height="250"}
+**Authorization Required:** Invoice templates may be created and managed by users with **Registrar, Treasurer**, or **System Administrator** roles by navigating to the **Invoice Templates** option on the **Utilities** menu.
 
 ## Invoice Templates, Invoice Instances, and Recipient Management
 
