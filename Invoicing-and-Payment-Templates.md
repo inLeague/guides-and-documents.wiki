@@ -6,6 +6,8 @@
 
 **Authorization Required:** Invoice templates may be created and managed by users with **Registrar, Treasurer**, or **System Administrator** roles by navigating to the **Invoice Templates** option on the **Utilities** menu.
 
+![image.png](uploads/85f92fb3cfde698f9741b59747cb176e/image.png){width=174 height=134}
+
 ## Invoice Templates, Invoice Instances, and Recipient Management
 
 An invoice template defines most of the essential ingredients of a payment, much like a game slot does for a game: it won't 'do anything' until it's been matched up to one or more invoice payers, but it enables you to group 'like' transactions. Invoice templates contain high-level information about an amount owed that is common to every payer:
@@ -18,7 +20,7 @@ An invoice template defines most of the essential ingredients of a payment, much
 * Season relevant to the invoice
 * Optional payment schedules
 
-![](https://confluence.inleague.org/download/attachments/44269577/snip_20191003132243.png?version=1&modificationDate=1570119847207&api=v2&effects=drop-shadow "inLeague User Guide > Invoicing and Payment Templates > snip_20191003132243.png (Invoice Template Create & Edit)"){height="400"}
+![image.png](uploads/483253edd846a94eaee1bd01a605ba19/image.png){width=616 height=774}
 
 **Invoice Template Numbers and Editing Invoice Templates**
 
@@ -26,7 +28,7 @@ Every invoice template receives a simple invoice number, beginning with #1, that
 
 Invoice templates may be edited after they have been created by selecting the invoice name in the main invoice template display (Under the "Label" column in the screenshot below.)
 
-![](https://confluence.inleague.org/download/attachments/44269577/snip_20191015145659.png?version=1&modificationDate=1571162236503&api=v2&effects=drop-shadow "inLeague User Guide > Invoicing and Payment Templates > snip_20191015145659.png"){height="250"}
+![image.png](uploads/589e814ebdf7b1201352a6cc6d6776d0/image.png){width=899 height=324}
 
 ### Invoice Recipients (Assigning Payments to Families)
 
@@ -38,7 +40,7 @@ Regardless of the method used to add one or more recipients to an invoice, the o
 
 Whether or not an email invitation is sent, any parent in the player's family can access and pay outstanding invoices from the **$** icon in their topmost navbar:
 
-![](https://confluence.inleague.org/download/attachments/44269577/snip_20191015152528.png?version=1&modificationDate=1571163991057&api=v2&effects=drop-shadow "inLeague User Guide > Invoicing and Payment Templates > snip_20191015152528.png")
+![image.png](uploads/3e5f18176c58ba811e5813f79059aeef/image.png){width=313 height=38}
 
 #### Individual Invoice Recipient Invitation
 
@@ -48,11 +50,11 @@ To assign a player to an invoice, select the number of recipients (**# Recipient
 
 The result set of any report of Registered Players or All Players in the report editor may be transferred to an invoice template by selecting **Show Bulk Operations** after a report is displayed, checking the boxes for the player(s) you wish to invite, and then selecting "**Invite to Invoice Payment**" and "**Send**". The invoice template bulk assignment tool will show all available invoice templates, remove any players that have already been assigned to the invoice, and supply form fields to enter instructions or discounts that will be applied to all players being invited. 
 
-![](https://confluence.inleague.org/download/attachments/44269577/snip_20191015151134.png?version=1&modificationDate=1571163166820&api=v2&effects=drop-shadow "inLeague User Guide > Invoicing and Payment Templates > snip_20191015151134.png"){height="250"}
+![image.png](uploads/44a9917ec318d1a0fe9151970ee1fb6a/image.png){width=1081 height=491}
 
 #### Closing and Opening Invoices
 
-Once an invoice has been assigned to a player, it cannot be un-assigned, but it can be **closed**, which will prevent any payments from being made. Invoices are closed automatically if they are paid in full, but they may be manually closed by selecting the recipient's invoice number from the invoice recipient management page. Closed invoices may be re-opened if an outstanding balance remains.
+Once an invoice has been assigned to a player, it cannot be un-assigned, but it can be **closed**, which will prevent any payments from being made. Invoices are closed automatically if they are paid in full, but they may be manually closed by selecting the recipient's invoice number from the invoice recipient management page and then selecting **Void Invoice**. Closed invoices may be re-opened if an outstanding balance remains.
 
 ### Recurring Payment Plans
 
@@ -81,7 +83,7 @@ When a credit card is declined on for a recurring payment, the payment plan goes
 
 ## Invoice Administration and Refunds
 
-inLeague administrators with Registrar, Treasurer, Webmaster, or Competition Manager (Payment Administrator) privileges can view invoice transactions and issue refunds. Transaction history and refunds are managed from the **Recipients** page, accessed by selecting the number of recipients attached to the invoice template. Each recipient will have a **transactions** link in the row with their name and parent's email.  For the majority of invoices that will have only one associated transaction, selecting the ('**1**' transaction) link will navigate directly to the transaction status and refund page. Invoices with multiple transactions, whether from recurring payments or previous refunds, will show a menu of all transactions on the invoice.
+inLeague administrators with Registrar, Treasurer, or System Administrator privileges can view invoice transactions and issue refunds. Transaction history and refunds are managed from the **Recipients** page, accessed by selecting the number of recipients attached to the invoice template. Each recipient will have a **transactions** link in the row with their name and parent's email.  For the majority of invoices that will have only one associated transaction, selecting the ('**1**' transaction) link will navigate directly to the transaction status and refund page. Invoices with multiple transactions, whether from recurring payments or previous refunds, will show a menu of all transactions on the invoice.
 
 ![](https://confluence.inleague.org/download/attachments/44269577/snip_20191015153506.png?version=1&modificationDate=1571164531560&api=v2&effects=drop-shadow "inLeague User Guide > Invoicing and Payment Templates > snip_20191015153506.png"){height="250"}
 
