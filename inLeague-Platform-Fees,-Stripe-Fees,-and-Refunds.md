@@ -1,6 +1,6 @@
 > [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
 
-inLeague Stripe Account Contact: Kira Killeen (kirakilleen@stripe.com) and Stripe Support (https://support.stripe.com/)
+inLeague Stripe Account Contact: Peter Reed (preed@stripe.com) and Stripe Support (https://support.stripe.com/)
 
 This page details how inLeague platform fees are collected, additional terms of service related to fee collection, how the amounts are determined, and which platform fees are refundable.
 
@@ -82,12 +82,12 @@ inLeague has two types of waitlists:
 
 ### AYSO National Player Fee
 
-The National Player Fee is not included in any transactions processed by inLeague. The AYSO National Office invoices regions every month and charges the fee for each player once per membership year. 
+The National Player Fee is not included in any transactions processed by inLeague. The AYSO National Office invoices regions every month and charges the fee for each player once per membership year.
 
 * The NPF is due for all registered players, even if they are dropped without ever having played.
 * The NPF is **not** due for players who are never taken off the waitlist, as those records are not sent to AYSO (and are therefore not insured).
 
-In establishing your fee schedule for player registrations, it is possible to charge less or more based on whether the player is participating in a membership year for the first time (and thus owes the NPF) or if they have prior registrations. Contact inLeague Support for details. 
+In establishing your fee schedule for player registrations, it is possible to charge less or more based on whether the player is participating in a membership year for the first time (and thus owes the NPF) or if they have prior registrations. Contact inLeague Support for details.
 
 ### Example Scenarios
 
