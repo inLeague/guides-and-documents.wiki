@@ -17,6 +17,7 @@
 11. [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module)
 12. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
 13. [Player and Coach ID Cards](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-and-Coach-ID-Cards)
+14. [Invoicing and Invoice Templates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates)
 
 ## Introduction and General Changes
 
@@ -104,7 +105,7 @@ For leagues with tech-savvy users and developers, all functions available in the
 | 223 | Mt Diablo Soccer | https://www.mdsoccer.org/board-and-staff/ |
 | 300 | Western Springs, IL AYSO | http://www.ayso300.org/ayso-board/ |
 | 362 | Glenview, IL AYSO | https://www.glenviewayso.org/Default.aspx?tabid=610860 |
-| 418 | Chicago, IL AYSO | https://www.ayso418.org/Default.aspx?tabid=865077
+| 418 | Chicago, IL AYSO | https://www.ayso418.org/Default.aspx?tabid=865077 |
 | 425 | Winnetka, IL AYSO | https://www.ayso425.org/Default.aspx?tabid=917784 |
 | 473 | Brooklyn, NY AYSO | [https://www.brooklynayso.org/Contact](https://www.brooklynayso.org/contacts) |
 | 611 | West Side Soccer League | https://www.wssl.org/about/contact/ |
