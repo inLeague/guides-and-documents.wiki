@@ -6,7 +6,7 @@
 
 **Authorization Required:** Invoice templates may be created and managed by users with **Registrar, Treasurer**, or **System Administrator** roles by navigating to the **Invoice Templates** option on the **Utilities** menu.
 
-![image.png](uploads/85f92fb3cfde698f9741b59747cb176e/image.png){width=174 height=134}
+![image.png](uploads/85f92fb3cfde698f9741b59747cb176e/image.png){width="174" height="134"}
 
 ## Invoice Templates, Invoice Instances, and Recipient Management
 
@@ -20,7 +20,7 @@ An invoice template defines most of the essential ingredients of a payment, much
 * Season relevant to the invoice
 * Optional payment schedules
 
-![image.png](uploads/483253edd846a94eaee1bd01a605ba19/image.png){width=616 height=774}
+![image.png](uploads/483253edd846a94eaee1bd01a605ba19/image.png){width="616" height="774"}
 
 **Invoice Template Numbers and Editing Invoice Templates**
 
@@ -28,7 +28,7 @@ Every invoice template receives a simple invoice number, beginning with #1, that
 
 Invoice templates may be edited after they have been created by selecting the invoice name in the main invoice template display (Under the "Label" column in the screenshot below.)
 
-![image.png](uploads/589e814ebdf7b1201352a6cc6d6776d0/image.png){width=899 height=324}
+![image.png](uploads/589e814ebdf7b1201352a6cc6d6776d0/image.png){width="899" height="324"}
 
 ### Invoice Recipients (Assigning Payments to Families)
 
@@ -40,7 +40,7 @@ Regardless of the method used to add one or more recipients to an invoice, the o
 
 Whether or not an email invitation is sent, any parent in the player's family can access and pay outstanding invoices from the **$** icon in their topmost navbar:
 
-![image.png](uploads/3e5f18176c58ba811e5813f79059aeef/image.png){width=313 height=38}
+![image.png](uploads/3e5f18176c58ba811e5813f79059aeef/image.png){width="313" height="38"}
 
 #### Individual Invoice Recipient Invitation
 
@@ -50,7 +50,7 @@ To assign a player to an invoice, select the number of recipients (**# Recipient
 
 The result set of any report of Registered Players or All Players in the report editor may be transferred to an invoice template by selecting **Show Bulk Operations** after a report is displayed, checking the boxes for the player(s) you wish to invite, and then selecting "**Invite to Invoice Payment**" and "**Send**". The invoice template bulk assignment tool will show all available invoice templates, remove any players that have already been assigned to the invoice, and supply form fields to enter instructions or discounts that will be applied to all players being invited. 
 
-![image.png](uploads/44a9917ec318d1a0fe9151970ee1fb6a/image.png){width=1081 height=491}
+![image.png](uploads/44a9917ec318d1a0fe9151970ee1fb6a/image.png){width="1081" height="491"}
 
 #### Closing and Opening Invoices
 
@@ -83,11 +83,10 @@ When a credit card is declined on for a recurring payment, the payment plan goes
 
 ## Invoice Administration and Refunds
 
-inLeague administrators with Registrar, Treasurer, or System Administrator privileges can view invoice transactions and issue refunds. Transaction history and refunds are managed from the **Recipients** page, accessed by selecting the number of recipients attached to the invoice template. Each recipient will have a **transactions** link in the row with their name and parent's email.  For the majority of invoices that will have only one associated transaction, selecting the ('**1**' transaction) link will navigate directly to the transaction status and refund page. Invoices with multiple transactions, whether from recurring payments or previous refunds, will show a menu of all transactions on the invoice.
+inLeague administrators with Registrar, Treasurer, or System Administrator privileges can view invoice transactions and issue refunds. Transaction history and refunds are managed from the **Recipients** page, accessed by selecting the number of recipients attached to the invoice template. Each recipient will have an **invoice #** link in the row with their name and parent's email.  The invoice page will show all associated transactions and supply refund options and, when appropriate, the option to cancel an ongoing payment plan.
 
-![](https://confluence.inleague.org/download/attachments/44269577/snip_20191015153506.png?version=1&modificationDate=1571164531560&api=v2&effects=drop-shadow "inLeague User Guide > Invoicing and Payment Templates > snip_20191015153506.png"){height="250"}
+![image.png](uploads/3b8d40da892da775b9910d63dbadff49/image.png){width=982 height=765}
 
-Refunds function very similarly to how they always have: same-day voids, full, or partial refunds may be issued and processed automatically by the payment gateway; alternatively, checks or offline refunds may be recorded, but these are not processed electronically. The user who submitted the payment will receive an email notice of the refund.
+Refunds for payments made via credit card or ACH Debit work the same way as for any other transaction and can be issued in whole or in part; alternatively, paper checks or offline refunds may be recorded, but these are not processed electronically. The user who submitted the payment will receive an email notice of the refund.
 
-* If a payment is refunded, the "assignment" of the invoice to the recipient will remain; if the invoice is left open, the player's family will be prompted to re-submit payment if they return to the payment summary page. If the invoice is closed, the invoice will be removed from their payment summary page.
-* Payments on a recurring payment plan must be individually refunded; it is not currently possible to issue a single refund that includes all submitted payments. 
+If a payment is refunded, the "assignment" of the invoice to the recipient will remain; if the invoice is left open, the player's family will be prompted to re-submit payment if they return to the payment summary page. If the invoice is closed, the invoice will be removed from their payment summary page.
