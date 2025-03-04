@@ -15,7 +15,7 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 2. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
 3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
-5. **Spring 2025**: Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Referee Preferences form.
+5. **Spring 2025**: Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.
 
 ### Version History
 
@@ -28,6 +28,12 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020; updates prior to that point may be found on our [legacy documentation site](https://confluence.inleague.org/display/IUG/System+Updates).
 
 ### Release Notes
+
+### Version 4.9.2 (Spring 2025)
+
+* **(Enhancements: Invoice Templates)** Invoice template system has been migrated to the 20th anniversary app. The inLeague Classic system will remain active only to manage and pay legacy invoice templates; new ones must be created in the 20th anniversary app.
+* **(Enhancements: Invoice Templates)** Better handling of recurring payments on invoice templates when a payment after the first fails. The subscriber will have several opportunities to update their payment method before the subscription is canceled.
+* **(Enhancements: Event Manager)** Emailing contacts on the event roster will now supply a popup where one, some, or all event attendees can be emailed instead of always emailing all attendees.
 
 ### Version 4.9.1 (Winter 2024-25)
 
