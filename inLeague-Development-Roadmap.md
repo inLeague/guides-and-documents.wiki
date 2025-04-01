@@ -16,6 +16,7 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
 5. **Spring 2025**: Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.
+6. **Fall 2025:** Automated team assignment algorithm improvements, team-level / tournament payments, and the Report Builder.
 
 ### Version History
 
@@ -31,6 +32,9 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 4.9.2 (Spring 2025)
 
+* **(New Feature: **[**Practice Scheduling**](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Practice-Scheduling)**)** Leagues may now scheduling recurring practice slots that are made available for coaches to self-select (one recurring slot per team) with the option of granting individual coaches additional permits to request more than one slot per team.
+* **(New Feature: Managed Programs Division Summary)** Division commissioners and program administrators have a summary report of players in their division, color-coded according to family members who have volunteered to coach, are certified to coach, or are assigned to coach.
+* **(New Feature: Division Welcome Emails)** Division Commissioners may compose, edit, and manage an automated welcome email that is sent to families upon the registration of a player in that division or their activation off the waitlist.
 * **(Enhancements: Invoice Templates)** Invoice template system has been migrated to the 20th anniversary app. The inLeague Classic system will remain active only to manage and pay legacy invoice templates; new ones must be created in the 20th anniversary app.
 * **(Enhancements: Invoice Templates)** Better handling of recurring payments on invoice templates when a payment after the first fails. The subscriber will have several opportunities to update their payment method before the subscription is canceled.
 * **(Enhancements: Event Manager)** Emailing contacts on the event roster will now supply a popup where one, some, or all event attendees can be emailed instead of always emailing all attendees.
