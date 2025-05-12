@@ -16,7 +16,8 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
 5. **~~Spring 2025~~**~~:~~ Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.
-6. **Fall 2025:** Automated team assignment algorithm improvements, Event manager upgrades, team-level / tournament payments, and the Report Builder. 
+6. **Fall 2025:** Automated team assignment algorithm improvements, Event manager upgrades, team-level / tournament payments, and the Report Builder.
+7. **Spring 2026:** Enhanced tryouts / account creation flow.
 
 ### Version History
 
