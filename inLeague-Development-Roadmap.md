@@ -15,8 +15,8 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 2. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
 3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
-5. **Spring 2025**: Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.
-6. **Fall 2025:** Automated team assignment algorithm improvements, team-level / tournament payments, and the Report Builder.
+5. **~~Spring 2025~~**~~:~~ Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.
+6. **Fall 2025:** Automated team assignment algorithm improvements, Event manager upgrades, team-level / tournament payments, and the Report Builder. 
 
 ### Version History
 
@@ -29,6 +29,11 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020; updates prior to that point may be found on our [legacy documentation site](https://confluence.inleague.org/display/IUG/System+Updates).
 
 ### Release Notes
+
+### Version 4.9.3 (Fall 2025)
+
+* (**New Feature: AI-supported Team Building)** Implemented [Optaplanner ](optaplanner.org)AI-driven back-end for automated team assignment based on multiple constraints.
+* **(Enhancements: Division Coordinator Waitlist Control)** Added a program-level option that allows division coordinators to access the waitlist manager and process pending waitlist entries (auto-charge, invite to pay, or cancel).
 
 ### Version 4.9.2 (Spring 2025)
 
