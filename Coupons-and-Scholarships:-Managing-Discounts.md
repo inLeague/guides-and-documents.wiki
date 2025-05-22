@@ -1,11 +1,11 @@
 inLeague offers two mechanisms to reduce fees for individual users or players: **Coupons** (recommended) and **Scholarships**. These two systems both apply to the most common types of inLeague, with a couple exceptions. Both systems require registrar-level permissions.
 
-| Type         | Registration | Events | Team Payments | Invoice Templates | Donations
-| ------------ | ------------ | ------ | ------------- | ----------------- | ---------
-| Coupons      |      Yes     |  Yes   |      No*      |    No*            |    No
-| Scholarships |      Yes     |  Yes   |     Yes       |    No             |    No
+| Type | Registration | Events | Team Payments | Invoice Templates | Donations |
+|------|--------------|--------|---------------|-------------------|-----------|
+| Coupons | Yes | Yes | No\* | Yes | No |
+| Scholarships | Yes | Yes | Yes | No | No |
 
-(*) Future support planned
+(\*) Future support planned
 
 ## How Discounts Work
 
@@ -21,14 +21,14 @@ The Coupon Manager is the recommended vehicle for managing discounts: it has the
 
 ![image](uploads/6eb060ef6f957b4ed53007a35b006411/image.png)
 
-Coupons are based on unique **coupon codes** generated through the **Coupon Manager** utility under the **Programs** menu. 
+Coupons are based on unique **coupon codes** generated through the **Coupon Manager** utility under the **Programs** menu.
 
 In order to be valid, a coupon must apply to either:
 
 1. A program + season, e.g. 'Fall 2023 Core Program', or
-2. At least one event that has been created through the event manager. 
+2. At least one event that has been created through the event manager.
 
-When creating a coupon, you will be prompted to select one of the above, or else designate a **wildcard** coupon that can apply to all programs in all seasons, and all events. 
+When creating a coupon, you will be prompted to select one of the above, or else designate a **wildcard** coupon that can apply to all programs in all seasons, and all events.
 
 Coupons applied to registration for a program are not automatically renewed for following seasons: for example, if you create a coupon for the Fall 2023 season of your Core Program, it will not automatically apply to your Fall 2024 season unless you explicitly attach it to Fall 2024 as well.
 
@@ -40,7 +40,7 @@ Coupons may have unlimited uses or a fixed number of uses. Coupons are considere
 
 ### Restricting a Coupon to Individual Users or Players
 
-The default configuration for a new coupon will allow anybody with the coupon code to redeem it for any program or event to which the coupon is applicable. You may further restrict coupons to one or more specific users or players when creating or editing a coupon by searching for the players or users in question. 
+The default configuration for a new coupon will allow anybody with the coupon code to redeem it for any program or event to which the coupon is applicable. You may further restrict coupons to one or more specific users or players when creating or editing a coupon by searching for the players or users in question.
 
 Restricting a coupon to a specific user will additionally limit use of that coupon to any payment involving that user, which includes payments made for players in their family.
 
@@ -51,9 +51,9 @@ For example:
 
 Since users have to know the coupon code in order to use it, it's not entirely necessary to implement the explicit restrictions; but we assume that users will share coupon codes and so these restrictions enable leagues to be certain that the coupons are only being used by the intended recipients.
 
-### (*) Coupon Limitations: Team Payments, Invoice Templates
+### (\*) Coupon Limitations: Team Payments, Invoice Templates
 
-As of Spring 2023, the Team / Tournament payment and invoice template systems belong to the inLeague legacy app. These systems do not support coupons, but when they are moved over to the 20th Anniversary Edition app, support for coupons will be added. 
+As of Spring 2023, the Team / Tournament payment and invoice template systems belong to the inLeague legacy app. These systems do not support coupons, but when they are moved over to the 20th Anniversary Edition app, support for coupons will be added.
 
 Until then, discounts for team payments can be achieved with scholarships, and the invoice template system has its own discount mechanism that is applied when families are first invited (or 'attached') to the invoice template.
 
@@ -67,7 +67,7 @@ A **family** refers to all users (adults) and players in the same family profile
 
 A registration payment is the seasonal payment made to activate a player's registration.
 
-A **team payment**  (aka 'tournament payment') is a payment made after a player is registered that is applied to a team to which the player has been assigned. Any program may support team payments -- they are sometimes referred to as 'tournament payments' only because the system was designed to serve tournament teams with variable and ongoing expenses throughout the season.
+A **team payment** (aka 'tournament payment') is a payment made after a player is registered that is applied to a team to which the player has been assigned. Any program may support team payments -- they are sometimes referred to as 'tournament payments' only because the system was designed to serve tournament teams with variable and ongoing expenses throughout the season.
 
 An event payment is a fee charged to either a user or a player when signing up for an event created using the event manager.
 
