@@ -9,7 +9,7 @@
  3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
  4. [Development Roadmap and System Updates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Development-Roadmap)
  5. [Changes from the inLeague Legacy Platform](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Changes-from-the-inLeague-Legacy-Platform)
- 6. [Legacy Documentation](https://confluence.inleague.org)
+ 6. [Accounts & Access Roles](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Accounts-and-Access-Roles)
  7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
  8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
  9. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
@@ -18,6 +18,12 @@
 12. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
 13. [Player and Coach ID Cards](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-and-Coach-ID-Cards)
 14. [Invoicing and Invoice Templates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates)
+15. [Eligibility Rules (Player Registration, Coaches, or Referees)](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Eligibility-Rules-\(Registration,-Coaches,-and-Referees\))
+16. [Referee Scheduler Program & Division Setup](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Referee-Program-&-Division-Setup)
+17. [Team-Level Accounting (aka 'Tournament Payments')](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
+18. [Volunteer Points](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Points)
+19. [Document Management](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Document-Management)
+20. [Acceptable Use Policy](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Acceptable-Use-Policy)
 
 ## Introduction and General Changes
 
