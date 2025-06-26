@@ -34,7 +34,11 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 ### Version 4.9.3 (Fall 2025)
 
 * (**New Feature: AI-supported Team Building)** Implemented [Optaplanner ](optaplanner.org)AI-driven back-end for automated team assignment based on multiple constraints.
+* (**New Feature: Coach Assignments**) The legacy utility for assigning coaches and team-level staff positions (e.g. Team Administrator) has been migrated to the 20th anniversary app with an improved interface.
 * **(Enhancements: Division Coordinator Waitlist Control)** Added a program-level option that allows division coordinators to access the waitlist manager and process pending waitlist entries (auto-charge, invite to pay, or cancel).
+* (**New Feature: 20th Anniversary Report Builder**) Beta release of a from-scratch re-write of the inLeague Classic report builder. Greatly improved performance; no restriction on the number of records returned; improved support for multi-parameter filters; and backwards compatibility with previously saved reports.
+* (**Enhancements: Score Input & Game Schedules**) Uniform colors have been added to the score input page (when available) and to the mouseover showing the coaches for each team on the public game schedule.
+* (**Enhancements: Customizable School Year Cutoff Date**) For leagues using a school year calendar for division placement rather than the full-year calendar, the month used may now be selected in the control panel (e.g. July vs. August 31)
 
 ### Version 4.9.2 (Spring 2025)
 
