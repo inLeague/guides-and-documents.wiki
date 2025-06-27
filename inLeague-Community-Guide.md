@@ -14,7 +14,7 @@
  8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
  9. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
 10. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
-11. [Game Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview]
+11. [Game Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview)
 12. [Practice Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Practice-Scheduling)
 13. [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module)
 14. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
@@ -118,7 +118,9 @@ For leagues with tech-savvy users and developers, all functions available in the
 | 473 | Brooklyn, NY AYSO | [https://www.brooklynayso.org/Contact](https://www.brooklynayso.org/contacts) |
 | 611 | West Side Soccer League | https://www.wssl.org/about/contact/ |
 | 644 | Weston, Florida AYSO | http://ayso644.org/contact-2/ |
+| 1328 | Greenpoint Williamsburg AYSO | https://www.gwysl.org/contact |
 | 1505 | San Elijo AYSO (CA) | https://www.sanelijoayso.org/Default.aspx?tabid=451597 |
+| 1567 | Los Feliz AYSO (CA) | https://www.aysoregion1567.org/ | 
 
 ## Contributing and League-Specific Guides
 
