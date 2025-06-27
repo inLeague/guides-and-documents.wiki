@@ -14,7 +14,7 @@
  8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
  9. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
 10. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
-11. [https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview](Game Scheduling)
+11. [Game Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview]
 12. [Practice Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Practice-Scheduling)
 13. [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module)
 14. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
