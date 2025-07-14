@@ -8,7 +8,7 @@ A **tournament** is an add-on to a program for a season in which teams outside t
 
 ## Tournament Hosting Requirements
 
-Tournament hosting is available to all AYSO regions, whether or not they use inLeague for any other functions. **AYSO Regions who are not current customers must contact inLeague Support** (support@inleague.io) **to configure an instance of inLeague at least 3 weeks prior to the start of tournament registration.**
+Tournament hosting is available to all AYSO regions, whether or not they use inLeague for any other functions. **AYSO Regions who are not current customers must contact inLeague Support** (support@inleague.org) **to configure an instance of inLeague at least 3 weeks prior to the start of tournament registration.**
 
 To conduct a tournament using inLeague:
 
@@ -66,8 +66,8 @@ inLeague will send an invoice for teams paying via check upon the completion of 
 
 The program for the tournament must be configured under **Program Administration** and **Seasonal Settings** and **Division Settings** before the tournament module will function:
 
-* Under **Program Administration**: Unless your league's local players register explicitly to participate in your tournament, it's likely that **Has Registration** should be **disabled** and that your tournament program will form local teams from players registered from other programs (e.g. Core or a Tournament teams program). Select the source of registered players for your tournament program at the bottom of **Program Administration**. If your tournament will leverage scores and standings, make sure the values entered for scores and standings wins, losses, and related point information are correct. 
-* Under **Seasonal Settings**, enter a value for **Season Start** so that the schedule and standings modules will look at the correct dates. The remainder of the **Seasonal Settings** are only relevant to your tournament if you register local players explicitly for your tournament instead of pulling them from another program. If you need regular, local player registration for your tournament, configure it here. (Players from other leagues will not register this way). 
+* Under **Program Administration**: Unless your league's local players register explicitly to participate in your tournament, it's likely that **Has Registration** should be **disabled** and that your tournament program will form local teams from players registered from other programs (e.g. Core or a Tournament teams program). Select the source of registered players for your tournament program at the bottom of **Program Administration**. If your tournament will leverage scores and standings, make sure the values entered for scores and standings wins, losses, and related point information are correct.
+* Under **Seasonal Settings**, enter a value for **Season Start** so that the schedule and standings modules will look at the correct dates. The remainder of the **Seasonal Settings** are only relevant to your tournament if you register local players explicitly for your tournament instead of pulling them from another program. If you need regular, local player registration for your tournament, configure it here. (Players from other leagues will not register this way).
 * **Division Settings** are the most important: make sure that only divisions relevant to your tournament are marked as active. Division caps are generally not used for tournaments as they do not apply to teams from other regions.
 
 ### Enable the Tournament
