@@ -75,7 +75,7 @@ The structure of payment plans is governed by Stripe:
 
 ### Payment Plans for Player Registration
 
-Invoice templates with payment plans can be used for player registration. Please contact [inLeague Support](mailto:support@inleague.io) to implement an invoice template with a payment plan as your primary registration payment.
+Invoice templates with payment plans can be used for player registration. Please contact [inLeague Support](mailto:support@inleague.org) to implement an invoice template with a payment plan as your primary registration payment.
 
 ### Payment Plan Suspensions
 
@@ -85,7 +85,7 @@ When a credit card is declined on for a recurring payment, the payment plan goes
 
 inLeague administrators with Registrar, Treasurer, or System Administrator privileges can view invoice transactions and issue refunds. Transaction history and refunds are managed from the **Recipients** page, accessed by selecting the number of recipients attached to the invoice template. Each recipient will have an **invoice #** link in the row with their name and parent's email.  The invoice page will show all associated transactions and supply refund options and, when appropriate, the option to cancel an ongoing payment plan.
 
-![image.png](uploads/3b8d40da892da775b9910d63dbadff49/image.png){width=982 height=765}
+![image.png](uploads/3b8d40da892da775b9910d63dbadff49/image.png){width="982" height="765"}
 
 Refunds for payments made via credit card or ACH Debit work the same way as for any other transaction and can be issued in whole or in part; alternatively, paper checks or offline refunds may be recorded, but these are not processed electronically. The user who submitted the payment will receive an email notice of the refund.
 
