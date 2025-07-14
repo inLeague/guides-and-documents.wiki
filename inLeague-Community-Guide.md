@@ -127,4 +127,4 @@ For leagues with tech-savvy users and developers, all functions available in the
 
 ## Contributing and League-Specific Guides
 
-While this guide is maintained by inLeague, all inLeague liaisons and commissioners can submit edits or additions or even publish their own guides. All you need is a (free) login to our wiki & issue tracker -- contact support@inleague.io to get one!
+While this guide is maintained by inLeague, all inLeague liaisons and commissioners can submit edits or additions or even publish their own guides. All you need is a (free) login to our wiki & issue tracker -- contact support@inleague.org to get one!
