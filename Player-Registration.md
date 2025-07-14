@@ -5,13 +5,14 @@
 3. [Who May Register](#who-may-register)
 4. [Registration Fees and Discounts](#registration-fees-and-discounts)
 5. [Division Placement and Division Caps](#division-placement-and-division-caps)
-5. [Registration Form - Core Questions](#registration-form---core-questions)
-6. [Registration Form - Custom Questions](#registration-form---custom-questions)
+6. [Registration Form - Core Questions](#registration-form---core-questions)
+7. [Registration Form - Custom Questions](#registration-form---custom-questions)
 
 ## Introduction to Player Registration
+
 ![Player_Registration_Flow.drawio](uploads/c18c7ba4e68b09926c0c558da2ce7ebd/Player_Registration_Flow.drawio.png)
 
-Once a player record is added to inLeague, they can be registered for one or more programs (also called competitions) every season. 
+Once a player record is added to inLeague, they can be registered for one or more programs (also called competitions) every season.
 
 A player registered for at least one program is considered "registered" for the season and all non-waitlisted record are sent to the AYSO Association Management platform.
 
@@ -26,7 +27,7 @@ By default, players may only be assigned to teams in a program for which they ar
 * Players registered for the Core Program
 * Players who satisfy a custom eligibility rule
 
-If our Tournament Program is a season-long (or longer) program with a player pool distinct from the Core Program, it might have its own program registration and fee structure. If it's just a one-off Thanksgiving Week Tournament and not a whole separate program, it might not have a standalone registration form and simply draw from players registered for the Core Program. 
+If our Tournament Program is a season-long (or longer) program with a player pool distinct from the Core Program, it might have its own program registration and fee structure. If it's just a one-off Thanksgiving Week Tournament and not a whole separate program, it might not have a standalone registration form and simply draw from players registered for the Core Program.
 
 The "correct" solution is the one that collects the information you need with the fewest barriers to registration. [inLeague support](mailto:support@inleague.io) is happy to assist with registration setup!
 
@@ -42,7 +43,7 @@ Eligibility for Program Registration is governed by a combination of registratio
 
 ### Default Configuration: All Players Eligible when Registration is Open
 
-The default configuration for all programs is that every age-eligible player may register once registration opens on the designated date and time. **Every Program has separate Registration Start and End dates**. (Prior to 2022, these dates were global for each season rather than per-program). 
+The default configuration for all programs is that every age-eligible player may register once registration opens on the designated date and time. **Every Program has separate Registration Start and End dates**. (Prior to 2022, these dates were global for each season rather than per-program).
 
 Registration may be restricted by disabling the **Default Eligibility** option in the Competition Administrator.
 
@@ -51,7 +52,7 @@ Registration may be restricted by disabling the **Default Eligibility** option i
 Programs that do not have **default eligibility** have three mechanisms to designate eligible players. Any player satisfying ANY of these three mechanisms will be eligible to register.
 
 1. **Name and DOB**: Each program maintains a list of last names and dates of birth. Any player whose last name and date of birth matches an entry on this list may register. This is the recommended mechanism for any program that has new players, since the player record does not have to exist in inLeague at the time
-2. **Explicit Invitation**: You may search for a player and select a specific record. The only reason to prefer this method over Name & DOB is that you can easily look up a player that already exists in the system whose name you know but whose date of birth you do not. 
+2. **Explicit Invitation**: You may search for a player and select a specific record. The only reason to prefer this method over Name & DOB is that you can easily look up a player that already exists in the system whose name you know but whose date of birth you do not.
 3. **Eligibility Rule**: Any player in the result set of any child-based (not registration-based) report in the Report Center may register. If eligibility is determined by numerous factors and maintaining a list of every individual isn't practical, an eligibility rule is a great way to catch a lot of players all at once. Exceptions can then be made using one of the other two mechanisms. **Eligibility rules auto-update every three hours.**
 
 #### Restricted Registration: Ignore Dates if Eligible
@@ -73,7 +74,7 @@ Registration fees are maintained by inLeague but may be updated with two busines
 * Whether the player has registered siblings
 * The value of a question on the registration form (core or custom)
 
-To review or update your fee schedule, please send a request to **support@inleague.io**. 
+To review or update your fee schedule, please send a request to support@inleague.org.
 
 ### Scholarship
 
@@ -105,21 +106,19 @@ Division gender configurations currently supported by AYSO and inLeague:
 2. (G)irl Divisions (G Division, **Force Co-Ed** is false)
 3. (C)o-ed Divisions (B Division, **Force Co-Ed** is true)
 
-**Example**: If a boy born on December 1, 2017 registers for the Fall 2022 program with a December 31 cutoff, inLeague will determine their **AYSO Age** as **5** (2022 - 2017) and look for the first division whose age cutoff is greater than 5 that admits boys (typically **U6B**). 
+**Example**: If a boy born on December 1, 2017 registers for the Fall 2022 program with a December 31 cutoff, inLeague will determine their **AYSO Age** as **5** (2022 - 2017) and look for the first division whose age cutoff is greater than 5 that admits boys (typically **U6B**).
 
 **Example 2**: If a girl born on December 1, 2015 registers for the Fall 2022 program with a December 1 cutoff, inLeague will determine their **AYSO Age** as **7** (2022 - 2015) and look for the first division whose age cutoff is greater than 7 that admits girls.
 
 * If a **U8G** division exists, inLeague will use that;
 * If no **U8G** division exists, inLeague will first look for a **co-ed U8** division
-* If no co-ed U8 division exists, inLeague will look for a **U9G** division (and so on: U9 co-ed, U10G...) until it finds one. If no division is found, the player will not be permitted to register.  
+* If no co-ed U8 division exists, inLeague will look for a **U9G** division (and so on: U9 co-ed, U10G...) until it finds one. If no division is found, the player will not be permitted to register.
 
 ### Division Caps
 
 Every division in every program may have a cap placed on the number of players that may register for that program, and then an action to be taken when the cap is reached:
 
-**1. Close Division** - no players may register once the limit is reached 
-**2. Waitlist** - registrations will be accepted but their status will be set to waitlisted once the cap is reached
-**3. No Action** - Nothing happens when the cap is reached.
+**1. Close Division** - no players may register once the limit is reached **2. Waitlist** - registrations will be accepted but their status will be set to waitlisted once the cap is reached **3. No Action** - Nothing happens when the cap is reached.
 
 **Division caps are unique to each program in each season**. Fall 2022 Core registration may have different caps than Spring 2023 Core registration, which may have different caps than Spring 2023 Travel registration, and so on.
 
@@ -161,7 +160,7 @@ Custom content may be:
 
 Custom content is typically **gated** (restricted) so that it only appears based on:
 
-* The season of the registration 
+* The season of the registration
 * The competition being registered for
 * A built-in, predefined condition (e.g. 'players under 5')
 * The value of a custom field on the player record
@@ -173,9 +172,3 @@ Multiple-choice options like radio buttons and drop down menus may have restrict
 When registration custom items are disabled from the registration configuration utility, they are preserved in an archive so that any associated data is not deleted. Disabled questions can be viewed from the registration configuration tool.
 
 Questions that have no response data (e.g. a question you just added) may be deleted outright. Once a custom question has even one response, it cannot be deleted.
-
-
-
-
-
-
