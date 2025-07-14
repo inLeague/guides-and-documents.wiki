@@ -13,22 +13,22 @@
  7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
  8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
  9. [Player Registration - Coupons and Scholarships](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Coupons-and-Scholarships:-Managing-Discounts)
- 10. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
-10. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
-11. [Game Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview)
-12. [Practice Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Practice-Scheduling)
-13. [Referee Program & Division Setup](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Referee-Program-&-Division-Setup)
-14. [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module)
-15. [Team-Level / Tournament Accounting](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Team-Level-Accounting-(also-known-as-'Tournament-Payments'))
-16. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
-17. [Player and Coach ID Cards](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-and-Coach-ID-Cards)
-18. [Invoicing and Invoice Templates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates)
-19. [Eligibility Rules (Player Registration, Coaches, or Referees)](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Eligibility-Rules-\(Registration,-Coaches,-and-Referees\))
-20. [Referee Scheduler Program & Division Setup](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Referee-Program-&-Division-Setup)
-21. [Team-Level Accounting (aka 'Tournament Payments')](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
-22. [Volunteer Points](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Points)
-23. [Document Management](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Document-Management)
-24. [Acceptable Use Policy](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Acceptable-Use-Policy)
+10. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
+11. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
+12. [Game Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview)
+13. [Practice Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Practice-Scheduling)
+14. [Referee Program & Division Setup](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Referee-Program-&-Division-Setup)
+15. [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module)
+16. [Team-Level / Tournament Accounting](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
+17. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
+18. [Player and Coach ID Cards](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-and-Coach-ID-Cards)
+19. [Invoicing and Invoice Templates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates)
+20. [Eligibility Rules (Player Registration, Coaches, or Referees)](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Eligibility-Rules-\(Registration,-Coaches,-and-Referees\))
+21. [Referee Scheduler Program & Division Setup](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Referee-Program-&-Division-Setup)
+22. [Team-Level Accounting (aka 'Tournament Payments')](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
+23. [Volunteer Points](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Points)
+24. [Document Management](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Document-Management)
+25. [Acceptable Use Policy](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Acceptable-Use-Policy)
 
 ## Introduction and General Changes
 
@@ -96,7 +96,7 @@ For leagues with tech-savvy users and developers, all functions available in the
 <td>
 
 * This Guide
-* inLeague Support: **support@inleague.io**
+* inLeague Support: support@inleague.org
 </td>
 </tr>
 </table>
@@ -123,7 +123,7 @@ For leagues with tech-savvy users and developers, all functions available in the
 | 644 | Weston, Florida AYSO | http://ayso644.org/contact-2/ |
 | 1328 | Greenpoint Williamsburg AYSO | https://www.gwysl.org/contact |
 | 1505 | San Elijo AYSO (CA) | https://www.sanelijoayso.org/Default.aspx?tabid=451597 |
-| 1567 | Los Feliz AYSO (CA) | https://www.aysoregion1567.org/ | 
+| 1567 | Los Feliz AYSO (CA) | https://www.aysoregion1567.org/ |
 
 ## Contributing and League-Specific Guides
 
