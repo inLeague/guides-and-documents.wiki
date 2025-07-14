@@ -29,7 +29,7 @@ By default, players may only be assigned to teams in a program for which they ar
 
 If our Tournament Program is a season-long (or longer) program with a player pool distinct from the Core Program, it might have its own program registration and fee structure. If it's just a one-off Thanksgiving Week Tournament and not a whole separate program, it might not have a standalone registration form and simply draw from players registered for the Core Program.
 
-The "correct" solution is the one that collects the information you need with the fewest barriers to registration. [inLeague support](mailto:support@inleague.io) is happy to assist with registration setup!
+The "correct" solution is the one that collects the information you need with the fewest barriers to registration. [inLeague support](mailto:support@inleague.org) is happy to assist with registration setup!
 
 ### Describe Your Program
 
