@@ -108,7 +108,7 @@ For leagues with tech-savvy users and developers, all functions available in the
 | 13 | Pasadena AYSO | https://ayso13.org/contact-us/ |
 | 20 | Santa Monica AYSO | https://www.ayso20.org/contact-us-2/ |
 | 69 | Pacific Palisades AYSO | https://www.ayso69.org/ |
-| 70 | West Los Angeles AYSO | https://www.ayso70.org/regional-board/ |
+| 70 | West Los Angeles AYSO | https://www.ayso70.org/contact-us/ |
 | 76 | Beverly Hills AYSO | https://www.ayso76.net/inleague/rosters/admin-roster.cfm |
 | 78 | Hollywood Wilshire AYSO | https://www.ayso78.info/Default.aspx?tabid=943548 |
 | 122 | Santa Barbara AYSO | https://ayso-santabarbara.org/contact/ |
