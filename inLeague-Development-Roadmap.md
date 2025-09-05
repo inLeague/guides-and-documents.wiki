@@ -15,9 +15,9 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 2. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
 3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
-5. **~~Spring 2025~~**~~:~~ Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.
-6. **Fall 2025:** Automated team assignment algorithm improvements, Event manager upgrades, team-level / tournament payments, and the Report Builder.
-7. **Spring 2026:** Enhanced tryouts / account creation flow.
+5. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
+6. **~~Fall 2025:~~**~~ Automated team assignment algorithm improvements, Event manager upgrades,~~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
+7. **Spring 2026:** Team-level / tournament payments and referee utilities migration to the 20th anniversary app.
 
 ### Version History
 
@@ -27,11 +27,22 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 * **v3.xx** (2019 - 2022) - The underlying application engine that drives the inLeague tech stack was changed from Adobe Coldfusion to the open-source Lucee JVM Application engine.
 * **v4.xx** (2022+) - 20th Anniversary Edition: a Lucee-driven API with a VueJS front end.
 
-This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020; updates prior to that point may be found on our [legacy documentation site](https://confluence.inleague.org/display/IUG/System+Updates).
+This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020. The development history of the legacy platform that took place from 2002 - 2020 has been archived.
 
 ### Release Notes
 
-### Version 4.9.3 (Fall 2025)
+### Version 4.9.4 (Fall 2025)
+
+* **(New Feature: Attendance Tracking)** Parents may now RSVP to games or practices and coaches may record absences (regardless of whether the parent RSVP'd); player absences added to the report builder.
+* **(Enhancements: Mobile App)** "Game Day" update to inLeague Mobile supporting an improved UI for mobile messaging and attendance tracking.
+* **(Enhancements: Report Builder)** 20th anniversary report builder now has all reporting functionality from the legacy report builder and new functionality as well. Numerous UI and engine updates.
+* **(Enhancements: SMS Messaging)** For leagues using the Twilio SMS integration, inLeague will now respond to STOP messages in replies to league SMS messages and auto-unsubscribe the number.
+* **(Enhancements: Player & Admin Photos)** Resolved Stack Sports / Association API issue with accepting photos from some leagues.
+* **(New Feature: Coach Risk Status Enforcement)** The default behavior of the Coach Assignment module is to forbid the assignment of any coach who does not have a valid risk status (background check). There is now a control panel option that will allow the assignment (mimicking the behavior of the inLeague Classic assignment tool) but the coach will not be able to access any team functions until the risk status is valid, even with this option enabled.
+* **(Enhancements: Referee Scheduler)** The referee scheduler will now gray out assignments that are too far in the future (as defined by the program administration option) with a tooltip indicating when signup will become available.
+* **(Enhancements: Referee Scheduler)** It is now possible to link directly to a particular program in the referee scheduler, e.g. one link for the core program and a separate link going directly to the EXTRA scheduler. 
+
+### Version 4.9.3 (Summer 2025)
 
 * (**New Feature: AI-supported Team Building)** Implemented [Optaplanner ](optaplanner.org)AI-driven back-end for automated team assignment based on multiple constraints.
 * (**New Feature: Coach Assignments**) The legacy utility for assigning coaches and team-level staff positions (e.g. Team Administrator) has been migrated to the 20th anniversary app with an improved interface.
