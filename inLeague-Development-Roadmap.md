@@ -16,7 +16,7 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
 5. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
-6. **~~Fall 2025:~~**~~ Automated team assignment algorithm improvements, Event manager upgrades,~~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
+6. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
 7. **Spring 2026:** Team-level / tournament payments and referee utilities migration to the 20th anniversary app.
 
 ### Version History
@@ -31,6 +31,17 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 4.9.5 (Fall/Winter 2025)
+
+* **(Enhancements: Volunteer Resync with AYSO)** Added a 'Resync with AYSO' button available to registrars, volunteer administrators, and system administrators in the User Editor that will check the AYSO Association Platform for up-to-date values for Highest Coaching and Referee Licenses, Photo URL, and Risk Status. 
+* **(Enhancements: Attendance Tracking)** Coaches may now mark attendance as reviewed for both games and practices, establishing a paper trail of 'having taken attendance' regardless of whether players were marked absent
+* **(Enhancements: Report Builder)** Added filterables for Volunteers: Volunteered in Season (Yes/No): Returns users who did (or did not) volunteer in any role in the selected season; and Family Volunteered in Season (Yes/No): Returns users who belong to families for which at least one family member did or did not volunteer in any role in the selected season 
+* **(Enhancements: Report Builder)** Added selectables for Volunteers: Number of Seasons with Registrations (total count of seasons having at least one player registration in the volunteer's family) and Total # of Registrations for All Seasons (total count of player registrations for all players in the user's family, across all seasons)
+* **(Enhancements: Referee Confirmation Emails)** Added per-program, customizable text for the individual referee confirmation email sent from the referee scheduler. 
+* **(Enhancements: Game Scheduler Total Team Games)** Added a display in parenthesis of the number of games each team has already been scheduled for in the currently selected date range. 
+* **(Enhancements: Game Schedule)** Show team colors (if present)
+* **(Enhancements: Tournament Module)** Highest CR and Highest AR for ref submissions are now required and have no default selection. Added 'actions' button to tournament overview.
+
 ### Version 4.9.4 (Fall 2025)
 
 * **(New Feature: Attendance Tracking)** Parents may now RSVP to games or practices and coaches may record absences (regardless of whether the parent RSVP'd); player absences added to the report builder.
@@ -40,7 +51,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 * **(Enhancements: Player & Admin Photos)** Resolved Stack Sports / Association API issue with accepting photos from some leagues.
 * **(New Feature: Coach Risk Status Enforcement)** The default behavior of the Coach Assignment module is to forbid the assignment of any coach who does not have a valid risk status (background check). There is now a control panel option that will allow the assignment (mimicking the behavior of the inLeague Classic assignment tool) but the coach will not be able to access any team functions until the risk status is valid, even with this option enabled.
 * **(Enhancements: Referee Scheduler)** The referee scheduler will now gray out assignments that are too far in the future (as defined by the program administration option) with a tooltip indicating when signup will become available.
-* **(Enhancements: Referee Scheduler)** It is now possible to link directly to a particular program in the referee scheduler, e.g. one link for the core program and a separate link going directly to the EXTRA scheduler. 
+* **(Enhancements: Referee Scheduler)** It is now possible to link directly to a particular program in the referee scheduler, e.g. one link for the core program and a separate link going directly to the EXTRA scheduler.
 
 ### Version 4.9.3 (Summer 2025)
 
