@@ -75,7 +75,7 @@ Create tryout dates by selecting **New Event** from the navigation menu and indi
 
 ![image.png](uploads/58a96936ad48f16b03477c300b6c005a/image.png){width="856" height="708"}
 
-#### Signing Up for Tryouts: The Landing Page
+# Signing Up for Tryouts: The Landing Page
 
 When directing families to register for tryouts, use the below link rather than the standard inLeague login page. This portal will direct new users to tryouts (rather than player registration):
 
