@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 The inLeague Tryouts Registration, Ratings, and Invitation system is intended for competitive programs with one or more of these characteristics:
 
 * Players must register for and attend tryouts to determine eligibility to register for the program
@@ -5,7 +7,7 @@ The inLeague Tryouts Registration, Ratings, and Invitation system is intended fo
 * Players may be invited to register for a specific team, such that they will be assigned to that team immediately upon registration
 * A significant number of parents (new users) in the program may not otherwise participate in any other program hosted by the league, such that they are creating accounts specifically to register for tryouts and the regular, "register now" new user flow is not appropriate
 
-We can set up one or more Tryouts events once we've configured the program
+We can set up one or more Tryouts events once we've configured the program.
 
 ## Setting up an Invitation-Only Program
 
@@ -44,7 +46,7 @@ Individual tryout dates and times are shown to families based on the division(s)
 
 Tryouts use the Event Manager for scheduling and enrollment; inLeague recognizes any event whose **category** is Tryouts as flagged for use with this system. The default behavior of the event manager is that it collects signups but nothing else: families are prompted to create accounts and add their players to their family profile if they have not already done so, so inLeague already has names, dates of birth, and contact information; but if you need to ask additional questions for tryouts (or any other event), define the questions first under the **Event Questions** menu option.
 
-![image.png](uploads/c13cd70a63fd3dc096896941eafd49c8/image.png){width=903 height=393}
+![image.png](uploads/c13cd70a63fd3dc096896941eafd49c8/image.png){width="903" height="393"}
 
 #### 2. Define Tryout Locations (Event Venues)
 
@@ -71,7 +73,7 @@ Create tryout dates by selecting **New Event** from the navigation menu and indi
 * **Text to include in confirmation emails** can contain custom text that will be emailed to each family when they sign a player up for this tryouts event
 * **Select any custom questions to display** is where you will link this tryouts event with any custom questions you defined in step 1.
 
-![image.png](uploads/58a96936ad48f16b03477c300b6c005a/image.png){width=856 height=708}
+![image.png](uploads/58a96936ad48f16b03477c300b6c005a/image.png){width="856" height="708"}
 
 #### Signing Up for Tryouts: The Landing Page
 
@@ -81,4 +83,4 @@ URL: (your inLeague instance)**/app/tryouts/selectTryout** (e.g. https://ayso418
 
 Note that while this portal appears identical to the regular inLeague welcome / landing page, users who already have accounts will be taken directly to the tryouts index. Users who need new accounts will be guided through creating a parent account, adding their children, and then signing up for tryouts. This page is also accessible from the **Tryouts** link in the main navigation:
 
-![image.png](uploads/6f8638a6134ae4cfbd3336ef03cbf1d2/image.png){width=391 height=287}
+![image.png](uploads/6f8638a6134ae4cfbd3336ef03cbf1d2/image.png){width="391" height="287"}
