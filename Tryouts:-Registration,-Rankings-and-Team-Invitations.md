@@ -84,3 +84,58 @@ URL: (your inLeague instance)**/app/tryouts/selectTryout** (e.g. https://ayso418
 Note that while this portal appears identical to the regular inLeague welcome / landing page, users who already have accounts will be taken directly to the tryouts index. Users who need new accounts will be guided through creating a parent account, adding their children, and then signing up for tryouts. This page is also accessible from the **Tryouts** link in the main navigation:
 
 ![image.png](uploads/6f8638a6134ae4cfbd3336ef03cbf1d2/image.png){width="391" height="287"}
+
+# Before Tryouts: Create Teams and Assign Coaches
+
+If your league uses tryout ratings, inLeague has to know who the program coaches are so that they can supply the ratings. 
+
+1. Make sure each division that has tryouts has at least one active team (under **Add / Edit Teams**)
+2. Every coach who will be submitting tryout ratings must either be a head or co-coach\* of one of those teams or else a program manager with the player administrator role. Assign coaches through the **Coach Assignments** utility.
+
+\* Before a user can be assigned as a head- or co-coach, they must have completed volunteer registration and received a background check. **A user cannot be assigned as a coach if their background check is incomplete** (even if your league relaxes the requirement for a background check to **assign** the coach, they will not be able to supply ratings until it is complete)  inLeague recommends having all coaches complete the volunteer registration process at least a week before tryouts begin so that nobody is waiting on their registration to be processed before they can input ratings.
+
+# Assigning Pinny Numbers
+
+Tryout ratings are anonymous and submitted according to the player's pinny number. Before coaches can rate players during tryouts, an administrator with one of the following permissions must assign pinny numbers:
+
+* Registrar
+* System Administrator
+* Event Administrator
+* Player Administrator
+* Program Manager (player administrator role)
+* The event contact (by email address) for a specific tryout
+
+Pinny numbers can be assigned from the **Tryouts** menu item (Admin view) or the event roster of an individual tryouts event.
+
+Pinny number values can be any alphanumeric value (letters and numbers).
+
+![image.png](uploads/fe18dfabd40222cfdfe45636163a7782/image.png){width=900 height=502}
+
+# Tryout Ratings
+
+Once pinny numbers are assigned, any head or co-coach assigned to a team in the program can submit tryout ratings for each player in their division. **Every coach's ratings are independent of all other coach's ratings** so every player can receive multiple ratings.
+
+**Tryout ratings are numerical, whole numbers** and may range from 1-100 but leagues may use whatever scale is desirable, except for fractional values. 
+
+Coaches in programs that have tryout ratings enabled can submit them from the **Tryout Ratings** menu item, where they will see an anonymized list of players and pinny numbers. Each player can have a rating and a comment submitted (along with a text-to-speech button for use on the field).
+
+# Inviting Players to Teams
+
+There are several mechanisms to indicate that a player has been invited to the program and is eligible to register and pay. **Inviting a player to a specific team** **is optional** but if a team is indicated, the assignment will be completed as soon as the registration is submitted. 
+
+These mechanisms allow for inviting a player to a specific team, along with an email address to receive the invitation:
+
+* **Single players: Program Administration --\> Eligibility (Players):** Add individual players under '**search for players to make eligible**' 
+
+  ![image.png](uploads/afa8a9470151ac9bc437fa972a982821/image.png){width=807 height=291}
+* **Bulk invitation: Program Administration --\> Eligibility (Players):** Upload a spreadsheet with multiple players. Download the blank template and ensure that the player name and DOB match the inLeague record. If inviting players to specific teams, enter the **team designation** (the short field from **Add / Edit Teams**) in the **team** column and make sure the **division** column is populated with the division name used by inLeague (either the cosmetic name or the internal name from the division manager)
+
+#### Inviting Players Not in the System
+
+Any player signed up for tryouts will exist in the database and can be added through one of the above mechanisms. Players who did not attend tryouts but still need to be invited can be added with their last name and DOB only under the **Add Players by Last Name & DOB** widget on the player eligibility page.
+
+Note that players invited in this manner cannot be associated to a specific team and any team assignment must be made manually after the player is registered.
+
+# Tracking Invitation Status
+
+A summary of who among the eligible players has registered is available under **Program Administration --\> Invitation Status**.
