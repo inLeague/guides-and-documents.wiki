@@ -33,12 +33,16 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 4.9.5 (Fall/Winter 2025)
 
-* **(Enhancements: Volunteer Resync with AYSO)** Added a 'Resync with AYSO' button available to registrars, volunteer administrators, and system administrators in the User Editor that will check the AYSO Association Platform for up-to-date values for Highest Coaching and Referee Licenses, Photo URL, and Risk Status. 
+* **(New Feature: Tryout Ratings)** When tryout ratings are enabled for a program, program and event administrators for tryouts can assign pinny numbers to the players and all head and co-coaches assigned to teams in that program can submit tryout ratings.
+* **(New Feature: Tryout User Flow)** There is now a dedicated portal to which new users may be referred when those users are expected to sign up for tryouts rather than regular player registration.
+* **(Enhancements: Referee  Scheduling)** Referee's highest referee grade and total number of past assignments is now visible in the admin view of the referee scheduler, unless disabled in program administration.
+* **(Enhancements: New Player ID Cards)** Updated player ID card to new (2025) format submitted by Region 13 and authorized by AYSO National.
+* **(Enhancements: Volunteer Resync with AYSO)** Added a 'Resync with AYSO' button available to registrars, volunteer administrators, and system administrators in the User Editor that will check the AYSO Association Platform for up-to-date values for Highest Coaching and Referee Licenses, Photo URL, and Risk Status.
 * **(Enhancements: Attendance Tracking)** Coaches may now mark attendance as reviewed for both games and practices, establishing a paper trail of 'having taken attendance' regardless of whether players were marked absent
-* **(Enhancements: Report Builder)** Added filterables for Volunteers: Volunteered in Season (Yes/No): Returns users who did (or did not) volunteer in any role in the selected season; and Family Volunteered in Season (Yes/No): Returns users who belong to families for which at least one family member did or did not volunteer in any role in the selected season 
+* **(Enhancements: Report Builder)** Added filterables for Volunteers: Volunteered in Season (Yes/No): Returns users who did (or did not) volunteer in any role in the selected season; and Family Volunteered in Season (Yes/No): Returns users who belong to families for which at least one family member did or did not volunteer in any role in the selected season
 * **(Enhancements: Report Builder)** Added selectables for Volunteers: Number of Seasons with Registrations (total count of seasons having at least one player registration in the volunteer's family) and Total # of Registrations for All Seasons (total count of player registrations for all players in the user's family, across all seasons)
-* **(Enhancements: Referee Confirmation Emails)** Added per-program, customizable text for the individual referee confirmation email sent from the referee scheduler. 
-* **(Enhancements: Game Scheduler Total Team Games)** Added a display in parenthesis of the number of games each team has already been scheduled for in the currently selected date range. 
+* **(Enhancements: Referee Confirmation Emails)** Added per-program, customizable text for the individual referee confirmation email sent from the referee scheduler.
+* **(Enhancements: Game Scheduler Total Team Games)** Added a display in parenthesis of the number of games each team has already been scheduled for in the currently selected date range.
 * **(Enhancements: Game Schedule)** Show team colors (if present)
 * **(Enhancements: Tournament Module)** Highest CR and Highest AR for ref submissions are now required and have no default selection. Added 'actions' button to tournament overview.
 
