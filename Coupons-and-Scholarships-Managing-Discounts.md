@@ -1,3 +1,6 @@
+---
+title: 'Coupons and Scholarships: Managing Discounts'
+---
 inLeague offers two mechanisms to reduce fees for individual users or players: **Coupons** (recommended) and **Scholarships**. These two systems both apply to the most common types of inLeague, with a couple exceptions. Both systems require registrar-level permissions.
 
 | Type | Registration | Events | Team Payments | Invoice Templates | Donations |
