@@ -12,7 +12,7 @@
  6. [Accounts & Access Roles](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Accounts-and-Access-Roles)
  7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
  8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
- 9. [Player Registration - Coupons and Scholarships](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Coupons-and-Scholarships:-Managing-Discounts)
+ 9. [Player Registration - Coupons and Scholarships](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Coupons-and-Scholarships-Managing-Discounts)
 10. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
 11. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
 12. [Game Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview)
