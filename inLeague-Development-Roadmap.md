@@ -1,4 +1,4 @@
-> [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
+> [Community Guide Index](inLeague-Community-Guide)
 
 This page contains the official inLeague release notes and outlines major changes between the legacy inLeague platform and the 20th Anniversary Edition launched in the Spring of 2022 for Fall 2022 registration.
 
@@ -68,7 +68,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 4.9.2 (Spring 2025)
 
-* **(New Feature: **[**Practice Scheduling**](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Practice-Scheduling)**)** Leagues may now scheduling recurring practice slots that are made available for coaches to self-select (one recurring slot per team) with the option of granting individual coaches additional permits to request more than one slot per team.
+* **(New Feature: **[**Practice Scheduling**](Practice-Scheduling)**)** Leagues may now scheduling recurring practice slots that are made available for coaches to self-select (one recurring slot per team) with the option of granting individual coaches additional permits to request more than one slot per team.
 * **(New Feature: Managed Programs Division Summary)** Division commissioners and program administrators have a summary report of players in their division, color-coded according to family members who have volunteered to coach, are certified to coach, or are assigned to coach.
 * **(New Feature: Division Welcome Emails)** Division Commissioners may compose, edit, and manage an automated welcome email that is sent to families upon the registration of a player in that division or their activation off the waitlist.
 * **(Enhancements: Invoice Templates)** Invoice template system has been migrated to the 20th anniversary app. The inLeague Classic system will remain active only to manage and pay legacy invoice templates; new ones must be created in the 20th anniversary app.
@@ -109,7 +109,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 4.7.0 (Spring 2024)
 
-* **(Enhancements: Registration Payments)** Player registration now supports [payment plans](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates). Contact inLeague Support to implement a payment plan for one or more programs.
+* **(Enhancements: Registration Payments)** Player registration now supports [payment plans](Invoicing-and-Payment-Templates). Contact inLeague Support to implement a payment plan for one or more programs.
 * **(Enhancements: Simultaneous Program Registration)** Player Registration Side-by-Side controls now include a new option to 'register for B simultaneously when registering for A.' Each program will be assigned to the same registration invoice and the payments will be processed in one transaction, which reduces both Stripe and inLeague platform fees.
 * **(Enhancements: Player Editor)** Added Parent contact info to the root of the player info section (removing the need to expand Parent 1 and Parent 2 to get names or phone numbers). Added a display of player photos when one is on file.
 * **(Enhancements: Player Birth Certificates)** Added the ability to upload a player photo directly in the player editor, and (for birth certificate admin or registrars) the ability to validate it.
@@ -128,7 +128,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 4.5.0 (September 2023; inLeague Mobile 3.1)
 
-* **(New Feature: Tournament Hosting)** Added a [tournament hosting module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module) to allow teams, players, coaches, and referees from other regions to participate in local tournaments.
+* **(New Feature: Tournament Hosting)** Added a [tournament hosting module](Tournament-Hosting-Module) to allow teams, players, coaches, and referees from other regions to participate in local tournaments.
 * **(Bugfixes: Game Schedules & Assignment Email Blasts)** Numerous functions throughout inLeague Classic will now correctly use the appropriate season start date for each program, rather than the deprecated, global season start date from the legacy season manager.
 * **(Enhancement: Team Assignment Email Blast)** Added an option to CC head and co-coaches on the team assignment email blast function.
 * **(New Feature: Administrator Program Dashboard)** Added a dashboard summary display of program registration, including registration totals and the fees that would be collected if a player were registered today, tomorrow, or next week.

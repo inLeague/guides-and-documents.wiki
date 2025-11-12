@@ -78,7 +78,7 @@ To review or update your fee schedule, please send a request to support@inleague
 
 ### Scholarship
 
-The [legacy Scholarship System](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide) is supported by the 20th Anniversary Edition registration platform. Scholarships may be assigned to individual players or to families. The mechanism for doing so will migrate to the new player and user editors, but until it does, the legacy functions will continue to work.
+The [legacy Scholarship System](inLeague-Community-Guide) is supported by the 20th Anniversary Edition registration platform. Scholarships may be assigned to individual players or to families. The mechanism for doing so will migrate to the new player and user editors, but until it does, the legacy functions will continue to work.
 
 ### Coupons
 

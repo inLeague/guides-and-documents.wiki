@@ -1,6 +1,6 @@
 # Coding Style Guides & Development Tools
 
-This document governs how your code should **look** rather than how it should **function** (function is the province of the [CFML Development Guide](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/CFML-Development-Guide). 
+This document governs how your code should **look** rather than how it should **function** (function is the province of the [CFML Development Guide](CFML-Development-Guide). 
 
 The starting point for CFML style is the [Ortus Solutions Coding Standards](https://github.com/Ortus-Solutions/coding-standards), but not every "rule" is as important as every other rule, and not all of them are enforced. We'll try to break down the most important areas where we we either agree and feel that it's very important, or else where we do things differently. 
 

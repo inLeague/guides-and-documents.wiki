@@ -32,7 +32,7 @@ The default waitlist style for every program is that waitlisted players submit p
 
 **Pros**: Fully paid players have the benefit of 'skin in the game' as this discourages 'maybe' registrations.
 
-**Cons**: Credit card processing fees are collected for these payments even if the registration is later refunded (inLeague fees are returned, per our [Platform Fees Policy](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds). inLeague recommends use of the **default holdback** and a refund policy to cover the expense of registering these players.
+**Cons**: Credit card processing fees are collected for these payments even if the registration is later refunded (inLeague fees are returned, per our [Platform Fees Policy](inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds). inLeague recommends use of the **default holdback** and a refund policy to cover the expense of registering these players.
 
 **Classic Mode** waitlisted players are marked as **registered** and **waitlisted**.
 

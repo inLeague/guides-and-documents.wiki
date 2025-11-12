@@ -1,4 +1,4 @@
-> [inLeague Community Guide](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
+> [inLeague Community Guide](inLeague-Community-Guide)
 
 # Table of Contents
 
@@ -7,7 +7,7 @@
 3. [Background Checks](#background-checks)
 4. [inLeague System Access and Eligibility Rules](#inleague-system-access-and-eligibliity-rules)
 5. [Youth Volunteers](#youth-volunteers)
-6. [Merging Duplicate Volunteers](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration#merging-duplicate-volunteers)
+6. [Merging Duplicate Volunteers](Volunteer-Registration-and-Administration#merging-duplicate-volunteers)
 
 ## Introduction to Volunteer Membership
 

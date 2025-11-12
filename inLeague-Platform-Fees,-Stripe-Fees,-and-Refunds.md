@@ -1,4 +1,4 @@
-> [Community Guide Index](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Community-Guide)
+> [Community Guide Index](inLeague-Community-Guide)
 
 inLeague Stripe Account Contact: Peter Reed (preed@stripe.com) and Stripe Support (https://support.stripe.com/)
 
@@ -12,7 +12,7 @@ Every league has several mechanisms available to collect fees, either via credit
 2. [Team-level payments](https://confluence.inleague.org/pages/viewpage.action?pageId=3014674) (payments made and credited to a team to which the player is assigned)
 3. Event signups
 4. [Invoice templates](https://confluence.inleague.org/display/IUG/Invoicing+and+Payment+Templates)
-5. [Hosted Tournament Fees and Referee Deposits](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module)
+5. [Hosted Tournament Fees and Referee Deposits](Tournament-Hosting-Module)
 6. Donations and Sponsorships
 
 inLeague collects **Platform Fees** on most transactions processed through inLeague. These platform fees are distinct from Stripe Fees that go to the merchant services processor; while inLeague negotiates a group discount for Stripe fees, we do not have anything to do with them and do not receive any portion of them.

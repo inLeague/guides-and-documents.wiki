@@ -7,35 +7,35 @@
  1. [Introduction and General Changes](#introduction-and-general-changes)
  2. [Who This Guide Is For](#who-this-guide-is-for)
  3. [Contributing and League-Specific Guides](#contributing-and-league-specific-guides)
- 4. [Development Roadmap and System Updates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Development-Roadmap)
- 5. [Changes from the inLeague Legacy Platform](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Changes-from-the-inLeague-Legacy-Platform)
- 6. [Accounts & Access Roles](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Accounts-and-Access-Roles)
- 7. [Player Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-Registration)
+ 4. [Development Roadmap and System Updates](inLeague-Development-Roadmap)
+ 5. [Changes from the inLeague Legacy Platform](Changes-from-the-inLeague-Legacy-Platform)
+ 6. [Accounts & Access Roles](Accounts-and-Access-Roles)
+ 7. [Player Registration and Administration](Player-Registration)
  8. [Player Registration - Waitlist Management](Player-Registration-Waitlist-Management)
- 9. [Player Registration - Coupons and Scholarships](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Coupons-and-Scholarships-Managing-Discounts)
-10. [Volunteer Registration and Administration](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Registration-and-Administration)
-11. [inLeague Platform Fees, Stripe Fees, and Refunds](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
-12. [Tryouts, Tryout Rankings, and Invitation-Only Programs](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tryouts-Registration,-Rankings-and-Team-Invitations)
-13. [Game Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Game-Scheduling-Overview)
-14. [Practice Scheduling](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Practice-Scheduling)
-15. [Referee Program & Division Setup](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Referee-Program-&-Division-Setup)
-16. [Tournament Hosting Module](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Tournament-Hosting-Module)
-17. [Team-Level / Tournament Accounting](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
-18. [Two Factor Authentication](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Two-Factor-Authentication)
-19. [Player and Coach ID Cards](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Player-and-Coach-ID-Cards)
-20. [Invoicing and Invoice Templates](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Invoicing-and-Payment-Templates)
-21. [Eligibility Rules (Player Registration, Coaches, or Referees)](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Eligibility-Rules-\(Registration,-Coaches,-and-Referees\))
-22. [Referee Scheduler Program & Division Setup](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Referee-Program-&-Division-Setup)
-23. [Team-Level Accounting (aka 'Tournament Payments')](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
-24. [Volunteer Points](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Volunteer-Points)
-25. [Document Management](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Document-Management)
-26. [Acceptable Use Policy](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/Acceptable-Use-Policy)
+ 9. [Player Registration - Coupons and Scholarships](Coupons-and-Scholarships-Managing-Discounts)
+10. [Volunteer Registration and Administration](Volunteer-Registration-and-Administration)
+11. [inLeague Platform Fees, Stripe Fees, and Refunds](inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds)
+12. [Tryouts, Tryout Rankings, and Invitation-Only Programs](Tryouts-Registration,-Rankings-and-Team-Invitations)
+13. [Game Scheduling](Game-Scheduling-Overview)
+14. [Practice Scheduling](Practice-Scheduling)
+15. [Referee Program & Division Setup](Referee-Program-&-Division-Setup)
+16. [Tournament Hosting Module](Tournament-Hosting-Module)
+17. [Team-Level / Tournament Accounting](Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
+18. [Two Factor Authentication](Two-Factor-Authentication)
+19. [Player and Coach ID Cards](Player-and-Coach-ID-Cards)
+20. [Invoicing and Invoice Templates](Invoicing-and-Payment-Templates)
+21. [Eligibility Rules (Player Registration, Coaches, or Referees)](Eligibility-Rules-\(Registration,-Coaches,-and-Referees\))
+22. [Referee Scheduler Program & Division Setup](Referee-Program-&-Division-Setup)
+23. [Team-Level Accounting (aka 'Tournament Payments')](Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
+24. [Volunteer Points](Volunteer-Points)
+25. [Document Management](Document-Management)
+26. [Acceptable Use Policy](Acceptable-Use-Policy)
 
 ## Introduction and General Changes
 
 The "20th Anniversary Edition app" refers to a new "section" of your inLeague instance (available at the base URL followed by `/app`). Users can toggle back and forth between "inLeague Classic" and the 20th Anniversary Edition; logging into one will grant access to both.
 
-The first release of the 20th Anniversary Edition app focuses on the functions used by the largest number of users: player registration, volunteer registration, account creation and dashboards, and the family profile, as well as referee scheduling. Over time, we will be migrating functions used by the next two largest groups of users (coaches and referees) as well as division coordinators. Check out our [Roadmap](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Beta:-Roadmap-and-Changes) for more information.
+The first release of the 20th Anniversary Edition app focuses on the functions used by the largest number of users: player registration, volunteer registration, account creation and dashboards, and the family profile, as well as referee scheduling. Over time, we will be migrating functions used by the next two largest groups of users (coaches and referees) as well as division coordinators. Check out our [Roadmap](inLeague-Beta:-Roadmap-and-Changes) for more information.
 
 One of the biggest changes is that inLeague's interface is now unified inLeague Mobile such that all features may be accessed from the web or from the mobile app on iOS or Android. There may be individual cases where functionality differs between the web and mobile versions, but these are likely to be based on Apple policies or UI considerations.
 

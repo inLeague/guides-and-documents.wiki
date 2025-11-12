@@ -45,7 +45,7 @@ If your league prefers to collect the entire amount up front and then refund it 
 
 #### Stripe / Merchant Fees
 
-All credit card transactions made through inLeague for any purpose are subject to prevailing merchant account fees levied by Stripe. The league hosting the tournament is the merchant and these fees are deducted automatically by Stripe when credit card transactions are processed. They are non-refundable. For more information, see the [community guide entry on Stripe fees](https://gitlab.inleague.io/content/guides-and-documents/-/wikis/inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds).
+All credit card transactions made through inLeague for any purpose are subject to prevailing merchant account fees levied by Stripe. The league hosting the tournament is the merchant and these fees are deducted automatically by Stripe when credit card transactions are processed. They are non-refundable. For more information, see the [community guide entry on Stripe fees](inLeague-Platform-Fees,-Stripe-Fees,-and-Refunds).
 
 #### inLeague Fees
 
