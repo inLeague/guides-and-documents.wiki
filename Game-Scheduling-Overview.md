@@ -2,7 +2,39 @@
 
 This document outlines the tools and terminology used to schedule games with inLeague.
 
-[[_TOC_]]
+<!-- toc -->
+
+- [Terms and Definitions](#terms-and-definitions)
+- [Four Options For Scheduling: Scheduler Tool, Bulk Upload, Bracket Scheduling, or API](#four-options-for-scheduling-scheduler-tool-bulk-upload-bracket-scheduling-or-api)
+- [Creating Game Slots](#creating-game-slots)
+  * [Select the starting date, program, and division](#select-the-starting-date-program-and-division)
+  * [Creating Game Slots](#creating-game-slots-1)
+  * [Edit Existing Slots -- Quick Edit Pane](#edit-existing-slots----quick-edit-pane)
+  * [Edit Existing Slots -- Drag and Drop](#edit-existing-slots----drag-and-drop)
+  * [Deleting Slots](#deleting-slots)
+  * [Bulk Deleting or Updating Slots](#bulk-deleting-or-updating-slots)
+  * [Voiding Team Match-ups](#voiding-team-match-ups)
+- [Game Rounds](#game-rounds)
+  * [FAQ:](#faq)
+    + [I just created 108 slots but I realized the start time for all of them is 5 minutes off! How can I delete them quickly?](#i-just-created-108-slots-but-i-realized-the-start-time-for-all-of-them-is-5-minutes-off-how-can-i-delete-them-quickly)
+- [Generating Team Match-Ups -- The Matchmaker](#generating-team-match-ups----the-matchmaker)
+  * [Accessing the Matchmaker](#accessing-the-matchmaker)
+  * [How the Matchmaker Works - Round-Robin 101](#how-the-matchmaker-works---round-robin-101)
+  * [FAQ:](#faq-1)
+    + [**Q: I don't want each team to play at a different time each week! Is there an option to turn that part off?**](#q-i-dont-want-each-team-to-play-at-a-different-time-each-week-is-there-an-option-to-turn-that-part-off)
+    + [**Q: Our teams each play once every Saturday. Isn't our round length one day?**](#q-our-teams-each-play-once-every-saturday-isnt-our-round-length-one-day)
+- [Publishing Games](#publishing-games)
+  * [Accessing the Publish Game Function](#accessing-the-publish-game-function)
+  * [How and Why to Publish Games](#how-and-why-to-publish-games)
+- [Tournament Bracket Scheduling](#tournament-bracket-scheduling)
+    + [Video Tutorial Series: [Bracket Scheduling](https://youtu.be/3-80pQAikRg)](#video-tutorial-series-bracket-schedulinghttpsyoutube3-80pqaikrg)
+  * [Bracket Rounds & Pool Sizes (Powers of Two)](#bracket-rounds--pool-sizes-powers-of-two)
+  * [Assigning Teams to Pools](#assigning-teams-to-pools)
+  * [Seed Numbers](#seed-numbers)
+  * [Creating a Bracket](#creating-a-bracket)
+  * [Creating Games vs. Allocating Existing Games](#creating-games-vs-allocating-existing-games)
+
+<!-- tocstop -->
 
 ## Terms and Definitions
 

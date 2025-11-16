@@ -1,4 +1,25 @@
-[[_TOC_]]
+
+
+<!-- toc -->
+
+  * [Setting up an Invitation-Only Program](#setting-up-an-invitation-only-program)
+      - [Permissions Required](#permissions-required)
+      - [Initial Configuration: Program Administration](#initial-configuration-program-administration)
+      - [Seasonal Settings](#seasonal-settings)
+      - [Division Settings](#division-settings)
+    + [Creating Tryout Dates](#creating-tryout-dates)
+      - [1. Configure Signup Form Questions](#1-configure-signup-form-questions)
+      - [2. Define Tryout Locations (Event Venues)](#2-define-tryout-locations-event-venues)
+      - [3. Define Tryout Dates](#3-define-tryout-dates)
+- [Signing Up for Tryouts: The Landing Page](#signing-up-for-tryouts-the-landing-page)
+- [Before Tryouts: Create Teams and Assign Coaches](#before-tryouts-create-teams-and-assign-coaches)
+- [Assigning Pinny Numbers](#assigning-pinny-numbers)
+- [Tryout Ratings](#tryout-ratings)
+- [Inviting Players to Teams](#inviting-players-to-teams)
+      - [Inviting Players Not in the System](#inviting-players-not-in-the-system)
+- [Tracking Invitation Status](#tracking-invitation-status)
+
+<!-- tocstop -->
 
 The inLeague Tryouts Registration, Ratings, and Invitation system is intended for competitive programs with one or more of these characteristics:
 

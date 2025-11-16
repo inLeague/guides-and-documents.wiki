@@ -4,7 +4,38 @@ inLeague manages **Programs** (sometimes called **Competitions**) that occur in 
 
 A **tournament** is an add-on to a program for a season in which teams outside the league hosting the inLeague instance may sign up to participate, submit coaches, players, and referees, and pay tournament fees or referee deposits.
 
-[[_TOC_]]
+<!-- toc -->
+
+- [Tournament Hosting Requirements](#tournament-hosting-requirements)
+- [Tournament Workflow](#tournament-workflow)
+- [Tournament Fees and Referee Deposits](#tournament-fees-and-referee-deposits)
+    + [Referee Deposits](#referee-deposits)
+    + [Stripe / Merchant Fees](#stripe--merchant-fees)
+    + [inLeague Fees](#inleague-fees)
+- [Tournament Setup: Initial Configuration](#tournament-setup-initial-configuration)
+  * [Before You Begin](#before-you-begin)
+  * [Enable the Tournament](#enable-the-tournament)
+  * [League Contact Email](#league-contact-email)
+  * [Player Roster Submissions](#player-roster-submissions)
+  * [Registration Dates and Referee Requirement](#registration-dates-and-referee-requirement)
+  * [Local Team Payment Configuration](#local-team-payment-configuration)
+  * [Configure Registration Instructions and Completion Text](#configure-registration-instructions-and-completion-text)
+  * [Opening Divisions For Registration](#opening-divisions-for-registration)
+- [Tournament Setup: Configuring the Registration Form](#tournament-setup-configuring-the-registration-form)
+  * [Registration Question Point Values](#registration-question-point-values)
+- [Inviting Teams to Register](#inviting-teams-to-register)
+  * [Retrieving User Data from Affinity](#retrieving-user-data-from-affinity)
+  * [Submitting Payment - Fees and Referee Deposits](#submitting-payment---fees-and-referee-deposits)
+  * [Tournament Team Designations - **\[Division\]-\[Region\]-\[Number\]**](#tournament-team-designations---division-region-number)
+  * [Submitting Coaches, Referees, and Rosters for a Tournament Team](#submitting-coaches-referees-and-rosters-for-a-tournament-team)
+  * [Referee Confirmation](#referee-confirmation)
+  * [Submitting Volunteers on behalf of Multiple Teams](#submitting-volunteers-on-behalf-of-multiple-teams)
+  * [Submitting Unaffiliated Referees](#submitting-unaffiliated-referees)
+- [Managing Tournament Submissions](#managing-tournament-submissions)
+  * [Tournament Reporting -- Overview](#tournament-reporting----overview)
+- [Scheduling Tournaments](#scheduling-tournaments)
+
+<!-- tocstop -->
 
 ## Tournament Hosting Requirements
 

@@ -1,4 +1,20 @@
-[[_TOC_]]
+
+
+<!-- toc -->
+
+- [Invoice Management](#invoice-management)
+- [Invoice Templates, Invoice Instances, and Recipient Management](#invoice-templates-invoice-instances-and-recipient-management)
+  * [Invoice Recipients (Assigning Payments to Families)](#invoice-recipients-assigning-payments-to-families)
+    + [Invoice Payment Invitation Link and the Invoice Summary page](#invoice-payment-invitation-link-and-the-invoice-summary-page)
+    + [Individual Invoice Recipient Invitation](#individual-invoice-recipient-invitation)
+    + [Bulk Recipient Assignment](#bulk-recipient-assignment)
+    + [Closing and Opening Invoices](#closing-and-opening-invoices)
+  * [Recurring Payment Plans](#recurring-payment-plans)
+  * [Payment Plans for Player Registration](#payment-plans-for-player-registration)
+  * [Payment Plan Suspensions](#payment-plan-suspensions)
+- [Invoice Administration and Refunds](#invoice-administration-and-refunds)
+
+<!-- tocstop -->
 
 **Invoicing** is an umbrella label covering any payments created by a league for one or more players outside of registration or an event signup. **Invoice Templates** are a standalone system for creating and managing payments owed by one or more families, assigning them to players, and collecting the payment, either all at once or through installments.
 

@@ -4,7 +4,24 @@ inLeague Stripe Account Contact: Peter Reed (preed@stripe.com) and Stripe Suppor
 
 This page details how inLeague platform fees are collected, terms of service related to fee collection, how the amounts are determined, and which platform fees are refundable.
 
-[[_TOC_]]
+<!-- toc -->
+
+- [Terms of Service](#terms-of-service)
+- [Stripe Fees and Refunds - Credit Cards (2.7% + 30 cents)](#stripe-fees-and-refunds---credit-cards-27%25--30-cents)
+- [Stripe Fees - ACH Direct Debit (0.8%, max of $5; $1.50 verification; failure fees)](#stripe-fees---ach-direct-debit-08%25-max-of-5-150-verification-failure-fees)
+  * [Requiring Payment via ACH Direct Debit](#requiring-payment-via-ach-direct-debit)
+- [Player Registration](#player-registration)
+  * [Waitlist Types & Refunds](#waitlist-types--refunds)
+  * [AYSO National Player Fee](#ayso-national-player-fee)
+  * [Example Scenarios](#example-scenarios)
+- [Event Signups (Players or Users)](#event-signups-players-or-users)
+- [Invoice Templates](#invoice-templates)
+  * [Recurring billing](#recurring-billing)
+- [Donations](#donations)
+- [Sponsorships](#sponsorships)
+- [Team Transactions](#team-transactions)
+
+<!-- tocstop -->
 
 Every league has several mechanisms available to collect fees, either via credit card (all mechanisms) or ACH Direct Debit (registration payments, event payments, and hosted tournament payments)
 
