@@ -35,7 +35,7 @@ In instances where multiple teams can practice on a field at the same time, the 
 
 ### Coach Self-Selection Tool
 
-![image.png](uploads/51891137b3567e306fc62f76d4eff8b9/image.png){width="675" height="570"}
+<img src="uploads/51891137b3567e306fc62f76d4eff8b9/image.png" alt="image.png" width="675" height="570">
 
 The coach interface is straightforward: they are shown a calendar with available slots for the team they have selected, and each available slot has a **Sign Up** button which will show them the recurring time slot they've selected and ask them to confirm their selection.
 
@@ -43,7 +43,7 @@ The coach interface is straightforward: they are shown a calendar with available
 
 ### Granting Permits / Rain checks
 
-![image.png](uploads/3361d5b7acfb22dd15c968cb597620b9/image.png){width="534" height="444"}
+<img src="uploads/3361d5b7acfb22dd15c968cb597620b9/image.png" alt="image.png" width="534" height="444">
 
 Ordinarily, once a coach has chosen a time slot for their team, they cannot choose an additional slot. When desired, coaches may be given permits to request additional slots (whether one-off, indivudal slots or recurring; whatever is available).
 
