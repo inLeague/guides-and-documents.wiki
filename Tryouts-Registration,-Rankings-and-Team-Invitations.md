@@ -38,7 +38,7 @@ Registrar or System Administrator permissions are recommended for the initial co
 
 #### Initial Configuration: Program Administration
 
-Under **Program Administration**, ensure that **Has Registration** is enabled but **Default Eligibility** is disabled: this tells inLeague that the program allows player registration but that it is open only to those players who have been invited. If you rate or rank players during tryouts, enable **Has Tryout Ratings** as well.
+Under **Program Administration**, ensure that **Has Registration** is enabled but **Default Eligibility** is disabled: this tells inLeague that the program allows player registration but that it is open only to those players who have been invited. If you rate or rank players during tryouts, enable **Has Tryout Ratings** as well and indicate whether coaches should be able to rate players only in their division(s) (the default) or all divisions.
 
 <img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/14ac74af32ae431fba69c7b753b6b937/image.png" alt="image.png" width="940" height="294">
 
