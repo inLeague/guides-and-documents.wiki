@@ -148,7 +148,7 @@ These mechanisms allow for inviting a player to a specific team, along with an e
 
 * **Directly from Tryouts:** Drag and drop
 
-<img width="1362" height="657" alt="image" src="https://github.com/user-attachments/assets/0f60dce3-52b5-4d7e-8154-419d47ac7b8d" />
+<img alt="image" src="https://github.com/user-attachments/assets/0f60dce3-52b5-4d7e-8154-419d47ac7b8d" />
 
 League administrators can drag and drop players directly from the tryout ratings admin view to a team on the right-hand column.
 
