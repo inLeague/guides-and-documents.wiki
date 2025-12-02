@@ -13,7 +13,7 @@ Before 2022, every season had "player registration" and a player was either regi
 
 Beginning with Fall 2022, **player registration is always for a specific program**:
 
-![inLeague_Registration_Old_and_New.drawio](uploads/ac70efce7d802a870ff2631dcec81220/inLeague_Registration_Old_and_New.drawio.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/ac70efce7d802a870ff2631dcec81220/inLeague_Registration_Old_and_New.drawio.png" alt="inLeague_Registration_Old_and_New.drawio">
 
 ### Per-Season Settings Migrating to per-Competition, per-Season Settings
 

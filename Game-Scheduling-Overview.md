@@ -1,4 +1,4 @@
-![inLeague_Dark_Green_Game_Scheduling](uploads/de2e85945ba314902f20b1c9b3170134/inLeague_Dark_Green_Game_Scheduling.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/de2e85945ba314902f20b1c9b3170134/inLeague_Dark_Green_Game_Scheduling.png" alt="inLeague_Dark_Green_Game_Scheduling">
 
 This document outlines the tools and terminology used to schedule games with inLeague.
 
@@ -70,7 +70,7 @@ The first step to game scheduling is to allocate field space on the dates and ti
 
 ### Select the starting date, program, and division
 
-<img src="uploads/b37b38c77ec6daa8a74725da885bcd98/image.png" alt="image.png" width="280" height="373">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/b37b38c77ec6daa8a74725da885bcd98/image.png" alt="image.png" width="280" height="373">
 
 The default view is:
 
@@ -85,7 +85,7 @@ All of these options are set from the navigation pane at the top right of the Ga
 
 When you first open the Game Scheduler, the **create slots** task tab is open by default:
 
-<img src="uploads/367fe7cc157e180d473ccce7680832c8/image.png" alt="image.png" width="750" height="327">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/367fe7cc157e180d473ccce7680832c8/image.png" alt="image.png" width="750" height="327">
 
 This pane can be used to schedule  a single game, several games on one day, or several games per day for several weeks in a row. You may specify the following options:
 
@@ -106,7 +106,7 @@ This pane can be used to schedule  a single game, several games on one day, or 
 
 Click once on the 'handle' of an individual game (the topmost portion that shows the division and the team assignments, e.g. B6: TBD v. TBD or B6A v. B6B) to open the quick edit pane for that game.
 
-<img src="uploads/a90c7a894155fc5f5c884b9f05a91b5b/image.png" alt="image.png" width="558" height="510">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/a90c7a894155fc5f5c884b9f05a91b5b/image.png" alt="image.png" width="558" height="510">
 
 All of a game's properties may be edited from the quick edit pane. Division Directors with access to the game schedule may be restricted to changing only the match-ups, or they may be permitted to change the field, date, or time.  If a match-up has been assigned, the coaches for each team will be displayed.
 
@@ -116,7 +116,7 @@ A game's date, time, and location may be changed by clicking and holding the mou
 
 Note that you can only drag-and-drop a game to a field or a date that is currently displayed on the scheduler. If you are moving several games to a field that currently does not have any games scheduled on it, you will have to use the quick-edit pane to move the first game, which will then cause the new field to appear as a column in the scheduling pane, after which the remaining games can be dragged over to it.
 
-<img src="uploads/65ff0deb4f340c2137c1fbf348a90d9e/image.png" alt="image.png" width="532" height="283">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/65ff0deb4f340c2137c1fbf348a90d9e/image.png" alt="image.png" width="532" height="283">
 
 ### Deleting Slots
 
@@ -157,7 +157,7 @@ The Matchmaker is accessible from the Generate Match-ups link on the top of the 
 
 ### How the Matchmaker Works - Round-Robin 101
 
-<img src="uploads/42ec803a6ff6364b538c56a1bc0c7c03/image.png" alt="image.png" width="379" height="575">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/42ec803a6ff6364b538c56a1bc0c7c03/image.png" alt="image.png" width="379" height="575">
 
 The Matchmaker is an optional tool designed to automate the 'first pass' of assigning teams to slots. It looks at empty slots in a date range that you specify and attempts to schedule each team once each round until every team has played every other team one time, which it calls a complete "round-robin cycle." In cases (like the above example) where there are more weeks in the season than there are teams in the division (e.g. a division with 10 teams needs 9 weeks for a full round-robin cycle; if the season is 11 weeks, it can begin an additional round-robin cycle and will keep trying to make every team play every other team in that range so long as there are empty slots available.)
 
@@ -227,7 +227,7 @@ Pools may be created and assigned by **Division Directors** (for their divisions
 
 The default display for a division with no pools:
 
-<img src="uploads/52eeae1d4ebd7955307b3235e2b16efa/image.png" alt="image.png" width="514" height="600">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/52eeae1d4ebd7955307b3235e2b16efa/image.png" alt="image.png" width="514" height="600">
 
 To create a pool, assign it a name (which will be visible to the public) and select **Create new pool**. Once created, teams may be assigned to the pool under **available teams**. A team may only belong to one pool for each season, so it must be removed from an existing pool before it can be moved to another pool.
 
@@ -244,7 +244,7 @@ The lower number (better seed) will be assigned as the **home** team.
 
 **A completed pool with 8 teams in U10-B:**
 
-<img src="uploads/626ebdcb86bdaf2526d1d17ad7f487f8/image.png" alt="image.png" width="579" height="681">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/626ebdcb86bdaf2526d1d17ad7f487f8/image.png" alt="image.png" width="579" height="681">
 
 ### Creating a Bracket
 
@@ -260,7 +260,7 @@ Creating a bracket requires the following inputs:
 
 The following selections will create (but not yet save) a U10B bracket with games beginning on Saturday, November 9th, 2024 at 8:00 AM, using fields CSF and F1.
 
-<img src="uploads/53626720750c35614f7193a38da1a5e7/image.png" alt="image.png" width="475" height="783">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/53626720750c35614f7193a38da1a5e7/image.png" alt="image.png" width="475" height="783">
 
 ### Creating Games vs. Allocating Existing Games
 
@@ -268,10 +268,10 @@ The bracket scheduler can either create brand new game slots and populate the in
 
 The automated game creation mechanism is a **first pass** and inLeague expects that schedulers will use the game scheduler calendar UI to adjust individual games as needed. For example, in a 3-round tournament, if the finals are played the weekend following the semifinals such that there is a gap of 1 day between the quarterfinals and semifinals but 6 days between the semifinals and finals, the bracket scheduler expects that the scheduler will move those two games. The 3-round U10B bracket above will be generated as follows:
 
-<img src="uploads/cebdf74fffd900e8a87129f900ba9427/image.png" alt="image.png" width="663" height="801">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/cebdf74fffd900e8a87129f900ba9427/image.png" alt="image.png" width="663" height="801">
 
 Alternatively, all of the games can be created in advance via the regular scheduler or the Excel upload tool, in which case the bracket scheduler will locate candidates for each game in the bracket, as we can see with the below 4-round, U12B bracket whose games were created ahead of time. Here we can see the partial play-in round; the automatic matching in the play-in round and quarterfinals to existing slots; and the option to assign semifinals and finals to other slots. inLeague did not automatically match the semifinal and finals to game slots on 11/9 or 11/10 because it wants one day in between rounds, but this gap can be overridden.
 
-<img src="uploads/3afd7777c0bb27aca3907c9b3e64749b/image.png" alt="image.png" width="919" height="882">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/3afd7777c0bb27aca3907c9b3e64749b/image.png" alt="image.png" width="919" height="882">
 
 Once all of the bracket options have been set, select **Save** and any games marked **Create** will be created and the schedule will be persisted to the database. Bracket games respect game publication dates just as regular games do, so whether or not the schedule is visible to the public depends on the publication dates for the program and division for the bracket.

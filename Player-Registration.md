@@ -10,7 +10,7 @@
 
 ## Introduction to Player Registration
 
-![Player_Registration_Flow.drawio](uploads/c18c7ba4e68b09926c0c558da2ce7ebd/Player_Registration_Flow.drawio.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/c18c7ba4e68b09926c0c558da2ce7ebd/Player_Registration_Flow.drawio.png" alt="Player_Registration_Flow.drawio">
 
 Once a player record is added to inLeague, they can be registered for one or more programs (also called competitions) every season.
 
@@ -39,7 +39,7 @@ When families go to register players, they will see a 'menu' of each program for
 
 Eligibility for Program Registration is governed by a combination of registration dates, invitation lists, and/or eligibility rules.
 
-![Screenshot_2022-03-27_113711](uploads/4474221aaeca0f58da1ad0d35e31cd5e/Screenshot_2022-03-27_113711.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/4474221aaeca0f58da1ad0d35e31cd5e/Screenshot_2022-03-27_113711.png" alt="Screenshot_2022-03-27_113711">
 
 ### Default Configuration: All Players Eligible when Registration is Open
 
@@ -124,7 +124,7 @@ Every division in every program may have a cap placed on the number of players t
 
 Division caps are configured in the **Competition Administrator** under **Division Settings**:
 
-![image](uploads/1e6701209a121bbd3da780179fbed5c8/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/1e6701209a121bbd3da780179fbed5c8/image.png" alt="image">
 
 Note that the caps are enforced prior to the payment phase in the registration process, but only paid registrations are counted against the cap. It is possible, but unlikely that multiple players may "pass" the cap simultaneously and be permitted to register.
 
@@ -154,7 +154,7 @@ Custom content may be:
 * A multiple-choice option with radio buttons
 * A multiple-choice option as a dropdown select box
 
-![image](uploads/213522c92074ebe2809cba6a880e4949/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/213522c92074ebe2809cba6a880e4949/image.png" alt="image">
 
 ### Custom Question Restrictions
 

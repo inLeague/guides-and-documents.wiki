@@ -1,4 +1,4 @@
-![image.png](uploads/3e60bbae81aa05cf92a4ac0f8aae972d/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/3e60bbae81aa05cf92a4ac0f8aae972d/image.png" alt="image.png">
 
 inLeague manages **Programs** (sometimes called **Competitions**) that occur in one more **Seasons**.
 
@@ -107,11 +107,11 @@ Select **Tournament Configuration** under the **Tournaments** menu and select th
 
 You will be greeted with the default 'no tournament yet' page:
 
-![image.png](uploads/99afae4901380f8471f05738a37f77de/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/99afae4901380f8471f05738a37f77de/image.png" alt="image.png">
 
 Select **Enable Tournament** to display the initial configuration options, **Registration Dates** and **Active Divisions.**
 
-![image.png](uploads/a4ef1d4f27a83d9373835b2e53a9de3c/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/a4ef1d4f27a83d9373835b2e53a9de3c/image.png" alt="image.png">
 
 ### League Contact Email
 
@@ -137,7 +137,7 @@ To requirement payments or referee deposits from local teams, enable one or both
 
 Expand the selection marked **Registration Instructions / Completion Text** to edit optional text that can appear either at the beginning or end of the tournament registration process.
 
-![image.png](uploads/ce47d77d54fd823835abf15b7be4bed5/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/ce47d77d54fd823835abf15b7be4bed5/image.png" alt="image.png">
 
 Every tournament has a landing page after a user enters their AYSO ID and name (or logs in, for returning users). The first step of tournament registration is to select the division for the team being registered. Instructions for the landing page will be displayed prior to division selection.
 
@@ -151,7 +151,7 @@ The first step of tournament registration is selecting the division for the team
 
 When a tournament is first configured, no divisions are active and each one must be added. The list of possible divisions is drawn from the list of active divisions under **Program Administraiton --\> Division Setup.** Select **Add a New Division** to specify the fees, maximum number of teams (including local teams), and the number of required referees (if different from the tournament default)
 
-![image.png](uploads/cdb3dace72e50ed4265a5b1ee8f1dc83/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/cdb3dace72e50ed4265a5b1ee8f1dc83/image.png" alt="image.png">
 
 ## Tournament Setup: Configuring the Registration Form
 
@@ -227,7 +227,7 @@ Tournament team submissions may be viewed, edited, approved, and dropped from th
 * Registrars and System Administrators (all tournaments)
 * Competition Managers with the Super Admin role (only tournaments in the programs managed)
 
-![image.png](uploads/4241e44f4a3d55f80ed583493831191e/image.png)The **management portal** for each tournament will show all teams registered for the tournament with buttons to:
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/4241e44f4a3d55f80ed583493831191e/image.png" alt="image.png">The **management portal** for each tournament will show all teams registered for the tournament with buttons to:
 
 * Approve or drop team submissions
 * Collect the referee deposit

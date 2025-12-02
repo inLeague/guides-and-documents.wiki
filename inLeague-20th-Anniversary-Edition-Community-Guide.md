@@ -1,4 +1,4 @@
-![inleague-20th](uploads/45580694fc426e05d78e20932403a8fc/inleague-20th.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/45580694fc426e05d78e20932403a8fc/inleague-20th.png" alt="inleague-20th">
 
 # Table of Contents
 

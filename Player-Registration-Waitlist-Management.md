@@ -24,7 +24,7 @@ Players may register for multiple programs in one season and it is possible for 
 
 Waitlist modes are configured in the **Seasonal Settings** tab of **Program Administration**:
 
-![image](uploads/54883295b1f66adedda6edbbd7c42ff5/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/54883295b1f66adedda6edbbd7c42ff5/image.png" alt="image">
 
 ### Classic Waitlist (Full Payment at Registration - Default)
 
@@ -42,7 +42,7 @@ Launched in early 2023, the waitlist manager solution requires a payment method 
 
 Please note that inLeague never saves credit card numbers and that payment methods submitted in this manner rely on a unique token issued by Stripe that can only be used by the league. 
 
-![image](uploads/46f0b2d49d0fa3dd7ddf1ea49cbe8760/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/46f0b2d49d0fa3dd7ddf1ea49cbe8760/image.png" alt="image">
 
 **Pros**: No fees are collected either by the credit card processor or by inLeague until payment is actually collected; the league has granular control over whom to 'activate' off the waitlist and when (e.g. players could register in January but have payment completed in August).
 
@@ -52,11 +52,11 @@ inLeague recommends customizing the content of the 'invitation to complete payme
 
 1. A league-wide **content chunk** that applies to all invitations for all programs in all seasons, editable from the **content search** utility:
 
-![image](uploads/03ef4ab83910ed962aae5dfbc9152e1b/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/03ef4ab83910ed962aae5dfbc9152e1b/image.png" alt="image">
 
 2. A program- and season-specific message that can be edited from **Seasonal Settings** under **Program Administration**.
 
-![image](uploads/50cd9a3eed42ce37c7b798f8e6a91fa9/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/50cd9a3eed42ce37c7b798f8e6a91fa9/image.png" alt="image">
 
 **Waitlist Manager** waitlisted players are marked as **not registered** and **waitlisted** until their registration is activated off the waitlist manager, at which time they are marked **registered** and **not waitlisted**
 

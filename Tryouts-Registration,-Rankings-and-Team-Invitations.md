@@ -40,7 +40,7 @@ Registrar or System Administrator permissions are recommended for the initial co
 
 Under **Program Administration**, ensure that **Has Registration** is enabled but **Default Eligibility** is disabled: this tells inLeague that the program allows player registration but that it is open only to those players who have been invited. If you rate or rank players during tryouts, enable **Has Tryout Ratings** as well.
 
-<img src="/uploads/14ac74af32ae431fba69c7b753b6b937/image.png" alt="image.png" width="940" height="294">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/14ac74af32ae431fba69c7b753b6b937/image.png" alt="image.png" width="940" height="294">
 
 Review the **Hide if Ineligible**, **Enable Birth Certificate Collection**, **Require Player Photo, Skip Volunteer Signup During Registration Flow**, and **ACH Payments** options on this page as these all impact the registration process.
 
@@ -52,9 +52,9 @@ As with any other program, review the **Default Refund Holdback** and **Waitlist
 
 #### Division Settings
 
-<img src="/uploads/762acb27bdbe5469e161c867a49d7150/image.png" alt="image.png" width="837" height="51">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/762acb27bdbe5469e161c867a49d7150/image.png" alt="image.png" width="837" height="51">
 
-<img src="/uploads/e9b5f7e29375385bab154db812865e87/image.png" alt="image.png" width="918" height="101">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/e9b5f7e29375385bab154db812865e87/image.png" alt="image.png" width="918" height="101">
 
 Individual tryout dates and times are shown to families based on the division(s) selected for the tryouts, and the players' potential division assignment is determined by the nearest age group whose cutoff is greater than their age.
 
@@ -67,7 +67,7 @@ Individual tryout dates and times are shown to families based on the division(s)
 
 Tryouts use the Event Manager for scheduling and enrollment; inLeague recognizes any event whose **category** is Tryouts as flagged for use with this system. The default behavior of the event manager is that it collects signups but nothing else: families are prompted to create accounts and add their players to their family profile if they have not already done so, so inLeague already has names, dates of birth, and contact information; but if you need to ask additional questions for tryouts (or any other event), define the questions first under the **Event Questions** menu option.
 
-<img src="/uploads/c13cd70a63fd3dc096896941eafd49c8/image.png" alt="image.png" width="903" height="393">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/c13cd70a63fd3dc096896941eafd49c8/image.png" alt="image.png" width="903" height="393">
 
 #### 2. Define Tryout Locations (Event Venues)
 
@@ -94,7 +94,7 @@ Create tryout dates by selecting **New Event** from the navigation menu and indi
 * **Text to include in confirmation emails** can contain custom text that will be emailed to each family when they sign a player up for this tryouts event
 * **Select any custom questions to display** is where you will link this tryouts event with any custom questions you defined in step 1.
 
-<img src="uploads/58a96936ad48f16b03477c300b6c005a/image.png" alt="image.png" width="856" height="708">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/58a96936ad48f16b03477c300b6c005a/image.png" alt="image.png" width="856" height="708">
 
 # Signing Up for Tryouts: The Landing Page
 
@@ -104,7 +104,7 @@ URL: (your inLeague instance)**/app/tryouts/selectTryout** (e.g. https://ayso418
 
 Note that while this portal appears identical to the regular inLeague welcome / landing page, users who already have accounts will be taken directly to the tryouts index. Users who need new accounts will be guided through creating a parent account, adding their children, and then signing up for tryouts. This page is also accessible from the **Tryouts** link in the main navigation:
 
-<img src="uploads/6f8638a6134ae4cfbd3336ef03cbf1d2/image.png" alt="image.png" width="391" height="287">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/6f8638a6134ae4cfbd3336ef03cbf1d2/image.png" alt="image.png" width="391" height="287">
 
 # Before Tryouts: Create Teams and Assign Coaches
 
@@ -130,7 +130,7 @@ Pinny numbers can be assigned from the **Tryouts** menu item (Admin view) or the
 
 Pinny number values can be any alphanumeric value (letters and numbers).
 
-![image.png](uploads/fe18dfabd40222cfdfe45636163a7782/image.png){width=900 height=502}
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/fe18dfabd40222cfdfe45636163a7782/image.png" alt="image.png" width="900" height="502">
 
 # Tryout Ratings
 
@@ -154,7 +154,7 @@ League administrators can drag and drop players directly from the tryout ratings
 
 * **Single players: Program Administration --\> Eligibility (Players):** Add individual players under '**search for players to make eligible**' 
 
-  ![image.png](uploads/afa8a9470151ac9bc437fa972a982821/image.png){width=807 height=291}
+  <img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/afa8a9470151ac9bc437fa972a982821/image.png" alt="image.png" width="807" height="291">
 * **Bulk invitation: Program Administration --\> Eligibility (Players):** Upload a spreadsheet with multiple players. Download the blank template and ensure that the player name and DOB match the inLeague record. If inviting players to specific teams, enter the **team designation** (the short field from **Add / Edit Teams**) in the **team** column and make sure the **division** column is populated with the division name used by inLeague (either the cosmetic name or the internal name from the division manager)
 
 #### Inviting Players Not in the System

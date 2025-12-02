@@ -10,7 +10,7 @@ Once established, users may elect to 'trust' a device for thirty days and will n
 
 ### Requiring 2FA (League Option)
 
-![image](uploads/b9b64f90b7f43eb20e0fb70449eafca7/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/b9b64f90b7f43eb20e0fb70449eafca7/image.png" alt="image">
 
 Leagues have the option of requiring 2FA for all users with system access greater than that of a coach or a referee, including (but not limited to):
 

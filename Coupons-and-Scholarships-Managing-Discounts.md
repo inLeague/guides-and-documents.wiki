@@ -22,7 +22,7 @@ inLeague offers two mechanisms to reduce fees for individual users or players: *
 
 The Coupon Manager is the recommended vehicle for managing discounts: it has the most options and can be easily tailored to individual cases. Released in the Spring of 2023, it is part of the 20th Anniversary Edition of inLeague.
 
-![image](uploads/6eb060ef6f957b4ed53007a35b006411/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/6eb060ef6f957b4ed53007a35b006411/image.png" alt="image">
 
 Coupons are based on unique **coupon codes** generated through the **Coupon Manager** utility under the **Programs** menu.
 

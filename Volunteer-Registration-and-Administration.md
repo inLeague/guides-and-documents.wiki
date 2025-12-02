@@ -13,7 +13,7 @@
 
 **Volunteer Membership** refers to the registration and approval process through which a parent or community member becomes an authorized AYSO volunteer, whether as a coach, a referee, a board member, or any number of other roles configurable by the league.
 
-![Volunteer_Registration.drawio](uploads/d713c4cd0f2868992282b0a33f2483a2/Volunteer_Registration.drawio.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/d713c4cd0f2868992282b0a33f2483a2/Volunteer_Registration.drawio.png" alt="Volunteer_Registration.drawio">
 
 Volunteer membership is 'baked in' to the player registration process: inLeague directs family members to review their user accounts and complete their volunteer registration form prior to registering any players.
 
@@ -121,7 +121,7 @@ The solution is to temporarily detach the inLeague user record from Affinity; co
 
 1. In the user editor, select the **Reset Assoc. Data** button next to the user's AYSO ID:
 
-   ![image.png](uploads/0f2124cfb306ea6b4d5658547aca53a6/image.png)
+   <img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/0f2124cfb306ea6b4d5658547aca53a6/image.png" alt="image.png">
 2. A warning popup will appear indicating that this function is intended only to resolve duplicates. Select **I understand: Reset this record**.
 3. The record is now "unlocked" and you can edit the user's name and date of birth. **Important:** Duplicates often occur because a user exists as both "Bob" and "Robert." It is essential that the user's full and legal name is used, and that the DOB is correct -- otherwise, a new duplicate will be created. **Edit the user record to remove the -merged suffix and make sure their first and last name are correct; if you aren't sure what they are, check Affinity, because inLeague should match what Affinity has.** Save the parent record after making the necessary changes.
 4. To re-link the user with Affinity, navigate to their family profile from the **Family Profile** button in the user editor. The family profile will open in a new window; behind the scenes, it will submit the updated user record to Affinity and should match the "correct" one. Refresh the user editor and you should see their AYSO ID (and risk status, if applicable).

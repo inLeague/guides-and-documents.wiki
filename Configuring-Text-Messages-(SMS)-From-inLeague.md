@@ -19,7 +19,7 @@ Visit [Twilio](https://www.twilio.com/try-twilio) to create an account. Twilio w
 
 Select 'Buy a number' from the Twilio menu:
 
-![image](uploads/ab743d41c592e135145c0ae2987656da/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/ab743d41c592e135145c0ae2987656da/image.png" alt="image">
 
 Un-check the 'voice' and 'fax' boxes; 'SMS' is the only capability inLeague supports, but you may wish to retain MMS capability for future expansion or your own use.
 
@@ -31,7 +31,7 @@ Allowing an application like inLeague to use your phone number requires establis
 
 1. Under the '**Messaging** menu', select **Services** and then **Create Messaging Service**.
 
-![image](uploads/1978c6519fcef5e104c3c36532c305dd/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/1978c6519fcef5e104c3c36532c305dd/image.png" alt="image">
 
 2. Give your messaging service a name like 'inLeague Integration' and under 'What do you want to use this Messaging Service for,' keep the default selection of **Notify my users**.
 3. Under '**senders**,' select the phone number you bought in the previous section.
@@ -56,7 +56,7 @@ Note that regulatory approval may take between a few hours and a week, depending
 
 First, retrieve your account **authorization token** from the **Account** menu on the top navbar, and select '**API Keys & Tokens**'.
 
-![image](uploads/7c918309be42f75b2b46693682936720/image.png)
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/7c918309be42f75b2b46693682936720/image.png" alt="image">
 
 Your auth token is masked by default; click the eyeball icon under **Auth token** to view it. Send your **Account SID**, auth token, and Twilio phone number to inLeague Support at support@inleague.org.
 

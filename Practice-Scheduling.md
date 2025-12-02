@@ -10,7 +10,7 @@ The inLeague Practice Scheduler was designed with the following principles in mi
 
 ### Creating Practice Slots (**Game Schedulers** and **System Administrators)**
 
-![image.png](uploads/5afd311c36d86a7e431f543ac90f90dd/image.png){width=1043 height=640}
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/5afd311c36d86a7e431f543ac90f90dd/image.png" alt="image.png" width="1043" height="640">
 
 Each practice slot requires the following data:
 
@@ -35,7 +35,7 @@ In instances where multiple teams can practice on a field at the same time, the 
 
 ### Coach Self-Selection Tool
 
-<img src="uploads/51891137b3567e306fc62f76d4eff8b9/image.png" alt="image.png" width="675" height="570">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/51891137b3567e306fc62f76d4eff8b9/image.png" alt="image.png" width="675" height="570">
 
 The coach interface is straightforward: they are shown a calendar with available slots for the team they have selected, and each available slot has a **Sign Up** button which will show them the recurring time slot they've selected and ask them to confirm their selection.
 
@@ -43,7 +43,7 @@ The coach interface is straightforward: they are shown a calendar with available
 
 ### Granting Permits / Rain checks
 
-<img src="uploads/3361d5b7acfb22dd15c968cb597620b9/image.png" alt="image.png" width="534" height="444">
+<img src="https://github.com/inLeagueLLC/guides-and-documents/wiki/uploads/3361d5b7acfb22dd15c968cb597620b9/image.png" alt="image.png" width="534" height="444">
 
 Ordinarily, once a coach has chosen a time slot for their team, they cannot choose an additional slot. When desired, coaches may be given permits to request additional slots (whether one-off, indivudal slots or recurring; whatever is available).
 
