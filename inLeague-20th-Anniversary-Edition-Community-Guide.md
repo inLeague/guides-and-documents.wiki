@@ -18,7 +18,6 @@
 14. [Practice Scheduling](Practice-Scheduling)
 15. [Referee Program & Division Setup](Referee-Program-&-Division-Setup)
 16. [Tournament Hosting Module](Tournament-Hosting-Module)
-17. [Team-Level / Tournament Accounting](Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
 18. [Two Factor Authentication](Two-Factor-Authentication)
 19. [Player and Coach ID Cards](Player-and-Coach-ID-Cards)
 20. [Invoicing and Invoice Templates](Invoicing-and-Payment-Templates)
