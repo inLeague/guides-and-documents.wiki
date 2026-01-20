@@ -33,7 +33,7 @@ Once your invoice template has been created, select **Payor Information** and ch
 
 This process looks identical to the regular invoice template invitation, but the selection of a team rather than individual players ensures that the payments will be credited toward that team.
 
-<img width="1428" height="888" alt="image" src="https://github.com/user-attachments/assets/9e96b9d8-de15-46ec-9f99-cef054aa48cc" />
+<img alt="image" src="https://github.com/user-attachments/assets/9e96b9d8-de15-46ec-9f99-cef054aa48cc" />
 
 
 ### **Tracking Credits and Expenses**
