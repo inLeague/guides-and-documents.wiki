@@ -17,15 +17,24 @@ Team-level accounting is a **ledger-based** system for tracking receipts and e
 
 Team-level accounting is activated by either a system administrator or program manager user on a per-competition basis by checking the 'enable team-level payments' and 'enable team-level accounting' option in the competition setup screen. The first option (team-level payments) adds teams from the selected program to the invoice template system; the second option enables administrative functions and reports related to those payments. 
 
-### **Creating Invoices**
+### **Creating Invoices and Inviting Teams**
 
-(this section under construction as we revise this system! Pardon our dust while we update the below section.)
+Families submit payments on behalf of their teams when an invoice template is created and applied to one or more teams that include their player(s). Team payments use the same [invoice template system](https://github.com/inLeague/guides-and-documents/wiki/Invoicing-and-Payment-Templates) that can be used for any arbitrary, post-registration payment; the only difference is that, in inviting a **team** rather than a player or a list of players, the resulting payment gets applied to that team's ledger balance.
 
-Invoices may be paid by any user in a player's family profile after the child has been assigned to a team belonging to a competition with team-level payments enabled. Parents may make any number of payments throughout the season and the payment page will track the total amount they have paid, both for the competition and for the child. Fees may be configured in the competition manager as **static** or **variable**:
+#### Create the Invoice Template
 
-* A **static** fee is a fixed amount: all payments made for the selected competition will be set at the amount specified.
-* A **variable** fee (specified by entering '0' in the 'payment amount' field) will permit parents to enter the amount amount to pay for each payment they make.
-* A brief message may be set for each competition to provide instructions to parents regardless of whether the fee is static or variable.
+We call these **templates** because they're the recipe from which each individual player's invoice is generated. Invoice templates for team payments are created in just the same way as any other invoice template:
+
+<img width="891" height="1006" alt="image" src="https://github.com/user-attachments/assets/c7d9f57e-e2c6-41c4-8849-b060d7270cfa" />
+
+The regular options on any invoice template (credit card, ACH payments, payment schedules) apply to team payments. See the [documentation]((https://github.com/inLeague/guides-and-documents/wiki/Invoicing-and-Payment-Templates)) for invoice templates for more details.
+
+Once your invoice template has been created, select **Payor Information** and change the default selection of **Player** to **Team**, which will present a list of all teams belonging to programs with team payments enabled. 
+
+This process looks identical to the regular invoice template invitation, but the selection of a team rather than individual players ensures that the payments will be credited toward that team.
+
+<img width="1428" height="888" alt="image" src="https://github.com/user-attachments/assets/9e96b9d8-de15-46ec-9f99-cef054aa48cc" />
+
 
 ### **Tracking Credits and Expenses**
 
@@ -39,7 +48,10 @@ A transaction may be edited (and a credit card payment refunded) by clicking on 
 
 ### **Making Team-level Payments - For Parents**
 
-A link to make a payment will appear next to a child's team assignment in the Family Profile under the 'Assignments' tab and on the 'team assignments' quick display on the login/home page.
+All invoices (team payments or otherwise) can be paid by selecting the dollar sign icon in the top nav. 
+
+<img width="292" height="66" alt="image" src="https://github.com/user-attachments/assets/931c3471-1f1d-4e1d-84cd-628fb1bf03e9" />
+
 
 ### **Making Team-level Payments - For Coaches**
 
@@ -47,4 +59,6 @@ Coaches have the option of making a 'coach contribution' to their team or teams 
 
 ### **Check Requests**
 
-Coaches may make **check requests** from the **Teams** page. Coaches may specify an amount to request and provide details for the requested check. Administrators may view a list of check requests and 'process' outstanding requests, which will automatically enter the appropriate amount into the team's ledger.
+Coaches may make **check requests** from the Team Payments page. Coaches may specify an amount to request and provide details for the requested check. Administrators may view a list of check requests and 'process' outstanding requests, which will automatically enter the appropriate amount into the team's ledger.
+
+Processing a check request records an offline payment; it does not transact any funds through Stripe. 
