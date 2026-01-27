@@ -23,7 +23,7 @@
 20. [Invoicing and Invoice Templates](Invoicing-and-Payment-Templates)
 21. [Eligibility Rules (Player Registration, Coaches, or Referees)](Eligibility-Rules-\(Registration,-Coaches,-and-Referees\))
 22. [Referee Scheduler Program & Division Setup](Referee-Program-&-Division-Setup)
-23. [Team-Level Accounting (aka 'Tournament Payments')](Team-Level-Accounting-\(also-known-as-'Tournament-Payments'\))
+23. [Team-Level Accounting (aka 'Tournament Payments')](https://github.com/inLeague/guides-and-documents/wiki/Team-Level-Accounting-(formerly-'Tournament-Payments'))
 24. [Volunteer Points](Volunteer-Points)
 25. [Document Management](Document-Management)
 26. [Acceptable Use Policy](Acceptable-Use-Policy)
