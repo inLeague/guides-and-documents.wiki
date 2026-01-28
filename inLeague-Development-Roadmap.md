@@ -17,7 +17,7 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
 5. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
 6. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
-7. **Spring 2026:** Team-level / tournament payments and referee utilities migration to the 20th anniversary app.
+7. **Spring 2026:** Volunteer registration customization, web site builder
 
 ### Version History
 
@@ -30,6 +30,11 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020. The development history of the legacy platform that took place from 2002 - 2020 has been archived.
 
 ### Release Notes
+
+### Version 4.9.6 (Winter 2025/Spring 2026)
+
+* **(New Feature: Team Accounting)** The [Team Accounting and Check Request](https://github.com/inLeague/guides-and-documents/wiki/Team-Level-Accounting-(formerly-'Tournament-Payments')) has migrated from inLeague Classic and is now available to all leagues with postseason or variable-payment programs. 
+* **(Enhancements: Family Profile)** The family profile UI has been rewritten for better handling on mobile devices.
 
 ### Version 4.9.5 (Fall/Winter 2025)
 
