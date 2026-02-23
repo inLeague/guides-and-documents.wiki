@@ -47,6 +47,12 @@ The coach interface is straightforward: they are shown a calendar with available
 
 Ordinarily, once a coach has chosen a time slot for their team, they cannot choose an additional slot. When desired, coaches may be given permits to request additional slots (whether one-off, indivudal slots or recurring; whatever is available).
 
+### Schedule Cloning
+
+<img width="1488" height="532" alt="image" src="https://github.com/user-attachments/assets/fe19b82d-3460-411b-b72b-59e1c31308a6" />
+
+If you repeat practice schedules between Fall and Spring (or any two seasons) such that you do not need coaches to self-select new practice slots, you may clone an existing practice schedule for one or more divisions or even an entire program. Doing so will assign the same teams to the same days of the week and times, but the schedule will affect the coaches and players assigned to those teams in the target season.
+
 ### Reporting
 
 The reporting tab of the practice scheduler will show all created practice slots as well as the coach and team that have selected them.
