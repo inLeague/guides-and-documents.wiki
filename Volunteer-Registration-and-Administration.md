@@ -98,6 +98,10 @@ Volunteers who receive results other than **Green** will may retain some access 
 
 Volunteers under the age of 18 may sign up as referees. They are exempt from the background check requirement and automatically receive a risk status of **Blue** which allows refereeing but no other system role.
 
+Youth volunteers must have a volunteer profile account created for them by a responsible adult. Their player profile does not function for this purpose -- it is a player record only and they cannot log in to interact with the referee schedule without a volunteer profile. A responsible adult in their family profile must select 'add a volunteer' from the family profile page and input their details. They will then have their own user profile and can sign up for games for which they are eligible.
+
+Youth volunteer profiles must have a unique email address; they cannot share an address with another profile, although it is possible to use the **email+suffix** 'trick' supported by many email providers (like Gmail): if your Gmail account is volunteerPerson@gmail.com, email sent to volunteerPerson+youth@gmail.com will go to the same mailbox, but inLeague will treat them as separate logins.
+
 Youth referees who turn 18 during the season will need to return to inLeague and undergo a background check as soon as possible.
 
 ## Merging Duplicate Volunteers
