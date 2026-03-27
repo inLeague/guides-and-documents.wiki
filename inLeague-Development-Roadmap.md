@@ -1,4 +1,4 @@
-> [Community Guide Index](inLeague-Community-Guide)
+> [Community Guide Index](inLeague-20th-Anniversary-Edition-Community-Guide)
 
 Release notes and future development plans for the inLeague Youth Sports Management Suite.
 
