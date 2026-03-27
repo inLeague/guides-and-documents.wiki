@@ -2,7 +2,7 @@
 
 Your league's inLeague 'app' is a unique instance of the inLeague software suite that runs either on an inLeague domain (inleague.org or inleague.com) or your custom, vanity domain (e.g. inleague.brooklynayso.org). inLeague is pleased to offer an optional service to host your league's public web site on any domain the league controls.
 
-<img width="2084" height="1153" alt="Public Website Builder" src="https://github.com/user-attachments/assets/803cb266-605a-41a7-9b53-52bd6749141b" />
+<img alt="Public Website Builder" src="https://github.com/user-attachments/assets/803cb266-605a-41a7-9b53-52bd6749141b" />
 
 ## Benefits of hosting through inLeague
 
