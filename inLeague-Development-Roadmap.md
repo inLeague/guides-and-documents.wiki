@@ -1,6 +1,6 @@
 > [Community Guide Index](inLeague-Community-Guide)
 
-This page contains the official inLeague release notes and outlines major changes between the legacy inLeague platform and the 20th Anniversary Edition launched in the Spring of 2022 for Fall 2022 registration.
+Release notes and future development plans for the inLeague Youth Sports Management Suite.
 
 # Table of Contents
 
@@ -17,14 +17,14 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
 5. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
 6. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
-7. **Spring 2026:** Volunteer registration customization, web site builder
+7. **Spring 2026:** Volunteer registration customization, web site builder, Email Manager rewrite
 
 ### Version History
 
 * **v0.xx** (2002 - 2008) - inLeague's predecessor was known as **AYSO-Online**, which was completely re-written and adapted to the first release of the inLeague Sports Management Suite in 2008.
 * **v1.xx** (2008 - 2015) - The first commercial availability of inLeague to AYSO regions.
 * **v2.xx** (2015 - 2019) - inLeague 'NEXT' was a major UI and software overhaul that incorporated most of the software into the Coldbox HVMC Devleopment Framework (by Ortus Solutions).
-* **v3.xx** (2019 - 2022) - The underlying application engine that drives the inLeague tech stack was changed from Adobe Coldfusion to the open-source Lucee JVM Application engine.
+* **v3.xx** (2019 - 2022) - The underlying application engine that drives the inLeague tech stack was changed from Adobe Coldfusion to an open-source Java Application engine.
 * **v4.xx** (2022+) - 20th Anniversary Edition: a Lucee-driven API with a VueJS front end.
 
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020. The development history of the legacy platform that took place from 2002 - 2020 has been archived.
