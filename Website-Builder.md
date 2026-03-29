@@ -15,7 +15,7 @@ Your league's inLeague 'app' is a unique instance of the inLeague software suite
 
 ## Pricing
 
-Depending on the size of your league and your support needs, prices range from $25 to $100 per month. If you refer new customers to inLeague, your league will receive a discount on public web site hosting after the first year for as long as your referral remains with us.
+Depending on the size of your league and your support needs, prices range from $35 to $100 per month. If you refer new customers to inLeague, your league will receive a discount on public web site hosting after the first year for as long as your referral remains with us.
 
 ## Getting Started
 
