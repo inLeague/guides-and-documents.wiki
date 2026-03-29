@@ -7,7 +7,7 @@ Your league's inLeague 'app' is a unique instance of the inLeague software suite
 ## Benefits of hosting through inLeague
 
 * A website builder that does not require an engineering degree to use but is sufficiently powerful to support a range of designs and templates
-* Ready-made AYSO templates that you can customize for your league: one based on [ayso76.org](https://www.ayso76.org) as well as an official template from AYSO (expected May 2026)
+* Ready-made AYSO template that you can customize for your league: one based on [ayso76.org](https://www.ayso76.org) as well as an official template from AYSO (expected May 2026)
 * A library of professionally designed templates designed for both mobile and desktop views and AI tools to design your own if you prefer
 * The potential for built-in tools accessing publicly available data from your inLeague instance (in development as of Fall 2026)
 * Support is available both from inLeague and our hosting partners at [Duda](https://duda.co)
