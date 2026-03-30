@@ -31,6 +31,16 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 4.9.7 (Spring 2026)
+
+* **(New Feature: Customizable Volunteer Registration Form)** Volunteer registration now supports league-supplied custom questions, similar to player registration. Data from these questions is available in the report builder.
+* **(New Feature: Practice Schedule Cloning)** The [Practice Scheduler](https://github.com/inLeague/guides-and-documents/wiki/Practice-Scheduling) now supports cloning a finished schedule for one or more divisions' past seasons into a current or future season.
+* **(New Feature: Persistent Mobile Logins)** inLeague mobile now leverages enhanced safety features on mobile devices and will preserve your login for up to three months (aside from app or phone upgrades) without requiring a new login.
+* **(Enhancements: Invoice Templates)** Added a **date of last transaction** on the recipients view of an invoice template.
+* **(Enhancements: Program Invitation Emails)** Program invitation emails now support variable text substitution (e.g. player name, region name)
+* **(Enhancements: Program Invitation Emails)** Program invitation emails are now sent to all adults in the player's family profile.
+* **(Enhancements: Coach Assignments)** The Coach assignment page will now show all volunteers assigned to a team and not just other coaches (e.g. assignable flex volunteer roles)
+
 ### Version 4.9.6 (Winter 2025/Spring 2026)
 
 * **(New Feature: Team Accounting)** The [Team Accounting and Check Request](https://github.com/inLeague/guides-and-documents/wiki/Team-Level-Accounting-(formerly-'Tournament-Payments')) has migrated from inLeague Classic and is now available to all leagues with postseason or variable-payment programs. 
