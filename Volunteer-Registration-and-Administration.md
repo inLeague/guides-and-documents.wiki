@@ -44,7 +44,7 @@ Volunteer registration is similar to player registration with one important diff
 * **The same:** Leagues may add custom registration questions either for everyone or specific volunteer roles to collect additional data that is available in the report builder for export
 * **Different:** Player registration is **per-program, per-season** while volunteer registration is just **per-season**. In other words, a player's registration for the Core Program in Fall 2026 is distinct from their registration in EXTRA for Fall 2026; they can choose one or the other. Volunteer registration forms are unique to the season (Fall 2026) but they are not specific to a program; a user can volunteer as a coach or a referee, but not as a coach for Core but not EXTRA.
 
-<img width="1943" height="689" alt="image" src="https://github.com/user-attachments/assets/b4cd0392-7441-4bd1-8f9b-bcf8043274ec" />
+<img alt="Custom volunteer questions" src="https://github.com/user-attachments/assets/b4cd0392-7441-4bd1-8f9b-bcf8043274ec" />
 
 ## Background Checks
 
