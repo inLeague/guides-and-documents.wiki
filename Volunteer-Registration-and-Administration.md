@@ -4,10 +4,11 @@
 
 1. [Introduction to Volunteer Membership](#introduction-to-volunteer-membership)
 2. [Affinity and AYSO Volunteer Management](#affinity-and-ayso-volunteer-management)
-3. [Background Checks](#background-checks)
-4. [inLeague System Access and Eligibility Rules](#inleague-system-access-and-eligibliity-rules)
-5. [Youth Volunteers](#youth-volunteers)
-6. [Merging Duplicate Volunteers](Volunteer-Registration-and-Administration#merging-duplicate-volunteers)
+3. [Volunteer Registration Form](#volunteer-registration-form)
+4. [Background Checks](#background-checks)
+5. [inLeague System Access and Eligibility Rules](#inleague-system-access-and-eligibliity-rules)
+6. [Youth Volunteers](#youth-volunteers)
+7. [Merging Duplicate Volunteers](Volunteer-Registration-and-Administration#merging-duplicate-volunteers)
 
 ## Introduction to Volunteer Membership
 
@@ -35,11 +36,21 @@ The basis for AYSO ID is the volunteer's name (first + middle + last) and date o
 
 Once per AYSO Membership Year, inLeague will prompt volunteers to electronically sign forms and waivers managed by AYSO. These Electronic Legal Agreements (ELAs) are transmitted to Affinity and AYSO. The process is simple and may be done from a browser or mobile device.
 
+## Volunteer Registration Form
+
+Volunteer registration is similar to player registration with one important difference:
+
+* **The same:** A brief volunteer preferences form collects the roles in which the volunteer is interested for the season (just as players fill out a core registration form for the season)
+* **The same:** Leagues may add custom registration questions either for everyone or specific volunteer roles to collect additional data that is available in the report builder for export
+* **Different:** Player registration is **per-program, per-season** while volunteer registration is just **per-season**. In other words, a player's registration for the Core Program in Fall 2026 is distinct from their registration in EXTRA for Fall 2026; they can choose one or the other. Volunteer registration forms are unique to the season (Fall 2026) but they are not specific to a program; a user can volunteer as a coach or a referee, but not as a coach for Core but not EXTRA.
+
+<img width="1943" height="689" alt="image" src="https://github.com/user-attachments/assets/b4cd0392-7441-4bd1-8f9b-bcf8043274ec" />
+
 ## Background Checks
 
 ### At-A-Glance
 
-* AYSO Background checks are conducted by Sterling Volunteers and are good for **455** days.
+* AYSO Background checks are conducted by Sterling Volunteers and are good for **455** days. AYSO plans on changing from Sterling to a new provider called JDP for 2027.
 * The fee associated with background checks is charged by Sterling Volunteers to the [regional commercial card](https://aysovolunteers.org/updating-your-sterling-credit-card/).
 * On the regional level, leagues may approve or reject a volunteer's **request** for a background check; once approved, the adjudicated results are shared with the region automatically.
 * inLeague initiates background check requests for volunteers whom the league approves. Each volunteer receives a link unique to their user account that is emailed to them by Sterling but also available to them in their inLeague family profile.
