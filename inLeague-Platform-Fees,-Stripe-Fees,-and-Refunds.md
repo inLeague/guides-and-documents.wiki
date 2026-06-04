@@ -1,6 +1,6 @@
 > [Community Guide Index](inLeague-Community-Guide)
 
-inLeague Stripe Account Contact: Peter Reed (preed@stripe.com) and Stripe Support (https://support.stripe.com/)
+inLeague Stripe Account Contact: Arthur Daquer (arthurdaquer@stripe.com) and Stripe Support (https://support.stripe.com/)
 
 This page details how inLeague platform fees are collected, terms of service related to fee collection, how the amounts are determined, and which platform fees are refundable.
 
