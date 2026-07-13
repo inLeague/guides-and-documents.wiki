@@ -17,7 +17,9 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
 5. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
 6. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
-7. **Spring 2026:** Volunteer registration customization, web site builder, Email Manager rewrite
+7. **~~Spring 2026:~~** Volunteer registration customization, web site builder, Email Manager rewrite
+8. **~~Summer 2026:~~** Back-end technology stack update for all inLeague services, migration of several utilities to the 20th anniversary app, and referee statistics
+9. **Fall 2026:** Web site builder widgets with the inLeague API; complete migration from inLeague classic; 1st-gen inLeague AI tools
 
 ### Version History
 
@@ -30,6 +32,14 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020. The development history of the legacy platform that took place from 2002 - 2020 has been archived.
 
 ### Release Notes
+
+### Version 2026.7.1 (Summer 2026)
+
+- **(New Feature: Email Manager Rewrite)** The email manager has been completely rewritten in the 20th anniversary app for increased usability and performance.
+- **(New Feature: League Administration)** Board management and league administration list functions have been migrated to the 20th anniversary app. The board listing is publicly accessible (showing name, position, and email) without login, while authorized users (Division commissioners, Volunteer admin, Player admin, or Board) see full contact details. Board position editing is available to authorized administrators.
+- **(New Feature: Division Commissioner Assignment Tool)** The Division Commissioner, Division Reporter, and Chief Referee assignment tool has been migrated to the 20th anniversary app.
+- **(Enhancements: Email Manager)** Users who have opted out of marketing emails are now flagged in the recipient list display, so senders can see which recipients will not receive the message.
+- **(Enhancements: Change Password)** The change password flow has been migrated from the legacy application to the 20th anniversary app.
 
 ### Version 4.9.7 (Spring 2026)
 
