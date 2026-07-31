@@ -35,18 +35,17 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Version 2027.8.1
 
-- **(New Feature: Roster Embargoes)** Competition-wide and per-division roster embargo dates are now supported, with division overrides and access-controlled management for PlayerAdmin, Registrar, and Webmaster roles.
-- **(New Feature: Scoped API Keys)** API keys now support designated scopes and revised expiry options, managed from the modern user editor. JWT authentication enforces the assigned scopes.
-- **(New Feature: Field Status API)** Field status management is now a full API with authenticated administration and public status reads.
-- **(New Feature: Background Check Providers)** Background checks now run through a pluggable provider scheme defaulting to Sterling, with an approvals queue matching the legacy tool, status notifications, and the IL-only gate removed.
-- **(New Feature: Related Playing Fields)** Playing fields now support related-field assignments with conflict detection for overlapping requests on related fields.
+- **(New Feature: Roster Embargoes)** Per-program and per-division roster embargoes migrated from inLeague Classic.
+- **(New Feature: Scoped API Keys)** Migrated API key management from inLeague Classic and added the ability to generate scoped API keys as well as listing partials for existing keys.
+- **(New Feature: Field Status and Duda Widget)** The Field Status tool has been migrated from inLeague Classic and linked to a now-available Duda Widget for all inLeague-hosted public web sites, as well as public API endpoints for manual integration. 
+- **(New Feature: Volunteer Approval Queue)** Volunteer approval queue for background checks migrated from inLeague Classic with improved UI. 
+- **(New Feature: Related Playing Fields)** Playing fields management utility migrated from inLeague Classic and now supports related-field assignments with conflict detection for overlapping requests on related fields.
 - **(Enhancements: Report Builder)** Added starred and canned reports, volunteer pool options and season handling, Chief Referee access to volunteer reports, new game-score data, and additional report display options.
-- **(Enhancements: Weekend Referee Report)** The weekend referee report is now served from the modern application with new filters, email delivery, and certification descriptions.
-- **(Enhancements: Coach Conflicts)** The coach conflicts report and swap-candidate flows now use the API, with date-range filtering and season/competition selection. Missing games now return a 404 instead of a server error.
-- **(Enhancements: Volunteer Point Assignment)** Volunteer credits now support future assignments, non-game credits, “TBD” entries, per-season team validation, and restrictions on which users may allocate points.
-- **(Enhancements: Game Scheduler)** Schedule publication dates now have summary, program-default, and division-override APIs. Division overrides can also be cleared in bulk.
-- **(Bugfix: Invoice Processing)** Invoice payment processing now uses exclusive row locking to reduce deadlocks during concurrent requests.
-- **(Retired: Referee Statistics)** The legacy referee statistics interface and its charting dependencies were retired in favor of the modern referee statistics tools.
+- **(New Feature: Referee Statistics)** Referee statistics module migrated from inLeague Classic.
+- **(New Feature: Weekend Referee Report)** Weekend referee report and email blast migrated from inLeague Classic with a new 'filter by certificate' recipient function.
+- **(New Feature: Coach Conflicts)** The coach conflicts (aka 'busy coaches') tool migrated to inLeague Classic and now supports multi-program conflict checking.
+- **(New Feature: Volunteer Point Assignment)** Volunteer point assignment migrated from inLeague classic.
+- **(New Feature: Game Publishing)** Game publication management utility (per-program and per-division) migrated from inLeague Classic.
 
 ### Version 2026.7.1 (Summer 2026)
 
