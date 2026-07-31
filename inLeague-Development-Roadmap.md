@@ -33,7 +33,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
-### Version 2027.8.1
+### Version 2027.8.1 (Fall 2026 Pre-Season Release)
 
 - **(New Feature: Roster Embargoes)** Per-program and per-division roster embargoes migrated from inLeague Classic.
 - **(New Feature: Scoped API Keys)** Migrated API key management from inLeague Classic and added the ability to generate scoped API keys as well as listing partials for existing keys.
