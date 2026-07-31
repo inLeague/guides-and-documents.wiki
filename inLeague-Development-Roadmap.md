@@ -21,14 +21,6 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 8. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
 9. **~~Early 2024:~~**\~\~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.\~\~
 
-### Version History
-
-* **v0.xx** (2002 - 2008) - inLeague's predecessor was known as **AYSO-Online**, which was completely re-written and adapted to the first release of the inLeague Sports Management Suite in 2008.
-* **v1.xx** (2008 - 2015) - The first commercial availability of inLeague to AYSO regions.
-* **v2.xx** (2015 - 2019) - inLeague 'NEXT' was a major UI and software overhaul that incorporated most of the software into the Coldbox HVMC Devleopment Framework (by Ortus Solutions).
-* **v3.xx** (2019 - 2022) - The underlying application engine that drives the inLeague tech stack was changed from Adobe Coldfusion to an open-source Java Application engine.
-* **v4.xx** (2022+) - 20th Anniversary Edition: a Lucee-driven API with a VueJS front end.
-
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020. The development history of the legacy platform that took place from 2002 - 2020 has been archived.
 
 ### Release Notes
@@ -251,3 +243,12 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 * (**Registration**) Better handling / user flow for no-fee registrations
 * (**General**) Prevent volunteer registration during Stack Sports / AYSO Maintenance windows
 * (**Registration**) Gender is no longer a locked field and may be edited by administrators
+
+### Version History
+
+* **v0.xx** (2002 - 2008) - inLeague's predecessor was known as **AYSO-Online**, which was completely re-written and adapted to the first release of the inLeague Sports Management Suite in 2008.
+* **v1.xx** (2008 - 2015) - The first commercial availability of inLeague to AYSO regions.
+* **v2.xx** (2015 - 2019) - inLeague 'NEXT' was a major UI and software overhaul that incorporated most of the software into the Coldbox HVMC Devleopment Framework (by Ortus Solutions).
+* **v3.xx** (2019 - 2022) - The underlying application engine that drives the inLeague tech stack was changed from Adobe Coldfusion to an open-source Java Application engine.
+* **v4.xx** (2022- July 2026) - 20th Anniversary Edition: a Lucee-driven API with a VueJS front end.
+* **202x.##.#** (July 2026+) - 20th Anniversary Edition powered by Boxlang; change to date-driven release numbers.
