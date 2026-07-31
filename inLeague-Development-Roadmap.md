@@ -11,15 +11,15 @@ Release notes and future development plans for the inLeague Youth Sports Managem
 
 inLeague is required to maintain integration with third parties (AYSO, Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. **~~Early 2024:~~**\~\~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.\~\~
-2. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
-3. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
-4. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
+1. **Fall 2026:** Web site builder widgets with the inLeague API; complete migration from inLeague classic; 1st-gen inLeague AI tools
+2. **~~Summer 2026:~~** Back-end technology stack update for all inLeague services, migration of several utilities to the 20th anniversary app, and referee statistics
+3. **~~Spring 2026:~~** Volunteer registration customization, web site builder, Email Manager rewrite
+4. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
 5. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
-6. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
-7. **~~Spring 2026:~~** Volunteer registration customization, web site builder, Email Manager rewrite
-8. **~~Summer 2026:~~** Back-end technology stack update for all inLeague services, migration of several utilities to the 20th anniversary app, and referee statistics
-9. **Fall 2026:** Web site builder widgets with the inLeague API; complete migration from inLeague classic; 1st-gen inLeague AI tools
+6. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
+7. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
+8. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
+9. **~~Early 2024:~~**\~\~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.\~\~
 
 ### Version History
 
@@ -32,6 +32,21 @@ inLeague is required to maintain integration with third parties (AYSO, Affinity,
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020. The development history of the legacy platform that took place from 2002 - 2020 has been archived.
 
 ### Release Notes
+
+### Version 2027.8.1
+
+- **(New Feature: Roster Embargoes)** Competition-wide and per-division roster embargo dates are now supported, with division overrides and access-controlled management for PlayerAdmin, Registrar, and Webmaster roles.
+- **(New Feature: Scoped API Keys)** API keys now support designated scopes and revised expiry options, managed from the modern user editor. JWT authentication enforces the assigned scopes.
+- **(New Feature: Field Status API)** Field status management is now a full API with authenticated administration and public status reads.
+- **(New Feature: Background Check Providers)** Background checks now run through a pluggable provider scheme defaulting to Sterling, with an approvals queue matching the legacy tool, status notifications, and the IL-only gate removed.
+- **(New Feature: Related Playing Fields)** Playing fields now support related-field assignments with conflict detection for overlapping requests on related fields.
+- **(Enhancements: Report Builder)** Added starred and canned reports, volunteer pool options and season handling, Chief Referee access to volunteer reports, new game-score data, and additional report display options.
+- **(Enhancements: Weekend Referee Report)** The weekend referee report is now served from the modern application with new filters, email delivery, and certification descriptions.
+- **(Enhancements: Coach Conflicts)** The coach conflicts report and swap-candidate flows now use the API, with date-range filtering and season/competition selection. Missing games now return a 404 instead of a server error.
+- **(Enhancements: Volunteer Point Assignment)** Volunteer credits now support future assignments, non-game credits, “TBD” entries, per-season team validation, and restrictions on which users may allocate points.
+- **(Enhancements: Game Scheduler)** Schedule publication dates now have summary, program-default, and division-override APIs. Division overrides can also be cleared in bulk.
+- **(Bugfix: Invoice Processing)** Invoice payment processing now uses exclusive row locking to reduce deadlocks during concurrent requests.
+- **(Retired: Referee Statistics)** The legacy referee statistics interface and its charting dependencies were retired in favor of the modern referee statistics tools.
 
 ### Version 2026.7.1 (Summer 2026)
 
