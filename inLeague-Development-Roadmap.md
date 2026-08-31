@@ -25,19 +25,35 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 2026.8.2 (Happy Fall Soccer 2026!)
+
+- **(New Feature: Game Schedule Calendar Subscriptions)** inLeague now produces an ICS Calendar file for each team that calendar clients like Google Calendar, Outlook, and Apple Calendar can subscribe to and receive automatic updates (update frequency varies by provider).
+- **(New Feature: Lock Referee Slots, Game-Wide)** Building on the existing individual referee slot lockout, the game scheduler can now lock entire games from referee signups right when they are created, or in the quick edit popup.
+- **(Updated/Migration: Control Panel)** The control panel, along with user and player custom fields and volunteer code management, have all been migrated to the 20th anniversary app.
+- **(Updated/Migration: Birth Certificate Management)** The birth certificate review and approval tool has been migrated from inLeague Classic.
+- **(Updated/Migration: Player History Tab)** The player editor now has a Team Assignment History tab showing every team a player was assigned to (for more than two days), with season, team, coach, date assigned, and assigned-by — including custom rating values.
+- **(Enhancement: Volunteer Approval Queue)** The volunteer approval queue gained a "bulk" button for background check approvals, live risk status display/update in the queue, and smarter handling of bulk selections where reject is disabled for some rows.
+- **(Enhancement: Report Builder Bulk Updated) Report Builder bulk updates are now enabled, including waitlist bulk operations.
+- **(Updated/Migration: Event Batch Upload)** New Event Batch Upload tool (registrar/system admin/eventAdmin) — upload an XLSX of events, preview parsed rows, validation errors, entity-name mapping, and bulk-create committed results.
+- **(Updated/Migration: Coach Eligibility Rules)** Program administration now supports configurable coach eligibility rules, with the ability to link eligibility rule sets to programs.
+- **(Enhancements: Report Builder)** Report Builder gained a standard "Grade Check Report" — registered players whose grade is too high or too low for their core division (new "Registration Reports" group).
+- **(Enhancements: Coach / Team Assignment Custom Question Display)** Player and volunteer registration question answers (per child, per question, showing which parent answered) now display on the Coach Assignments and Team Assignments pages via a selection modal.
+- **(Enhancements: Game Scheduler Sticky Summary)** Added a sticky summary view to the scheduler, sticky headers on playing fields, "Bye" hidden in playing fields, and cross-gender game swaps allowed.
+- **(Enhancements: Email Manager)** Email archive gained search; "Send as" functionality restored with who-can-send-as backend logic and remembered selection; sender button disables while sending; better error handling; SMS character tracker in the email builder; division directors granted email manager route access; opt-out exclusion note in email preview.
+
 ### Version 2027.8.1 (Fall 2026 Pre-Season Release)
 
-- **(New Feature: Roster Embargoes)** Per-program and per-division roster embargoes migrated from inLeague Classic.
+- **(Updated/Migration: Roster Embargoes)** Per-program and per-division roster embargoes migrated from inLeague Classic.
 - **(New Feature: Scoped API Keys)** Migrated API key management from inLeague Classic and added the ability to generate scoped API keys as well as listing partials for existing keys.
 - **(New Feature: Field Status and Duda Widget)** The Field Status tool has been migrated from inLeague Classic and linked to a now-available Duda Widget for all inLeague-hosted public web sites, as well as public API endpoints for manual integration. 
-- **(New Feature: Volunteer Approval Queue)** Volunteer approval queue for background checks migrated from inLeague Classic with improved UI. 
+- **(Updated/Migration: Volunteer Approval Queue)** Volunteer approval queue for background checks migrated from inLeague Classic with improved UI. 
 - **(New Feature: Related Playing Fields)** Playing fields management utility migrated from inLeague Classic and now supports related-field assignments with conflict detection for overlapping requests on related fields.
 - **(Enhancements: Report Builder)** Added starred and canned reports, volunteer pool options and season handling, Chief Referee access to volunteer reports, new game-score data, and additional report display options.
-- **(New Feature: Referee Statistics)** Referee statistics module migrated from inLeague Classic.
-- **(New Feature: Weekend Referee Report)** Weekend referee report and email blast migrated from inLeague Classic with a new 'filter by certificate' recipient function.
-- **(New Feature: Coach Conflicts)** The coach conflicts (aka 'busy coaches') tool migrated to inLeague Classic and now supports multi-program conflict checking.
-- **(New Feature: Volunteer Point Assignment)** Volunteer point assignment migrated from inLeague classic.
-- **(New Feature: Game Publishing)** Game publication management utility (per-program and per-division) migrated from inLeague Classic.
+- **(Updated/Migration: Referee Statistics)** Referee statistics module migrated from inLeague Classic.
+- **(Updated/Migration: Weekend Referee Report)** Weekend referee report and email blast migrated from inLeague Classic with a new 'filter by certificate' recipient function.
+- **(Updated/Migration: Coach Conflicts)** The coach conflicts (aka 'busy coaches') tool migrated to inLeague Classic and now supports multi-program conflict checking.
+- **(Updated/Migration: Volunteer Point Assignment)** Volunteer point assignment migrated from inLeague classic.
+- **(Updated/Migration: Game Publishing)** Game publication management utility (per-program and per-division) migrated from inLeague Classic.
 
 ### Version 2026.7.1 (Summer 2026)
 
