@@ -33,7 +33,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 - **(Updated/Migration: Birth Certificate Management)** The birth certificate review and approval tool has been migrated from inLeague Classic.
 - **(Updated/Migration: Player History Tab)** The player editor now has a Team Assignment History tab showing every team a player was assigned to (for more than two days), with season, team, coach, date assigned, and assigned-by — including custom rating values.
 - **(Enhancement: Volunteer Approval Queue)** The volunteer approval queue gained a "bulk" button for background check approvals, live risk status display/update in the queue, and smarter handling of bulk selections where reject is disabled for some rows.
-- **(Enhancement: Report Builder Bulk Updated) Report Builder bulk updates are now enabled, including waitlist bulk operations.
+- **(Enhancement: Report Builder Bulk Updated)** Report Builder bulk updates are now enabled, including waitlist bulk operations.
 - **(Updated/Migration: Event Batch Upload)** New Event Batch Upload tool (registrar/system admin/eventAdmin) — upload an XLSX of events, preview parsed rows, validation errors, entity-name mapping, and bulk-create committed results.
 - **(Updated/Migration: Coach Eligibility Rules)** Program administration now supports configurable coach eligibility rules, with the ability to link eligibility rule sets to programs.
 - **(Enhancements: Report Builder)** Report Builder gained a standard "Grade Check Report" — registered players whose grade is too high or too low for their core division (new "Registration Reports" group).
