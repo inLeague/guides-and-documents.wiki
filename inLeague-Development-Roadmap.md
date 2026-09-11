@@ -25,6 +25,27 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 2026.9.1 
+
+- **(New Feature: Team Events)** Coaches may now create events for their own team from the 20th anniversary app. Team events appear on the team calendar and in Upcoming Events, and by default only players on the team may RSVP, with options to invite parents and team staff as well.
+- **(New Feature: Event Arrival Time and Categories)** Events now support an arrival time in addition to the start time, and may be assigned a category that is displayed with an accompanying icon in the event listing and event batch upload.
+- **(New Feature: Navigation Menus)** The main menu has been rebuilt around category pages — Players, Users, Teams, Games, Referees, Events, Programs, Divisions, Utilities, Messaging, Reports, Admin, and Tournaments — with tile-based category widgets, a "Your Roles" summary of the current user's access, consistently ordered category children, and a back navigation button. Added a "View Managed Programs" tile for users with managed-program access, and the volunteer approval queue now lives under Users.
+- **(New Feature: Master Schedule By Field)** Added a Schedule By Field view listing games by playing field, with field and date-range selection and an option to include unpublished games.
+- **(Updated/Migration: Game Confirmation Emails)** Confirmation and cancellation email blasts for selected games migrated from inLeague Classic, including bulk sending across a program and division with per-game selection. Partial sends now report counts of emails sent and games skipped for lack of recipients.
+- **(Updated/Migration: Team Assignment Email)** Team assignment email blasts migrated from inLeague Classic, with preview and an option to include family rosters. Division coordinators are limited to the divisions to which they have write access; league-wide sends remain available to registrars, competition managers, webmasters, and inLeague. Partial sends report sent and skipped counts.
+- **(Updated/Migration: Division Staff Auto-Promotion)** The division staff auto-promotion tool has been migrated from inLeague Classic. Division Coordinators/Reporters or Chief Referees may be promoted to the next highest age division in bulk, falling back to neighboring divisions when no next-highest division is available.
+- **(Updated/Migration: Roster Locks)** Roster locks migrated from inLeague Classic. Locks may be applied to individual team rosters, to an entire program, or to an entire region; locked rosters reject new assignments and removals until unlocked.
+- **(Enhancements: Referee Scheduler)** Games locked from referee signups are now hidden from the self-scheduler list entirely rather than displayed as unavailable, and the referee schedule was reworked to drop Quasar tables in favor of a responsive table.
+- **(Enhancements: Report Builder)** Chief Referees now have superuser access to volunteer reports, division selectors gained an "Any" option, volunteer preference data was added to division coordinator reports, a standard "Unrated Players" report was added, and previously saved legacy reports whose filters use lazy argument definitions now run correctly.
+- **(Enhancements: Invoice Templates)** Added a "resend email" button to the payors view of an invoice template, and invoice template links now open in a new tab.
+- **(Enhancements: Attendance & RSVP)** RSVP options for players are now displayed on the team schedule, and unpublished games are excluded from attendance tracking.
+- **(Enhancements: Team Calendar Subscriptions)** Calendar serialization updated for better compatibility with Google Calendar and other subscribing clients.
+- **(Enhancements: Division Statistics)** Division statistics are now served from cache where possible and display an "as of" timestamp for the data shown.
+- **(Enhancements: Family Profile)** Only recent seasons are loaded into the family profile season selector, even if inLeague still shows a program from Fall 2023 as active.
+- **(Enhancements: Name Handling)** Player, user, and volunteer name capitalization now correctly preserves hyphens, apostrophes (e.g. O'Brien), non-standard dash characters, and Hebrew maqaf.
+- **(Bugfix: Risk Status)** A risk status expiration of 1/1/1900 is no longer displayed.
+- **(Bugfix: Events)** Events now sort correctly, and the "All" division is no longer offered in the coach assignments menu.
+
 ### Version 2026.8.2 (Happy Fall Soccer 2026!)
 
 - **(New Feature: Game Schedule Calendar Subscriptions)** inLeague now produces an ICS Calendar file for each team that calendar clients like Google Calendar, Outlook, and Apple Calendar can subscribe to and receive automatic updates (update frequency varies by provider).
