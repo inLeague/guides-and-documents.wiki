@@ -11,7 +11,7 @@ Release notes and future development plans for the inLeague Youth Sports Managem
 
 inLeague is required to maintain integration with third parties (AYSO, Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. 2027: Playmetrics integration, inLeague MCP, API Application Support & TOS
+1. **2027:** Playmetrics integration, inLeague MCP, API Application Support & TOS
 2. **Fall 2026:** Web site builder widgets with the inLeague API; complete migration from inLeague classic; 1st-gen inLeague AI tools
 3. **~~Summer 2026:~~** Back-end technology stack update for all inLeague services, migration of several utilities to the 20th anniversary app, and referee statistics
 4. **~~Spring 2026:~~** Volunteer registration customization, web site builder, Email Manager rewrite
