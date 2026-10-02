@@ -11,19 +11,43 @@ Release notes and future development plans for the inLeague Youth Sports Managem
 
 inLeague is required to maintain integration with third parties (AYSO, Affinity, Stripe, Sterling, and others) and this roadmap refers exclusively to development we undertake when those obligations are satisfied. Additionally, other features not listed below may be implemented.
 
-1. **Fall 2026:** Web site builder widgets with the inLeague API; complete migration from inLeague classic; 1st-gen inLeague AI tools
-2. **~~Summer 2026:~~** Back-end technology stack update for all inLeague services, migration of several utilities to the 20th anniversary app, and referee statistics
-3. **~~Spring 2026:~~** Volunteer registration customization, web site builder, Email Manager rewrite
-4. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
-5. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
-6. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
-7. **~~Fall 2024:~~**\~\~ Bracket Scheduling and tournament hosting improvements.\~\~
-8. **~~Spring 2024:~~**\~\~ Registration Payment Plans, simultaneous program registration, updated ID Cards, and the migration of team building tools to the 20th anniversary app.\~\~
-9. **~~Early 2024:~~**\~\~ Coach functions & rosters updated for the 20th anniversary app; general quality-of-life improvements with user & player editor tabs getting updates to the 20th anniversary app and additional features to handle missing volunteer certifications.\~\~
+1. 2027: Playmetrics integration, inLeague MCP, API Application Support & TOS
+2. **Fall 2026:** Web site builder widgets with the inLeague API; complete migration from inLeague classic; 1st-gen inLeague AI tools
+3. **~~Summer 2026:~~** Back-end technology stack update for all inLeague services, migration of several utilities to the 20th anniversary app, and referee statistics
+4. **~~Spring 2026:~~** Volunteer registration customization, web site builder, Email Manager rewrite
+5. **~~Fall 2025:~~**\~\~ Automated team assignment algorithm improvements, Event manager upgrades,\~\~ updates to the tournament hosting module, enhanced tryouts / account creation flow, and the Report Builder.
+6. **~~Spring 2025~~**~~:~~ ~~Invoice template migration to the 20th anniversary app and ACH Direct Debit Support. Practice Scheduling. Coach Assignments tool migration.~~
+7. **~~Early 2025~~:** Registration, Event signup, and Tournament Fee Support for Stripe ACH / electronic check payments.
 
 This section summarizes all of the enhancements and bugfixes to the inLeague platform made since May of 2022. Development on the legacy platform shifted to the 20th Anniversary Edition in the Fall of 2020. The development history of the legacy platform that took place from 2002 - 2020 has been archived.
 
 ### Release Notes
+
+### Version 2027.10.1
+
+- **(Retired: inLeague Classic)** inLeague Classic is retired effective 10/5/26 — all remaining functions have been migrated to the 20th anniversary app. 
+- **(Updated/Migration: User Editor tabs)** User editor and user custom fields tools migrated to the 20th anniversary app.
+- **(Updated/Migration: Clone Schedule)** The schedule cloning tool has been migrated to the Game Scheduler. Copy all games in a program (optionally limited to one division) from a source date range onto a future range beginning at the target start date — optionally keeping the same team match-ups and including comments — with a preview before committing.
+- **(Updated/Migration: Scores & Standings)** Program scoring settings have moved to the new Scores & Standings tab: the maximum goal difference per game, the score type, and the tiebreaker order — each tiebreaker can be enabled or disabled and reordered, including score-modifier categories as tiebreakers.
+- **(Updated/Migration: Score Modifiers)** The legacy score transactions page has been replaced by Score Modifiers — manage the categories and types (label and point values) used for score adjustments per program.
+- **(Updated/Migration: Email Preferences)** The email opt-out tool has been migrated to a public Email Preferences page, reachable from links in league email. Opting out stops nearly all league email and takes effect immediately; unsubscribe links for addresses that aren't user accounts (e.g. secondary contacts) are handled as well.
+- **(Updated/Migration: Authorization Center)** The Authorization Center has been migrated from inLeague Classic (webmasters). Review all system roles and program-level access assignments with user counts, open any of them to see who holds it and who assigned it, and revoke roles and program assignments individually or in bulk.
+- **(Updated/Migration: Donations & Sponsorships)** Donations and sponsorships have been migrated to a public page: choose a category or sponsorship level, set an amount, optionally give anonymously, and pay by card or ACH. Categories and the donation/sponsorship flags are managed from the Control Panel, and the navigation entry reflects what the league has enabled (donations, sponsorships, or both).
+- **(Updated/Migration: Division Standings)** Division standings have moved to the 20th anniversary app at a public page — per-program/division/season  date range to see rank, team, games, and points, plus volunteer points, goals, goal difference, adjustments, and tiebreaker details where the program uses them (with coach names when logged in). The page is linked from the game schedule, and legacy rankings URLs now redirect to it.
+- **(Updated/Migration: API Documentation)** Interactive API documentation has moved into the 20th anniversary app with improved code examples.
+- **(Updated/Migration: Automatic point allocation)** The automated volunteer/referee point allocation tool is now available in the 20th anniversary app with options to allocate points evenly or to the teams needing them most.
+- **(Enhancements: Referee Scheduler)** Referee scheduler 'All Programs' option is now the default, instead of showing only one program at a time. Program filter similar to the division filter allows multi-select.
+- **(Enhancements: Referee Management)** Referee Management columns are now sortable, and referees show their number of games — total and for the selected season.
+- **(Enhancements: Practice Scheduler)** Practice scheduling options now include Saturday and Sunday; the Assign tab is offered in more situations, at-capacity messages are clearer, and assignment options sort by team.
+- **(Enhancements: Report Builder)** Volunteer reports gained a Date of Birth field and a Referee output group with games-per-season and games-total counts.
+- **(Enhancements: Report Builder)** A saved report's "Show API Endpoint" action provides the POST URL and JSON body for retrieving the report through the API with an API key.
+- **(Enhancements: Email Manager)** Inline images are now supported when composing email — images embedded in the message render inline in the preview and in recipients' inboxes.
+- **(Enhancements: Email Manager)** The Team Staff recipient lists now include every volunteer assigned to a team — coach titles, youth coaches, and other volunteer assignments such as team referees.
+- **(Enhancements: Weekend Referee Report)** The report can now be sent as any email address on the sender's account (primary by default), with the chosen sender shown in the preview.
+- **(Enhancements: Program Registration)** Program Administration now includes a Program Registration Summary — whether registration is open, with registration dates, waitlist behavior, and division placement details.
+- **(Enhancements: Tournaments) Creating a tournament can deactivate the program's existing teams in one step for a clean slate (teams recycle and set active as they register).**
+- **(Bugfix: Referee Scheduler)** Mentor slots now enforce mentor status — referees who are not mentors can no longer sign up for a Mentor slot and are prompted to contact their referee administrator.
+- **(Bugfix: Weekend Referee Report)** Games locked from referee signups no longer appear in its assignment listings.
 
 ### Version 2026.9.3
 
