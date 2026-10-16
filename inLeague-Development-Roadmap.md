@@ -34,8 +34,8 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 - **(Enhancements: Weekend Referee Report)** The report can now cover multiple competitions at once and be filtered to specific field regions, with the region selection remembered.
 - **(Enhancements: Report Builder)** Volunteer reports can now select and filter by mentor status, and team reports can include each team's assigned referees and family referees (per season).
 - **(Enhancements: Volunteer Points)** Allocating points to teams now uses team cards — each showing your role, the points you've earned for it, and the team's totals — with each game and activity credit listed.
-- **(Enhancements: Payment Plans)** Payable invoices now list your open payment plans, each with an "Update payment method" action that updates the card on the plan's remaining schedule; new invoice templates default to the league's configured payment gateway.
-- **(Enhancements: Team Roster)** The team roster page is reorganized into clear sections — Roster setup, Printable official rosters, On-screen team reports, Game day, and ID cards — each with a description of what it offers.
+- **(Enhancements: Payment Plans)** Payable invoices now list your open payment plans, each with an "Update payment method" action that updates the card on the plan's remaining schedule.
+- **(Enhancements: Team Roster)** The team roster page is reorganized into clear sections — Roster setup, Printable official rosters, On-screen team reports, Game day, and ID cards.
 
 ### Version 2027.10.1
 
