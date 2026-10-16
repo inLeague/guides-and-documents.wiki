@@ -26,8 +26,8 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 ### Version 2027.10.2
 
 - **(New Feature: Simplified Mobile View)** A new streamlined view for phones and the inLeague mobile app, built around coach and parent functionality: upcoming games and practices (with RSVP), messages, field status, and more, plus focused screens for coaches (rosters and reports, score entry, player ratings) and referees (scheduler signups, match reports, and points), with picture day times and volunteer point allocation included. "Regular" inLeague functionality remains available (toggle back and forth).
-- ** (New Feature: Tournament Administration)** Under Team Management, a link has been added underneath the Actions button to take coaches/team administrators directly to the checkout page for easier payment.
-- ** (Enhancement: Tournament Team Status)** Additional statuses for paying by check -- 'Payment received but not yet approved'
+- **(New Feature: Tournament Administration)** Under Team Management, a link has been added underneath the Actions button to take coaches/team administrators directly to the checkout page for easier payment.
+- **(Enhancement: Tournament Team Status)** Additional statuses for paying by check -- 'Payment received but not yet approved'
 - **(New Feature: Area and Section Playing Fields)** Playing fields can now be shared on the Area- and Section-level with other leagues see the owning league's bookings as busy, and the field is editable only by its owner. 
 - **(Migration: Registration Projections)** An updated Registration Projections report compares year-over-year registration, drop, and waitlist counts by program with team forecasts.
 - **(Enhancements: Referee Scheduler)** Conflict indicators for a referee's child now specify the side — home, visiting, or both — instead of a generic Conflict badge.
