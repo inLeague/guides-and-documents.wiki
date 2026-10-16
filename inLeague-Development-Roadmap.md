@@ -23,6 +23,27 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 2027.10.2
+
+- **(New Feature: Simple Mobile View)** A new streamlined view for phones and the inLeague mobile app, built around bottom navigation: upcoming games and practices (with RSVP), messages, field status, and more, plus focused screens for coaches (rosters and reports, score entry, player ratings) and referees (scheduler signups, match reports, and points), with picture day times and volunteer point allocation included. Volunteers can open it from the sidebar menu and exit any time.
+- **(New Feature: Shared Playing Fields)** Playing fields can now be shared with host leagues for Area and Sectional play — other leagues see the owning league's bookings as busy, and the field is editable only by its owner. inLeague staff can merge duplicate fields, moving their games and practice slots in one step.
+- **(New Feature: Registration Projections)** A new Registration Projections report compares year-over-year registration, drop, and waitlist counts by program with team forecasts (registrars, webmasters, player administrators, and inLeague).
+- **(New Feature: Waitlist Processing)** Waitlists can now be processed in bulk: send the registrations selected in a report of registered players to the Waitlist Processing tool, then remove or add them to program waitlists together.
+- **(Enhancements: Competition Administration)** inLeague staff can now create competitions in the app — name, scope (Regional/Area/Sectional/National), and Stack Sports play level — and competition options now include host league selection.
+- **(Enhancements: Game Scheduler)** Blocks on fields owned by another league are read-only and shown as busy ("Shared field — busy"), and field labels and choices sort and display consistently across the scheduler.
+- **(Enhancements: Referee Scheduler)** Conflict indicators for a referee's child now specify the side — home, visiting, or both — instead of a generic Conflict badge.
+- **(Enhancements: Weekend Referee Report)** The report can now cover multiple competitions at once and be filtered to specific field regions, with the region selection remembered.
+- **(Enhancements: Report Builder)** Volunteer reports can now select and filter by mentor status, and team reports can include each team's assigned referees and family referees (per season).
+- **(Enhancements: Volunteer Points)** Allocating points to teams now uses team cards — each showing your role, the points you've earned for it, and the team's totals — with each game and activity credit listed.
+- **(Enhancements: Volunteer Points)** Awarding volunteer points is now available to webmasters, referee schedulers, and inLeague as well as volunteer administrators and registrars.
+- **(Enhancements: Payments)** Payable invoices now list your open payment plans, each with an "Update payment method" action that updates the card on the plan's remaining schedule; new invoice templates default to the league's configured payment gateway.
+- **(Enhancements: Team Roster)** The team roster page is reorganized into clear sections — Roster setup, Printable official rosters, On-screen team reports, Game day, and ID cards — each with a description of what it offers.
+- **(Enhancements: Mobile)** Tapping a message push notification now opens its conversation in the app.
+- **(Bugfix: Referee Scheduler)** Mentor status now loads reliably, so mentors are correctly recognized when signing up for mentor slots.
+- **(Bugfix: Division Standings)** Team volunteer credits in division standings are now calculated as of the standings date range.
+- **(Bugfix: Score Entry Notification)** The score entry dashboard notification now links to Score Input in the 20th anniversary app.
+- **(Bugfix: Seasons)** The season selector now refreshes immediately after a season is renamed.
+
 ### Version 2027.10.1
 
 - **(Retired: inLeague Classic)** inLeague Classic is retired effective 10/5/26 — all remaining functions have been migrated to the 20th anniversary app. 
