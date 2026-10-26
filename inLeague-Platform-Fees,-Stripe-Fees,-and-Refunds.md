@@ -7,8 +7,8 @@ This page details how inLeague platform fees are collected, terms of service rel
 <!-- toc -->
 
 - [Terms of Service](#terms-of-service)
-- [Stripe Fees and Refunds - Credit Cards (2.7% + 30 cents)](#stripe-fees-and-refunds---credit-cards-27%25--30-cents)
-- [Stripe Fees - ACH Direct Debit (0.8%, max of $5; $1.50 verification; failure fees)](#stripe-fees---ach-direct-debit-08%25-max-of-5-150-verification-failure-fees)
+- [Stripe Fees and Refunds - Credit Cards (2.7% + 30 cents)](#stripe-fees-and-refunds---credit-cards-27--30-cents)
+- [Stripe Fees - ACH Direct Debit (0.8%, max of $5; $1.50 verification; failure fees)](#stripe-fees---ach-direct-debit-08-max-of-5-150-verification-failure-fees)
   * [Requiring Payment via ACH Direct Debit](#requiring-payment-via-ach-direct-debit)
 - [Player Registration](#player-registration)
   * [Waitlist Types & Refunds](#waitlist-types--refunds)
