@@ -28,6 +28,7 @@
 24. [Volunteer Points](Volunteer-Points)
 25. [Document Management](Document-Management)
 26. [Acceptable Use Policy](Acceptable-Use-Policy)
+27. [YouTrack Help Desk](YouTrack-Help-Desk)
 
 ## Introduction and General Changes
 
