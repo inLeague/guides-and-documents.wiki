@@ -1,7 +1,3 @@
-#### January 2026 Update: Legacy Team Payments retired; Invoice Templates Updated
-
-With the migration of the Team Accounting system to the 20th anniversary app, the biggest change is that **arbitrary payments with user-entered amounts are no longer supported** and the legacy team payment system in which families would enter the amount to pay can no longer be used. In its place is an updated **invoice template** system with the ability to credit teams for selected invoices. More details below!
-
 ### **Introduction**
 
 The inLeague Team-level Accounting system provides a mechanism for fee collection and bookkeeping designed for teams that have irregular expenses (e.g. a travel team that has to make referee deposits or pay tournament fees) as well as credits (parent, coach, or region contributions). Although it was originally called 'tournament accounting,' it can be used for any program in which fees need to be collected or expenses tracked after players have already been assigned to a team.
