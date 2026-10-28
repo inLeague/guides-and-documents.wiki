@@ -26,9 +26,9 @@ This page details how inLeague platform fees are collected, terms of service rel
 Every league has several mechanisms available to collect fees, either via credit card (all mechanisms) or ACH Direct Debit (registration payments, event payments, and hosted tournament payments)
 
 1. Player registration payments
-2. [Team-level payments](https://confluence.inleague.org/pages/viewpage.action?pageId=3014674) (payments made and credited to a team to which the player is assigned)
+2. [Team-level payments](https://github.com/inLeague/guides-and-documents/wiki/Team-Level-Accounting-(formerly-'Tournament-Payments')) (payments made and credited to a team to which the player is assigned)
 3. Event signups
-4. [Invoice templates](https://confluence.inleague.org/display/IUG/Invoicing+and+Payment+Templates)
+4. [Invoice templates](https://github.com/inLeague/guides-and-documents/wiki/Invoicing-and-Payment-Templates)
 5. [Hosted Tournament Fees and Referee Deposits](Tournament-Hosting-Module)
 6. Donations and Sponsorships
 
