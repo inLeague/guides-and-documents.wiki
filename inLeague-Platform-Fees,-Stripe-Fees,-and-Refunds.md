@@ -154,4 +154,4 @@ inLeague does not charge platform fees on sponsorships.
 
 ## Team Transactions
 
-inLeague platform fees apply to team-level transactions and are not refundable.
+Team payments (also known as 'tournament team payments', or payments made on behalf of a team to which your player belongs) have platform fees of $1.50 + 3% of the total transaction. 
