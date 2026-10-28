@@ -4,7 +4,7 @@ inLeague offers its leagues a free service to fix that: we will set up a **suppo
 
 <!-- toc -->
 
-- [How YouTrack Works, in Plain Terms](#how-youtrack-works-in-plain-terms)
+- [How YouTrack Works](#how-youtrack-works)
 - [Option 1: Email Support (Up to Three Agents)](#option-1-email-support-up-to-three-agents)
 - [Option 2: The "Help" Button in Your inLeague App](#option-2-the-help-button-in-your-inleague-app)
 - [Features and Customization Included with the Free Plan](#features-and-customization-included-with-the-free-plan)
@@ -13,7 +13,7 @@ inLeague offers its leagues a free service to fix that: we will set up a **suppo
 
 <!-- tocstop -->
 
-## How YouTrack Works, in Plain Terms
+## How YouTrack Works
 
 * **Every request becomes a ticket.** When someone emails your league's support address, YouTrack saves the message as a numbered ticket — the question, the sender, any attachments, and the entire conversation so far, all in one place.
 * **Your team replies from one shared queue.** The volunteers who handle questions each get an account. They open a ticket, write a reply, and the reply goes back to the sender as an ordinary email from your league's address. The person asking never needs to sign in or learn a new system.
