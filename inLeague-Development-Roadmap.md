@@ -26,7 +26,7 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 ### Version 2027.11.1
 
 - **(New Feature: Unified Login)** inLeague user accounts now share one set of sign-in credentials per person. Users with accounts in multiple leagues will be prompted to combine them under a single login with one password (or Google login) and one MFA method. 
-- ** (New Feature: Email Validation)** Changing the primary email (also the sign-in email) sends a confirmation link to the new address; the change takes effect when the link is opened, and a pending change can be cancelled from the user editor.
+- **(New Feature: Email Validation)** Changing the primary email (also the sign-in email) sends a confirmation link to the new address; the change takes effect when the link is opened, and a pending change can be cancelled from the user editor.
 - **(New Feature: API Applications and Terms of Service)** API keys now belong to registered applications, which have a name, description, and purpose. Users must accept the API Terms of Service. 
 - **(New Feature: Photo and Publicity Consent)** A Control Panel setting (required for California regions) adds a required registration question asking whether AYSO may use the player's photos, videos, name, and quotes. Players who decline are marked with a crossed-out camera on the official team roster.
 - **(New Feature: Ref's Roster)** Referees with a confirmed assignment can open a Ref's Roster for the game showing both teams' players and jersey numbers, including while the roster is still under an embargo.
