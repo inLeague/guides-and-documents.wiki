@@ -23,6 +23,30 @@ This section summarizes all of the enhancements and bugfixes to the inLeague pla
 
 ### Release Notes
 
+### Version 2027.12.1
+
+- **(New Feature: Karlin Assistant)** A support assistant is available from a button in the app header to league administrators: it answers questions from inLeague's documentation and the league's own records, cites what it used, and can send the conversation to inLeague support as a ticket. Each league turns the assistant on in its Control Panel.
+- **(Enhancement: Credit Registration Fees to Invited Team)** A new program option credits a registration fee paid by a player who holds a team invitation to that team's balance in the team payments ledger.
+- **(Enhancement: Division Statistics)** The division statistics portlet compares the season against the same season last year, both as of the matching date and at season end, and counts registered, waitlisted, and dropped players against the program selected.
+- **(Enhancement: Referee Statistics)** Referee statistics adds an individual view, so referees and schedulers can review one person's record, and every statistics view now has a season selector, including "All".
+- **(Enhancement: Report Builder)** Season pickers include seasons that are open for registration, so a spring season can be reported on while fall is still being played.
+- **(Enhancement: Match Report)** Division coordinators can run the Match Report for games in their own divisions.
+- **(Enhancement: Referee Reports)** Standard referee reports reach back two seasons, so a season can be compared with the same season in either of the two prior years.
+- **(Enhancement: Invoices)** Discount lines name their source - "Scholarship - 25%", "Scholarship - $50.00", or "Coupon: CODE" - instead of a generic discount label, and keep that description after the scholarship or coupon is deleted.
+- **(Enhancement: Tournaments)** Tournament hosting settings can allow assistant coaches and team administrators, and not only head coaches, to register local teams.
+- **(Enhancement: User Merge)** Merging two users now has a review step that names the email that will sign in afterward, offers to merge in the other direction when the discarded email is used in other leagues, and asks which details to keep wherever the two records differ; parent 1 of a family with no children can now be merged away.
+- **(Enhancement: Photo and Publicity Consent)** The consent answer appears in the player editor and can be corrected there, is carried over when registrations are cloned, and is sent to AYSO with each Area's own answer codes; the Control Panel setting is locked off for leagues outside California.
+- **(Enhancement: Player Ratings)** Leagues can now let assistant coaches rate players for their own teams.
+- **(Enhancement: Unified Login)** A claim form, or an AYSO lookup during tournament team registration, that finds an existing login now offers sign-in on the spot instead of a form that would fail later.
+- **(Enhancement: Passwords)** New passwords must be at least 10 characters; existing shorter passwords still work.
+- **(Enhancement: Registrar Dashboard)** The "WL (pending payment)" figure links to the Waitlist Manager.
+- **(Bugfix: eAYSO Roster)** Team administrators and assistants appear in the correct sections of the printed roster; team administrators were being listed as Team Coach.
+- **(Bugfix: Chief Referee)** Chief referees can open the Report Builder again, and their Match Reports and score entry are limited to their own divisions.
+- **(Bugfix: Tournament Invoices)** A team whose registration was canceled and registered again gets a fresh registration invoice instead of an error, and keeps its existing referee deposit invoice instead of a duplicate.
+- **(Bugfix: Tournament Registration)** Player lookups match names that differ only in apostrophe style.
+- **(Bugfix: Registration Questions)** The registration questions list shows the programs a question is linked to instead of "All Programs" for all-season questions.
+- **(Bugfix: Registration Editor)** Saving a registration no longer fails when an optional question is left blank.
+
 ### Version 2027.11.1
 
 - **(New Feature: Unified Login)** inLeague user accounts now share one set of sign-in credentials per person. Users with accounts in multiple leagues will be prompted to combine them under a single login with one password (or Google login) and one MFA method. 
